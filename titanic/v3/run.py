@@ -33,9 +33,9 @@ def accounts():
     return out
 
 
-def load(stem):
+def load(stem, folder=DATA):
     out = {}
-    for path in sorted(DATA.glob(f"{stem}_*.json")):
+    for path in sorted(folder.glob(f"{stem}_*.json")):
         out.update(json.loads(path.read_text()))
     return out
 
@@ -153,9 +153,9 @@ def answers(work):
             (work / f"answers_{f}{d}.txt").write_text("\n\n".join(blocks))
 
 
-def answered():
+def answered(folder=DATA):
     """{set id: [(asking side, quote, answer or None)]}; inexact answers are treated as none."""
-    texts, ends, given, out = accounts(), loose_ends(), load("answers"), {}
+    texts, ends, given, out = accounts(), loose_ends(), load("answers", folder), {}
     for s, (_, _, _, a, b) in sets().items():
         out[s] = []
         for side, asking, answering in (("a", a, b), ("b", b, a)):
@@ -302,8 +302,7 @@ def interval(value):
 
 def placed(folder):
     """{boat: how many of its two witnesses a reader put in the right boat from memory}"""
-    given = {k: v for path in sorted(folder.glob("recognise_*.json")) for k, v in json.loads(path.read_text()).items()}
-    code = codes()
+    given, code = load("recognise", folder), codes()
     return {b: sum(re.sub(r"^(no\.?|boat|collapsible)\s*", "", str(given[code[f"R{i}_{b}"]]["boat"]).strip(), flags=re.I) == b
                    for i in (1, 2)) for b in BOATS}
 
@@ -339,8 +338,10 @@ def score():
     for s, (kind, boat, *_rest) in kinds.items():
         raw[kind, boat] = mean(len(both[j][s]) for j in (1, 2))
         weighted[kind, boat] = mean(sum(worth[s, n] for n in both[j][s]) for j in (1, 2))
-    share = {(kinds[s][0], kinds[s][1]): mean(x is not None for _, _, x in rows) for s, rows in answered().items()}
-    for name, table, up in (("links", raw, True), ("bits", weighted, True), ("answered", share, False)):
+    share, share_haiku = ({(kinds[s][0], kinds[s][1]): mean(x is not None for _, _, x in rows)
+                           for s, rows in answered(folder).items()} for folder in (DATA, DATA / "haiku"))
+    for name, table, up in (("links", raw, True), ("bits", weighted, True), ("answered", share, False),
+                            ("answered_haiku", share_haiku, False)):
         result[name] = {"mean": {k: round(mean(table[k, b] for b in BOATS), 3) for k in SECOND},
                         "by_boat": {k: [round(table[k, b], 2) for b in BOATS] for k in SECOND},
                         ("same_boat_higher" if up else "same_boat_lower"):

@@ -5,7 +5,8 @@ account of the same event answers without seeming to intend to. This repository 
 more of them than made-up ones.
 
 - `titanic/`: pilot on testimony from the 1912 US Senate inquiry. Start with [`titanic/PROTOCOL.md`](titanic/PROTOCOL.md);
-  current rules and results are in [`titanic/v2`](titanic/v2/PROTOCOL.md).
+  current scoring rules are in [`titanic/v2`](titanic/v2/PROTOCOL.md) and the main results, on 12 further boats, in
+  [`titanic/v3`](titanic/v3/RESULTS.md).
 - `simulated/`: an earlier design using invented events. Stopped after 8 of 16 events were written; it has no results.
 
 Transcript: [Titanic Inquiry Project](https://www.titanicinquiry.org/downloads.php).
