@@ -1,0 +1,80 @@
+{
+ "6A": {
+  "1": {
+   "pick": "b",
+   "basis": "same",
+   "from_number": "There was a great stream of water coming out of the ship's side from the pumps",
+   "from_letter": "Water was pouring out from the ship's side just below, from the pumps I believe"
+  },
+  "2": {
+   "pick": "d",
+   "basis": "same",
+   "from_number": "I put some passengers over into another boat we met, and we pulled back in",
+   "from_letter": "I made fast to another boat and shifted some of my people into her, so that I could go back with room"
+  },
+  "3": {
+   "pick": "c",
+   "basis": "same",
+   "from_number": "he died before it was light",
+   "from_letter": "one of them died before it was light, and lay under our feet"
+  },
+  "4": {
+   "pick": "a",
+   "basis": "same",
+   "from_number": "The new rope was stiff and came through the blocks in jumps",
+   "from_letter": "The boat was lowered by jerks. The paint was fresh and had stuck the ropes"
+  }
+ },
+ "6B": {
+  "1": {
+   "pick": "b",
+   "basis": "same",
+   "from_number": "somebody called up that there was nobody in her who knew how to unship the blocks",
+   "from_letter": "there was a cry that we were short of men, and I was sent down the ropes to it"
+  },
+  "2": {
+   "pick": "d",
+   "basis": "same",
+   "from_number": "In one the bed was turned down and a dressing gown was laid out on it",
+   "from_letter": "I could see into a cabin where the bed was still turned down as I had left it"
+  },
+  "3": {
+   "pick": "a",
+   "basis": "fits",
+   "from_number": "I blew my whistle and got some of the boats together",
+   "from_letter": "After she sank we tied up with two other boats"
+  },
+  "4": {
+   "pick": "c",
+   "basis": "fits",
+   "from_number": "We did not see the Merrow until she was close, because we were behind some ice",
+   "from_letter": "We had drifted by a big berg and could hear the water sucking under it"
+  }
+ },
+ "6C": {
+  "1": {
+   "pick": "c",
+   "basis": "same",
+   "from_number": "We leaned one way and then the other when a man gave the word",
+   "from_letter": "A man who said he was a cook kept us leaning one way and then the other"
+  },
+  "2": {
+   "pick": "b",
+   "basis": "same",
+   "from_number": "I could not find the plug at first",
+   "from_letter": "nobody could find the plug, and we had some inches in the bottom before a seaman stopped the hole"
+  },
+  "3": {
+   "pick": "d",
+   "basis": "fits",
+   "from_number": "we were rowed off by a sailor who showed me what to do",
+   "from_letter": "the rest of the men were stewards and passengers, who had never handled a boat"
+  },
+  "4": {
+   "pick": "b",
+   "basis": "same",
+   "from_number": "We tilted so much at one point that a lady slid the length of the seat into my arms",
+   "from_letter": "The bow went down faster than the stern and a lady slid off her seat on to my feet"
+  }
+ }
+}

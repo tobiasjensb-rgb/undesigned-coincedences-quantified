@@ -1,0 +1,80 @@
+{
+ "0A": {
+  "1": {
+   "pick": "d",
+   "basis": "same",
+   "from_number": "see if you can get alongside and squeeze any more hands in ... We pulled around the ship",
+   "from_letter": "I pulled around the ship's stern, intending to get alongside again and take a few more people"
+  },
+  "2": {
+   "pick": "b",
+   "basis": "same",
+   "from_number": "There was a boy with a broken arm",
+   "from_letter": "a stowaway appeared, from underneath. He had a broken wrist or arm"
+  },
+  "3": {
+   "pick": "c",
+   "basis": "same",
+   "from_number": "One was an enormous man, and it took all the crew to get him in ... but he died",
+   "from_letter": "We picked up a very heavy man, with great difficulty, and he died shortly afterwards"
+  },
+  "4": {
+   "pick": "a",
+   "basis": "fits",
+   "from_number": "An officer ordered some of the crew in, seamen and firemen ... She would have taken more, easily",
+   "from_letter": "I rowed with one of the stokers ... ours was a light boat"
+  }
+ },
+ "0B": {
+  "1": {
+   "pick": "c",
+   "basis": "same",
+   "from_number": "the officer gave the order to pull back toward her. The women implored him not to go",
+   "from_letter": "Our officer said to pull back. The ladies called out ... \"Appeal to the officer not to go back.\""
+  },
+  "2": {
+   "pick": "a",
+   "basis": "same",
+   "from_number": "Nobody took command, so we elected a fireman",
+   "from_letter": "I was a leading fireman ... There was no officer in the boat. I took charge of her"
+  },
+  "3": {
+   "pick": "d",
+   "basis": "same",
+   "from_number": "One lady would not get in. The officer tried to get her in but she went back",
+   "from_letter": "One old lady made a great fuss and would not get in. She went back to the companionway"
+  },
+  "4": {
+   "pick": "b",
+   "basis": "same",
+   "from_number": "One young lady slipped, and they caught her by the foot on the deck below",
+   "from_letter": "About the last woman slipped ... A passenger there caught her by the shoulders ... and pulled her into the ship"
+  }
+ },
+ "0C": {
+  "1": {
+   "pick": "c",
+   "basis": "same",
+   "from_number": "I saw an upturned boat with what I took to be crew on it ... A wireless man on our boat",
+   "from_letter": "It was as I had left it, upturned, and there was a big crowd on top"
+  },
+  "2": {
+   "pick": "b",
+   "basis": "same",
+   "from_number": "The master-at-arms came down the fall after us ... and he took charge",
+   "from_letter": "A master-at-arms was in charge ... we put one of our men into her"
+  },
+  "3": {
+   "pick": "d",
+   "basis": "same",
+   "from_number": "Then there was a slight difficulty with the after block",
+   "from_letter": "The after block got jammed"
+  },
+  "4": {
+   "pick": "a",
+   "basis": "same",
+   "from_number": "we picked up some people who were swimming ... Some died afterwards in the boat",
+   "from_letter": "They pulled us in, and my mate died just after. A quartermaster was in charge"
+  }
+ }
+}

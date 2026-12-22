@@ -1,0 +1,15 @@
+{"4A":{
+"1":{"pick":"c","basis":"same","from_number":"There was a boy with a broken arm. I do not know how he got in the boat at all.","from_letter":"After we got away a stowaway appeared, from underneath. He had a broken wrist or arm."},
+"2":{"pick":"d","basis":"fits","from_number":"There was a fireman and a steward, and the others were passengers. Some died afterwards in the boat.","from_letter":"They pulled us in, and my mate died just after."},
+"3":{"pick":"b","basis":"same","from_number":"One was an enormous man, and it took all the crew to get him in.","from_letter":"We picked up a very heavy man, with great difficulty, and he died shortly afterwards."},
+"4":{"pick":"a","basis":"fits","from_number":"Nobody took command, so we elected a fireman.","from_letter":"There was no officer in the boat. I took charge of her."}},
+"4B":{
+"1":{"pick":"b","basis":"same","from_number":"The officer found a bunch of rockets, which had been put in by mistake for a box of biscuits.","from_letter":"I had told a man to put a box of green lights in her"},
+"2":{"pick":"c","basis":"same","from_number":"Then there was a slight difficulty with the after block.","from_letter":"The after block got jammed."},
+"3":{"pick":"d","basis":"same","from_number":"Then I saw an upturned boat with what I took to be crew on it.","from_letter":"It was as I had left it, upturned, and there was a big crowd on top."},
+"4":{"pick":"a","basis":"same","from_number":"One lady would not get in. The officer tried to get her in but she went back.","from_letter":"One old lady made a great fuss and would not get in. She went back to the companionway"}},
+"4C":{
+"1":{"pick":"a","basis":"same","from_number":"One young lady slipped, and they caught her by the foot on the deck below.","from_letter":"About the last woman slipped and was falling between the ship and the boat when I caught her."},
+"2":{"pick":"d","basis":"same","from_number":"Later he was put in another boat to help row.","from_letter":"They had not very many to row, so we put one of our men into her."},
+"3":{"pick":"c","basis":"same","from_number":"The women implored him not to go, because they reckoned it was not safe.","from_letter":"Appeal to the officer not to go back."},
+"4":{"pick":"b","basis":"fits","from_number":"She would have taken more, easily.","from_letter":"I asked the officer if I could get in and he said, \"Jump in.\""}}}

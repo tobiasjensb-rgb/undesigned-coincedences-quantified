@@ -1,0 +1,20 @@
+{
+ "5A": {
+  "1": {"pick": "c", "basis": "same", "from_number": "Our officer said to pull back. The ladies called out", "from_letter": "the officer gave the order to pull back toward her. The women implored him not to go"},
+  "2": {"pick": "a", "basis": "same", "from_number": "The after block got jammed.", "from_letter": "there was a slight difficulty with the after block"},
+  "3": {"pick": "d", "basis": "same", "from_number": "There was no officer in the boat. I took charge of her.", "from_letter": "Nobody took command, so we elected a fireman."},
+  "4": {"pick": "b", "basis": "same", "from_number": "About the last woman slipped and was falling between the ship and the boat when I caught her.", "from_letter": "One young lady slipped, and they caught her by the foot on the deck below."}
+ },
+ "5B": {
+  "1": {"pick": "d", "basis": "same", "from_number": "A master-at-arms was in charge... we put one of our men into her", "from_letter": "The master-at-arms came down the fall after us... Later he was put in another boat to help row."},
+  "2": {"pick": "b", "basis": "same", "from_number": "I got hold of a loose rope hanging from the davit, swung off the ship and lowered myself in.", "from_letter": "we only got a gentleman passenger, who swung himself out and came down"},
+  "3": {"pick": "c", "basis": "same", "from_number": "They pulled us in, and my mate died just after.", "from_letter": "we picked up some people who were swimming... There was a fireman and a steward... Some died afterwards in the boat."},
+  "4": {"pick": "a", "basis": "fits", "from_number": "I asked the officer if I could get in and he said, \"Jump in.\"... ours was a light boat", "from_letter": "She would have taken more, easily. There was no rush and no confusion."}
+ },
+ "5C": {
+  "1": {"pick": "c", "basis": "same", "from_number": "I had told a man to put a box of green lights in her... I pulled around the ship's stern", "from_letter": "The officer found a bunch of rockets... We pulled around the ship"},
+  "2": {"pick": "b", "basis": "same", "from_number": "It was as I had left it, upturned, and there was a big crowd on top.", "from_letter": "Then I saw an upturned boat with what I took to be crew on it... A wireless man on our boat"},
+  "3": {"pick": "d", "basis": "same", "from_number": "One old lady made a great fuss and would not get in. She went back to the companionway", "from_letter": "One lady would not get in. The officer tried to get her in but she went back."},
+  "4": {"pick": "a", "basis": "same", "from_number": "We picked up a very heavy man, with great difficulty, and he died shortly afterwards.", "from_letter": "One was an enormous man, and it took all the crew to get him in... but he died."}
+ }
+}

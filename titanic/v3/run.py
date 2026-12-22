@@ -293,6 +293,14 @@ def interval(value):
     return {"value": round(value(BOATS), 3), "low": round(draws[125], 3), "high": round(draws[4874], 3)}
 
 
+def placed():
+    """{boat: how many of its two witnesses a reader put in the right boat from memory}"""
+    given = load("recognise")
+    names = {n: c for n, c in codes().items() if n[0] == "R"}
+    return {b: sum(re.sub(r"^(no\.?|boat|collapsible)\s*", "", given[names[f"R{i}_{b}"]]["boat"].strip(), flags=re.I) == b
+                   for i in (1, 2)) for b in BOATS}
+
+
 def score():
     kinds, result = sets(), {}
 
@@ -308,6 +316,10 @@ def score():
         "without_B": mean(x for b in BOATS if b != "B" for x in v[b]),
         "by_boat": {b: f"{sum(v[b])}/{len(v[b])}" for b in BOATS},
         "by_basis": {k: f"{sum(x)}/{len(x)}" for k, x in basis[kind].items()}} for kind, v in picks.items()}
+    memory = placed()
+    result["matching"]["real"]["by_boats_placed_from_memory"] = {
+        n: f"{sum(map(sum, group))}/{sum(map(len, group))}" for n in (0, 1, 2)
+        if (group := [picks["real"][b] for b in BOATS if memory[b] == n])}
 
     shown, worth = json.loads((DATA / "candidates.json").read_text()), bits()
     raw, weighted = {}, {}

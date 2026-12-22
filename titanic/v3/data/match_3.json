@@ -1,0 +1,80 @@
+{
+ "3A": {
+  "1": {
+   "pick": "c",
+   "basis": "same",
+   "from_number": "He told me to allow nobody in after that.",
+   "from_letter": "The last order I had was to allow nobody in the boat"
+  },
+  "2": {
+   "pick": "a",
+   "basis": "fits",
+   "from_number": "ours was a light boat",
+   "from_letter": "She would have taken more, easily."
+  },
+  "3": {
+   "pick": "b",
+   "basis": "same",
+   "from_number": "He had a broken wrist or arm.",
+   "from_letter": "There was a boy with a broken arm."
+  },
+  "4": {
+   "pick": "d",
+   "basis": "same",
+   "from_number": "They pulled us in, and my mate died just after.",
+   "from_letter": "There was a fireman and a steward, and the others were passengers. Some died afterwards in the boat."
+  }
+ },
+ "3B": {
+  "1": {
+   "pick": "b",
+   "basis": "same",
+   "from_number": "About the last woman slipped and was falling between the ship and the boat when I caught her.",
+   "from_letter": "One young lady slipped, and they caught her by the foot on the deck below."
+  },
+  "2": {
+   "pick": "d",
+   "basis": "same",
+   "from_number": "We picked up a very heavy man, with great difficulty, and he died shortly afterwards.",
+   "from_letter": "One was an enormous man, and it took all the crew to get him in."
+  },
+  "3": {
+   "pick": "c",
+   "basis": "same",
+   "from_number": "One old lady made a great fuss and would not get in.",
+   "from_letter": "One lady would not get in. The officer tried to get her in but she went back."
+  },
+  "4": {
+   "pick": "a",
+   "basis": "fits",
+   "from_number": "There was no officer in the boat. I took charge of her.",
+   "from_letter": "Nobody took command, so we elected a fireman."
+  }
+ },
+ "3C": {
+  "1": {
+   "pick": "d",
+   "basis": "same",
+   "from_number": "I pulled around the ship's stern, intending to get alongside again and take a few more people.",
+   "from_letter": "see if you can get alongside and squeeze any more hands in"
+  },
+  "2": {
+   "pick": "a",
+   "basis": "same",
+   "from_number": "Appeal to the officer not to go back.",
+   "from_letter": "The women implored him not to go, because they reckoned it was not safe."
+  },
+  "3": {
+   "pick": "b",
+   "basis": "same",
+   "from_number": "The after block got jammed.",
+   "from_letter": "Then there was a slight difficulty with the after block."
+  },
+  "4": {
+   "pick": "c",
+   "basis": "same",
+   "from_number": "It was as I had left it, upturned, and there was a big crowd on top.",
+   "from_letter": "Then I saw an upturned boat with what I took to be crew on it."
+  }
+ }
+}

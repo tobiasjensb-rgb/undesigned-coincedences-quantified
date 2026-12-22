@@ -40,3 +40,10 @@ originals and broken versions, mixed, without being told. **Passes if** broken l
 
 The AI knows the Titanic. The invented accounts are written by AI. Twelve boats give wide intervals. Matching shows that
 two people shared an event, not that they are honest.
+
+## Added after the matching readers ran, before their answers were scored
+
+Two matching readers said that they recognised witnesses and boats from memory, which would let them match without any
+coincidence. So a separate reader now names the speaker and boat of each statement from memory. Matching is reported
+apart for boats where that reader placed both witnesses, one or neither. The main result counts only if it also holds
+where at most one was placed.

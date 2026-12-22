@@ -1,0 +1,80 @@
+{
+ "7A": {
+  "1": {
+   "pick": "c",
+   "basis": "same",
+   "from_number": "we kept taking them for ships' lamps",
+   "from_letter": "a light low down that I took for a ship"
+  },
+  "2": {
+   "pick": "a",
+   "basis": "same",
+   "from_number": "a lady slid off her seat on to my feet",
+   "from_letter": "a lady slid the length of the seat into my arms"
+  },
+  "3": {
+   "pick": "d",
+   "basis": "same",
+   "from_number": "one of them died before it was light, and lay under our feet",
+   "from_letter": "he died with us"
+  },
+  "4": {
+   "pick": "d",
+   "basis": "same",
+   "from_number": "At daybreak another boat came to us and took us in",
+   "from_letter": "we found some men standing on a boat that was bottom up, and we took them off too"
+  }
+ },
+ "7B": {
+  "1": {
+   "pick": "a",
+   "basis": "fits",
+   "from_number": "She went down evenly",
+   "from_letter": "It went down steadily, and we were rowed off by a sailor"
+  },
+  "2": {
+   "pick": "c",
+   "basis": "same",
+   "from_number": "I could see into a cabin where the bed was still turned down",
+   "from_letter": "In one the bed was turned down"
+  },
+  "3": {
+   "pick": "b",
+   "basis": "fits",
+   "from_number": "the boat was tipped, with the stern up, and a tin of biscuits rolled down",
+   "from_letter": "first the head and then the stern"
+  },
+  "4": {
+   "pick": "d",
+   "basis": "same",
+   "from_number": "we found a collapsible boat, very low, with people standing in water, and took them off",
+   "from_letter": "A proper lifeboat came up near dawn and took us off"
+  }
+ },
+ "7C": {
+  "1": {
+   "pick": "a",
+   "basis": "same",
+   "from_number": "we tied up with two other boats",
+   "from_letter": "we lashed the two together"
+  },
+  "2": {
+   "pick": "b",
+   "basis": "same",
+   "from_number": "I burned the skin off both palms",
+   "from_letter": "It took the skin off my palms"
+  },
+  "3": {
+   "pick": "b",
+   "basis": "same",
+   "from_number": "We had drifted by a big berg and could hear the water sucking under it",
+   "from_letter": "You could hear the water washing at the foot of it"
+  },
+  "4": {
+   "pick": "a",
+   "basis": "fits",
+   "from_number": "The man at the tiller was a quartermaster",
+   "from_letter": "I telephoned to the bridge and was told to bring up a box of signal lights"
+  }
+ }
+}
