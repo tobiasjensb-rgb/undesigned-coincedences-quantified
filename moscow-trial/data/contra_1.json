@@ -1,0 +1,384 @@
+{
+ "P21": {
+  "contradictions": [
+   {
+    "a": "For the first assembly he could not get me a ticket.",
+    "b": "The head of the country did not attend the first one.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "He said that the head of the country must be physically destroyed",
+    "b": "He said our people could come to power only if the head of the country were physically destroyed."
+   },
+   {
+    "a": "He said the shot should be fired at a large international assembly",
+    "b": "The second was that it should be done at an international assembly, so that the shot would be heard throughout the whole world."
+   },
+   {
+    "a": "that I should have no contact with our people in the capital",
+    "b": "without any organisation and without contact with our other people"
+   },
+   {
+    "a": "He said his son would clear this up.",
+    "b": "Another man sought me out on the son's instructions"
+   },
+   {
+    "a": "Again there was no ticket for me, but he would be there himself, so we agreed that he should do it.",
+    "b": "For the second I could not get a ticket for the other man, so only I got in."
+   },
+   {
+    "a": "Later he told me that two messengers had come, at different times.",
+    "b": "After that, messengers came to me from the son twice."
+   },
+   {
+    "a": "The second spoke extremely sharply and said we lacked courage.",
+    "b": "They said that we were not active enough and must speed it up."
+   }
+  ]
+ },
+ "P30": {
+  "contradictions": [
+   {
+    "a": "The head of the country was named first, then the party chief in the northern city, the army minister and others.",
+    "b": "Of all the plans, I knew only of those against the head of the country and the party chief.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I sent the man in charge to the northern city to check up on the people, the situation and how ready they were.",
+    "b": "This man said it would be advisable to check, and that I should be sent. The leader said yes, I absolutely must go."
+   },
+   {
+    "a": "He came back and reported that everything was in order.",
+    "b": "When I came back I reported that everything was in order."
+   }
+  ]
+ },
+ "P08": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "I went to him and gave him the last rites.",
+    "b": "A priest seemed to be attending to him."
+   }
+  ]
+ },
+ "P19": {
+  "contradictions": [
+   {
+    "a": "I passed the letter on at once to the other man.",
+    "b": "That winter, when I was in a distant region, I received from my friend a letter from the exiled leader, written in invisible ink.",
+    "grade": 1
+   },
+   {
+    "a": "I was to find out what he thought of a bloc between our group and another.",
+    "b": "The next year the same leader said our forces were too weak and we should unite with another group.",
+    "grade": 1
+   },
+   {
+    "a": "That autumn, in his apartment, he gave me direct instructions to organise attacks on the head of the country and the army minister.",
+    "b": "A friend was given the same task.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "It was written in invisible ink, in the exiled leader's own handwriting.",
+    "b": "I received from my friend a letter from the exiled leader, written in invisible ink."
+   },
+   {
+    "a": "in the exiled leader's own handwriting",
+    "b": "I knew his handwriting very well and had not the slightest doubt."
+   },
+   {
+    "a": "It said to carry out at once attacks on the head of the country and the army minister.",
+    "b": "the task today is to speed up the killing of the head of the country and the army minister"
+   },
+   {
+    "a": "I passed the letter on at once to the other man.",
+    "b": "I received from my friend a letter from the exiled leader"
+   },
+   {
+    "a": "He told me that the bloc had already been formed, on the basis of terror.",
+    "b": "we were to unite on the basis of terror"
+   }
+  ]
+ },
+ "P25": {
+  "contradictions": [
+   {
+    "a": "It was covered in white tape",
+    "b": "It was a round object covered with what appeared to be cream-coloured insulating tape.",
+    "grade": 1
+   },
+   {
+    "a": "Anyone with normal eyesight would not have missed it.",
+    "b": "I could see a bulge in the right pocket of his denim jeans.",
+    "grade": 1
+   },
+   {
+    "a": "I looked first of all through the window of the car.",
+    "b": "I covered the man again and closed the door gently.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I saw a nail bomb sticking out of the right trouser pocket.",
+    "b": "I could see a bulge in the right pocket of his denim jeans."
+   },
+   {
+    "a": "He had denim clothes on.",
+    "b": "his denim jeans"
+   }
+  ]
+ },
+ "P20": {
+  "contradictions": [
+   {
+    "a": "You could tell the acid bombs by their creamy colour",
+    "b": "I noticed there was a liquid in the bottles, greenish",
+    "grade": 2
+   },
+   {
+    "a": "When the first bottle broke it was about three or four feet from me and almost on top of one of my men. It splashed him on the legs. I smelled acid.",
+    "b": "After a couple had broken I smelt a strong acid smell.",
+    "grade": 1
+   },
+   {
+    "a": "It splashed him on the legs. I smelled acid. I ordered him to shoot at the man if he threw another one.",
+    "b": "He told me to fire at whoever was dropping the acid bombs if I saw him about to throw any more. One of the bottles bounced very close to me and broke.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "He was wearing a white shirt, a dark tie and a suit jacket.",
+    "b": "He had a white shirt on with a blue tie and jacket."
+   },
+   {
+    "a": "I ordered him to shoot at the man if he threw another one.",
+    "b": "He told me to fire at whoever was dropping the acid bombs if I saw him about to throw any more."
+   },
+   {
+    "a": "It splashed him on the legs.",
+    "b": "The liquid covered the front of my trousers from the waist to the knee."
+   },
+   {
+    "a": "heard him fire two shots",
+    "b": "I fired a second shot."
+   },
+   {
+    "a": "There was a man on a balcony on about the second floor of the first block.",
+    "b": "saw a man step back from the edge of a balcony, almost directly above me, 20 to 30 feet up"
+   },
+   {
+    "a": "No more acid bombs were thrown after that.",
+    "b": "After that no more acid bombs came"
+   }
+  ]
+ },
+ "P29": {
+  "contradictions": [
+   {
+    "a": "a young fellow of about 16 or 17 fell in front of me",
+    "b": "I saw a man in a brown suit, with black hair, running over the loose stones of the barricade. He fell back and rolled over onto his face.",
+    "grade": 1
+   },
+   {
+    "a": "He got to within a yard of him when a single shot rang out and he slumped.",
+    "b": "Then another fella walked out and he was shot in the stomach and fell near us.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I thought he was hit somewhere in the head.",
+    "b": "Then a boy came out and I turned and saw him shot in the head."
+   },
+   {
+    "a": "He only got into the open and was shot in the left shoulder.",
+    "b": "There was a hole in his shoulder and I knew he was shot."
+   }
+  ]
+ },
+ "P11": {
+  "contradictions": [
+   {
+    "a": "There was no personal communication. There was communication by mail with his son.",
+    "b": "Before I left he told me to meet the exiled leader's son in a foreign city and give him a report for his father.",
+    "grade": 1
+   },
+   {
+    "a": "I had written him a letter, and a man brought me the reply.",
+    "b": "said he was preparing a letter for our leader at home, but as I was leaving he would not write it",
+    "grade": 1
+   },
+   {
+    "a": "No names were mentioned in it.",
+    "b": "He said the head of the country must be removed, and only by terror. I was to tell this to our leader and nobody else.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "we agreed on a password for people who might be sent",
+    "b": "He gave me a telephone number and a password"
+   },
+   {
+    "a": "I promised to keep in communication with him, and to send information to his father.",
+    "b": "he told me to meet the exiled leader's son in a foreign city and give him a report for his father"
+   }
+  ]
+ },
+ "P06": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P05": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P13": {
+  "contradictions": [
+   {
+    "a": "from the wrapper it looked like gelignite",
+    "b": "It was covered in cream masking tape",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "three cars had been brought to the army post where I was",
+    "b": "Three cars were brought in."
+   },
+   {
+    "a": "The third car was a white Cortina",
+    "b": "the lad in the white Cortina was dead"
+   },
+   {
+    "a": "His head was against the door behind the driver's seat and his feet were on the floor behind the front passenger seat.",
+    "b": "His head was against the rear door behind the driver's seat, and the lower part of his legs hung down so that his feet were on the floor behind the front passenger seat."
+   },
+   {
+    "a": "I could see the bulge in the right trouser pocket",
+    "b": "I saw a cream coloured object sticking slightly out of the right hand trouser pocket."
+   },
+   {
+    "a": "Four nail bombs were found on the body and made safe.",
+    "b": "The technical officer found four nail bombs altogether in the pockets and defused them."
+   },
+   {
+    "a": "I was shown four packages which I was told contained nails and tape",
+    "b": "I kept what was left of each bomb and handed them over later."
+   }
+  ]
+ },
+ "P14": {
+  "contradictions": [
+   {
+    "a": "The next thing I felt was a thud on the left thigh.",
+    "b": "he was shot twice in the leg",
+    "grade": 1
+   },
+   {
+    "a": "One was about twenty yards from me, standing out a few feet from the back wall of the houses",
+    "b": "he was moving toward the soldier, who was taking cover at an armoured car",
+    "grade": 1
+   },
+   {
+    "a": "with a priest bending over him and two other blokes",
+    "b": "I saw a bloke lying on the ground with about 10 people around him",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I turned round, screamed at the soldiers and walked towards them.",
+    "b": "turned and faced the soldiers, shouting"
+   },
+   {
+    "a": "The next thing I felt was a thud on the left thigh.",
+    "b": "he was shot twice in the leg"
+   }
+  ]
+ },
+ "P10": {
+  "contradictions": [
+   {
+    "a": "This was his own opinion, and I did not agree with it.",
+    "b": "When he passed this on he stressed that the instructions came from the exiled leader himself.",
+    "grade": 2
+   },
+   {
+    "a": "I was not in agreement with these instructions",
+    "b": "He said categorically that the head of the country must be killed and that he would be killed.",
+    "grade": 2
+   },
+   {
+    "a": "I accepted them and passed them on to the centre",
+    "b": "At that same meeting he told us that the centre had decided to adopt terror",
+    "grade": 1
+   },
+   {
+    "a": "No names were mentioned in it.",
+    "b": "they also said that the attack on the head of the country must be hastened",
+    "grade": 1
+   },
+   {
+    "a": "I did not leave the bloc officially, but actually I did no work in it.",
+    "b": "I had a conversation with the leader of our group about our further work in connection with the decision on terror",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "When I came back to the capital I told my associates about this conversation.",
+    "b": "One of the leaders of our group told three of us, two men and me, that he had been given instructions in a foreign city, through the exiled leader's son, to go over to terror."
+   },
+   {
+    "a": "The next year I received instructions from the exiled leader himself. I had written him a letter, and a man brought me the reply.",
+    "b": "The next year he received directions from the exiled leader which were brought by another man."
+   }
+  ]
+ },
+ "P24": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P23": {
+  "contradictions": [
+   {
+    "a": "A man was shouting out that he did not want to die.",
+    "b": "I did not hear anyone call for help.",
+    "grade": 1
+   },
+   {
+    "a": "The man who had brought me to the box said he was going to try to reach him",
+    "b": "I assumed he was going to help the wounded man, because he was moving in that direction.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "There were about half a dozen people there taking cover.",
+    "b": "I sheltered by the telephone box."
+   },
+   {
+    "a": "We could hear the cries of wounded at the other end of the shops.",
+    "b": "I became aware of a wounded man lying somewhere over between the shops and the next row of houses."
+   },
+   {
+    "a": "said he was going to try to reach him",
+    "b": "I assumed he was going to help the wounded man"
+   },
+   {
+    "a": "Then he was hit, just about four paces out from the wall.",
+    "b": "He had taken no more than five steps when he fell."
+   }
+  ]
+ }
+}

@@ -1,0 +1,212 @@
+[
+ {
+  "id": "P01",
+  "type": "accepted soldiers",
+  "unit": "S1",
+  "a": "W36",
+  "b": "W10"
+ },
+ {
+  "id": "P02",
+  "type": "accepted civilians",
+  "unit": "C4",
+  "a": "W16",
+  "b": "W06"
+ },
+ {
+  "id": "P03",
+  "type": "trial, other matter",
+  "unit": "M5",
+  "a": "T01",
+  "b": "T15"
+ },
+ {
+  "id": "P04",
+  "type": "trial, same matter",
+  "unit": "M8",
+  "a": "T12",
+  "b": "T09"
+ },
+ {
+  "id": "P05",
+  "type": "trial, same matter",
+  "unit": "M6",
+  "a": "T11",
+  "b": "T15"
+ },
+ {
+  "id": "P06",
+  "type": "trial, other matter",
+  "unit": "M3",
+  "a": "T10",
+  "b": "T08"
+ },
+ {
+  "id": "P07",
+  "type": "trial, other matter",
+  "unit": "M1",
+  "a": "T03",
+  "b": "T14"
+ },
+ {
+  "id": "P08",
+  "type": "accepted civilians",
+  "unit": "C1",
+  "a": "W38",
+  "b": "W26"
+ },
+ {
+  "id": "P09",
+  "type": "trial, same matter",
+  "unit": "M4",
+  "a": "T07",
+  "b": "T08"
+ },
+ {
+  "id": "P10",
+  "type": "trial, same matter",
+  "unit": "M7",
+  "a": "T13",
+  "b": "T06"
+ },
+ {
+  "id": "P11",
+  "type": "trial, other matter",
+  "unit": "M7",
+  "a": "T13",
+  "b": "T09"
+ },
+ {
+  "id": "P12",
+  "type": "accepted civilians",
+  "unit": "C5",
+  "a": "W14",
+  "b": "W46"
+ },
+ {
+  "id": "P13",
+  "type": "accepted soldiers",
+  "unit": "S2",
+  "a": "W07",
+  "b": "W31"
+ },
+ {
+  "id": "P14",
+  "type": "accepted civilians",
+  "unit": "C2",
+  "a": "W08",
+  "b": "W13"
+ },
+ {
+  "id": "P15",
+  "type": "trial, other matter",
+  "unit": "M2",
+  "a": "T05",
+  "b": "T02"
+ },
+ {
+  "id": "P16",
+  "type": "accepted civilians",
+  "unit": "C3",
+  "a": "W35",
+  "b": "W44"
+ },
+ {
+  "id": "P17",
+  "type": "trial, same matter",
+  "unit": "M5",
+  "a": "T01",
+  "b": "T16"
+ },
+ {
+  "id": "P18",
+  "type": "accepted soldiers",
+  "unit": "S5",
+  "a": "W03",
+  "b": "W11"
+ },
+ {
+  "id": "P19",
+  "type": "trial, same matter",
+  "unit": "M1",
+  "a": "T03",
+  "b": "T04"
+ },
+ {
+  "id": "P20",
+  "type": "accepted soldiers",
+  "unit": "S6",
+  "a": "W09",
+  "b": "W41"
+ },
+ {
+  "id": "P21",
+  "type": "trial, same matter",
+  "unit": "M2",
+  "a": "T05",
+  "b": "T14"
+ },
+ {
+  "id": "P22",
+  "type": "accepted soldiers",
+  "unit": "S4",
+  "a": "W25",
+  "b": "W24"
+ },
+ {
+  "id": "P23",
+  "type": "accepted civilians",
+  "unit": "C8",
+  "a": "W01",
+  "b": "W42"
+ },
+ {
+  "id": "P24",
+  "type": "trial, other matter",
+  "unit": "M8",
+  "a": "T12",
+  "b": "T04"
+ },
+ {
+  "id": "P25",
+  "type": "accepted soldiers",
+  "unit": "S3",
+  "a": "W05",
+  "b": "W40"
+ },
+ {
+  "id": "P26",
+  "type": "trial, other matter",
+  "unit": "M6",
+  "a": "T11",
+  "b": "T06"
+ },
+ {
+  "id": "P27",
+  "type": "trial, same matter",
+  "unit": "M3",
+  "a": "T10",
+  "b": "T02"
+ },
+ {
+  "id": "P28",
+  "type": "accepted civilians",
+  "unit": "C6",
+  "a": "W18",
+  "b": "W30"
+ },
+ {
+  "id": "P29",
+  "type": "accepted civilians",
+  "unit": "C7",
+  "a": "W19",
+  "b": "W37"
+ },
+ {
+  "id": "P30",
+  "type": "trial, other matter",
+  "unit": "M4",
+  "a": "T07",
+  "b": "T16"
+ }
+]

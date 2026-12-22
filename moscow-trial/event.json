@@ -1,0 +1,115 @@
+{
+ "files": 2,
+ "loose_files": 2,
+ "prompts": {
+  "statements": "statements by people who say they saw or took part in something serious together with others",
+  "pair": "In every pair both speakers claim to have seen or taken part in the same events.",
+  "look": "Look at who did what and where, who was present, objects and messages, positions and movements, the number and order of things, what was said, and what happened before and afterwards.",
+  "matter": "of the same events"
+ },
+ "compare": [
+  [
+   "answered",
+   [
+    "trial, same matter"
+   ],
+   [
+    "accepted soldiers",
+    "accepted civilians"
+   ]
+  ],
+  [
+   "answered",
+   [
+    "trial, same matter"
+   ],
+   [
+    "accepted soldiers"
+   ]
+  ],
+  [
+   "answered",
+   [
+    "trial, same matter"
+   ],
+   [
+    "accepted civilians"
+   ]
+  ],
+  [
+   "answered",
+   [
+    "trial, same matter"
+   ],
+   [
+    "trial, other matter"
+   ]
+  ],
+  [
+   "answered",
+   [
+    "accepted soldiers",
+    "accepted civilians"
+   ],
+   [
+    "trial, other matter"
+   ]
+  ],
+  [
+   "clash share",
+   [
+    "accepted soldiers",
+    "accepted civilians"
+   ],
+   [
+    "trial, same matter"
+   ]
+  ],
+  [
+   "clash share",
+   [
+    "accepted soldiers"
+   ],
+   [
+    "trial, same matter"
+   ]
+  ],
+  [
+   "clash share",
+   [
+    "accepted civilians"
+   ],
+   [
+    "trial, same matter"
+   ]
+  ],
+  [
+   "clash share",
+   [
+    "trial, other matter"
+   ],
+   [
+    "trial, same matter"
+   ]
+  ],
+  [
+   "agreements",
+   [
+    "trial, same matter"
+   ],
+   [
+    "accepted soldiers",
+    "accepted civilians"
+   ]
+  ],
+  [
+   "agreements",
+   [
+    "trial, same matter"
+   ],
+   [
+    "trial, other matter"
+   ]
+  ]
+ ]
+}

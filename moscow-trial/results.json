@@ -1,0 +1,191 @@
+{
+ "opus": {
+  "means": {
+   "answered": {
+    "accepted soldiers": 0.264,
+    "accepted civilians": 0.238,
+    "trial, other matter": 0.055,
+    "trial, same matter": 0.141
+   },
+   "contradictions": {
+    "accepted soldiers": 2.667,
+    "accepted civilians": 2,
+    "trial, other matter": 0.625,
+    "trial, same matter": 1.875
+   },
+   "agreements": {
+    "accepted soldiers": 4.833,
+    "accepted civilians": 2.5,
+    "trial, other matter": 0.625,
+    "trial, same matter": 3.25
+   },
+   "clear contradictions": {
+    "accepted soldiers": 0.667,
+    "accepted civilians": 0,
+    "trial, other matter": 0,
+    "trial, same matter": 0.25
+   },
+   "clash share": {
+    "accepted soldiers": 0.362,
+    "accepted civilians": 0.41,
+    "trial, same matter": 0.309,
+    "trial, other matter": 0.483
+   }
+  },
+  "higher": {
+   "answered: trial, same matter > accepted soldiers + accepted civilians": [
+    0.237,
+    0.04,
+    0.473
+   ],
+   "answered: trial, same matter > accepted soldiers": [
+    0.188,
+    0,
+    0.448
+   ],
+   "answered: trial, same matter > accepted civilians": [
+    0.273,
+    0.062,
+    0.539
+   ],
+   "answered: trial, same matter > trial, other matter": [
+    0.75,
+    0.477,
+    0.953
+   ],
+   "answered: accepted soldiers + accepted civilians > trial, other matter": [
+    0.933,
+    0.821,
+    1
+   ],
+   "clash share: accepted soldiers + accepted civilians > trial, same matter": [
+    0.617,
+    0.337,
+    0.878
+   ],
+   "clash share: accepted soldiers > trial, same matter": [
+    0.583,
+    0.238,
+    0.881
+   ],
+   "clash share: accepted civilians > trial, same matter": [
+    0.643,
+    0.339,
+    0.911
+   ],
+   "clash share: trial, other matter > trial, same matter": [
+    0.625,
+    0.232,
+    1
+   ],
+   "agreements: trial, same matter > accepted soldiers + accepted civilians": [
+    0.482,
+    0.223,
+    0.75
+   ],
+   "agreements: trial, same matter > trial, other matter": [
+    0.859,
+    0.656,
+    1
+   ]
+  }
+ },
+ "haiku": {
+  "means": {
+   "answered": {
+    "accepted soldiers": 0.264,
+    "accepted civilians": 0.238,
+    "trial, other matter": 0.055,
+    "trial, same matter": 0.141
+   },
+   "contradictions": {
+    "accepted soldiers": 2.333,
+    "accepted civilians": 0.375,
+    "trial, other matter": 0.375,
+    "trial, same matter": 0.75
+   },
+   "agreements": {
+    "accepted soldiers": 2.667,
+    "accepted civilians": 1.125,
+    "trial, other matter": 1.125,
+    "trial, same matter": 2
+   },
+   "clear contradictions": {
+    "accepted soldiers": 0.5,
+    "accepted civilians": 0,
+    "trial, other matter": 0.125,
+    "trial, same matter": 0.375
+   },
+   "clash share": {
+    "accepted soldiers": 0.458,
+    "accepted civilians": 0.19,
+    "trial, other matter": 0.167,
+    "trial, same matter": 0.217
+   }
+  },
+  "higher": {
+   "answered: trial, same matter > accepted soldiers + accepted civilians": [
+    0.237,
+    0.04,
+    0.473
+   ],
+   "answered: trial, same matter > accepted soldiers": [
+    0.188,
+    0,
+    0.448
+   ],
+   "answered: trial, same matter > accepted civilians": [
+    0.273,
+    0.062,
+    0.539
+   ],
+   "answered: trial, same matter > trial, other matter": [
+    0.75,
+    0.477,
+    0.953
+   ],
+   "answered: accepted soldiers + accepted civilians > trial, other matter": [
+    0.933,
+    0.821,
+    1
+   ],
+   "clash share: accepted soldiers + accepted civilians > trial, same matter": [
+    0.625,
+    0.385,
+    0.837
+   ],
+   "clash share: accepted soldiers > trial, same matter": [
+    0.802,
+    0.552,
+    0.979
+   ],
+   "clash share: accepted civilians > trial, same matter": [
+    0.473,
+    0.214,
+    0.741
+   ],
+   "clash share: trial, other matter > trial, same matter": [
+    0.445,
+    0.188,
+    0.711
+   ],
+   "agreements: trial, same matter > accepted soldiers + accepted civilians": [
+    0.562,
+    0.33,
+    0.786
+   ],
+   "agreements: trial, same matter > trial, other matter": [
+    0.828,
+    0.625,
+    1
+   ]
+  }
+ },
+ "pairs": {
+  "accepted civilians": 8,
+  "accepted soldiers": 6,
+  "trial, other matter": 8,
+  "trial, same matter": 8
+ },
+ "loose ends per statement": 7.9
+}

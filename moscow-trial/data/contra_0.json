@@ -1,0 +1,366 @@
+{
+ "P12": {
+  "contradictions": [
+   {
+    "a": "put my right hand up to stop the soldiers from shooting",
+    "b": "He was beckoning to someone I could not see, slowly waving his hands back towards his face.",
+    "grade": 1
+   },
+   {
+    "a": "There were two other bodies, one on either side of him, on their backs.",
+    "b": "He was quite flat and never raised any part of his body, not even his head, just pushed himself.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "the bullets were hitting the stones",
+    "b": "I saw a puff of dust rise off it at the same instant as the noise"
+   },
+   {
+    "a": "I heard more shots and I went down on the ground.",
+    "b": "The man fell backwards."
+   },
+   {
+    "a": "I was not carrying anything.",
+    "b": "I could see his palms and there was nothing in them."
+   }
+  ]
+ },
+ "P26": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "The head of the country had to be put out of the way first.",
+    "b": "in the first place to make an attack on the head of the country"
+   }
+  ]
+ },
+ "P15": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P18": {
+  "contradictions": [
+   {
+    "a": "The top part of the zip of his trousers was undone and his clothes were disarranged there, where there seemed to be blood.",
+    "b": "He was covered up to the neck by a dark blanket",
+    "grade": 2
+   }
+  ],
+  "agreements": [
+   {
+    "a": "holding on to the wing mirror of a second car",
+    "b": "holding the wing mirror to stop it from rolling back down the street"
+   },
+   {
+    "a": "He shouted to me that the car had no brakes",
+    "b": "said that he had no handbrake"
+   },
+   {
+    "a": "there was a dead body in the back",
+    "b": "I've got a dead man in the back."
+   },
+   {
+    "a": "I got into the driver's seat and drove the car forward through the barrier.",
+    "b": "He came down, got into the car and drove it up through the barrier."
+   }
+  ]
+ },
+ "P04": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "It said the head of the country \"must be removed\".",
+    "b": "He said the head of the country must be removed, and only by terror."
+   }
+  ]
+ },
+ "P16": {
+  "contradictions": [
+   {
+    "a": "a girl was shot beside me",
+    "b": "The woman who had pushed me was lying on the ground bleeding.",
+    "grade": 1
+   },
+   {
+    "a": "where about twenty other people were standing",
+    "b": "Just then a woman ran across my path.",
+    "grade": 1
+   },
+   {
+    "a": "She was picked up instantly",
+    "b": "I ran back and pulled her towards the cover of the wall.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "taken to the last house on the left-hand side of the street",
+    "b": "The fellow and I carried her to a house in the side street."
+   }
+  ]
+ },
+ "P28": {
+  "contradictions": [
+   {
+    "a": "I could see three unarmed men lying on the ground in the courtyard.",
+    "b": "I saw 13 or 14 people come running out of the alleyway from the courtyard. The last one to run out suddenly fell down.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "the one with the eye wound looked up at us",
+    "b": "When he was on the ground he lifted his head and tried to look round."
+   },
+   {
+    "a": "I knew then that he had been shot again",
+    "b": "It was in my mind that he had been shot while he was lying there"
+   },
+   {
+    "a": "I could see that he was dead",
+    "b": "I believed then that he was dead."
+   },
+   {
+    "a": "three unarmed men",
+    "b": "I did not see any weapon of any sort in his hand."
+   }
+  ]
+ },
+ "P03": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P07": {
+  "contradictions": [
+   {
+    "a": "There could be no acting on one's own",
+    "b": "I was to go and do it personally, without help, without any organisation and without contact with our other people",
+    "grade": 1
+   }
+  ],
+  "agreements": []
+ },
+ "P01": {
+  "contradictions": [
+   {
+    "a": "without injuring him",
+    "b": "grazed his chest",
+    "grade": 2
+   },
+   {
+    "a": "I fired one round as I was still raising it from the hip, and he fired at the same time.",
+    "b": "My sergeant and I each fired one 7.62 round at the gunman.",
+    "grade": 1
+   },
+   {
+    "a": "He was about 5 foot 8",
+    "b": "He was about five foot six tall",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "A man stepped around the corner of two streets ahead.",
+    "b": "I saw a male person step round the corner of the junction"
+   },
+   {
+    "a": "a light brownish quilted anorak",
+    "b": "He was wearing a light brown anorak"
+   },
+   {
+    "a": "a white scarf or handkerchief round his neck",
+    "b": "had a white handkerchief round his neck"
+   },
+   {
+    "a": "with very dark hair",
+    "b": "with long black hair"
+   },
+   {
+    "a": "I fired one round",
+    "b": "My sergeant and I each fired one 7.62 round"
+   },
+   {
+    "a": "His shot hit the wall above my head",
+    "b": "The round bounced off a wall"
+   },
+   {
+    "a": "It had gone through his flak jacket from side to side",
+    "b": "It passed from side to side through his flak jacket"
+   },
+   {
+    "a": "I do not think I hit him.",
+    "b": "I do not know if I hit him"
+   }
+  ]
+ },
+ "P02": {
+  "contradictions": [
+   {
+    "a": "I was standing with my back to the back of the shops",
+    "b": "The second man was crouching at the little wall",
+    "grade": 1
+   },
+   {
+    "a": "Suddenly I felt a heavy pain in my right arm",
+    "b": "I saw him clutch his stomach",
+    "grade": 1
+   },
+   {
+    "a": "I heard gunfire, and I heard that a youth I knew had been shot, and I ran back out.",
+    "b": "The shot that soldier fired was the first shot I heard that day.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I saw soldiers jump out and take up firing positions at the front of it.",
+    "b": "One soldier ran to the front nearside wheel and took up a firing position."
+   },
+   {
+    "a": "I jumped over the small wall at the back of the shops.",
+    "b": "the little wall that divides the service area of the shops from the car park"
+   },
+   {
+    "a": "I stumbled along bent over",
+    "b": "bend over"
+   }
+  ]
+ },
+ "P27": {
+  "contradictions": [
+   {
+    "a": "I knew that two of the country's leaders were coming",
+    "b": "a possible visit there by one of the ministers",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "They already had a group, the two of them and a foreign engineer-architect.",
+    "b": "an armed group organised by a foreigner"
+   },
+   {
+    "a": "I tried to meet them at the works and attack them",
+    "b": "When the man from the group was going to a tractor works in another city, I told him to use a possible visit there by one of the ministers to make an attempt on his life."
+   },
+   {
+    "a": "in winter, my friend from abroad told me to shoot another leader",
+    "b": "Later, in winter, I gave him instructions for an attack on another leader."
+   },
+   {
+    "a": "at the spring demonstration in the northern city",
+    "b": "be connected with a group in the northern city"
+   }
+  ]
+ },
+ "P09": {
+  "contradictions": [
+   {
+    "a": "In the autumn five of us met at a place outside the capital",
+    "b": "One summer there was a meeting of our centre in our villa outside the capital.",
+    "grade": 1
+   },
+   {
+    "a": "five of us met",
+    "b": "Six of us were present.",
+    "grade": 1
+   },
+   {
+    "a": "one of the men was put in charge of the practical side",
+    "b": "one man was instructed to carry out an attack in the capital and another in the northern city",
+    "grade": 1
+   },
+   {
+    "a": "We had banked on difficulties in the country growing",
+    "b": "We had counted on a split in the party",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "my closest colleague and I were sent into exile",
+    "b": "my colleague and I were sent into exile"
+   },
+   {
+    "a": "A joint centre was formed.",
+    "b": "the union with the exiled leader's people was an accomplished fact"
+   },
+   {
+    "a": "The head of the country was named first, then the party chief in the northern city",
+    "b": "It was decided to hasten the killing of the head of the country and of the party chief in the northern city."
+   },
+   {
+    "a": "He came back and reported that everything was in order.",
+    "b": "I learned all the details of that group's preparations from a report by one of our men"
+   }
+  ]
+ },
+ "P22": {
+  "contradictions": [
+   {
+    "a": "The kneeling soldier then fired two deliberate shots",
+    "b": "fired one round from his SLR at the man",
+    "grade": 2
+   },
+   {
+    "a": "He was a few paces out from the end of the left-hand block, near the telephone kiosk, where a small group was gathered.",
+    "b": "I then saw a man in a long dark coat come trotting across from the courtyard towards the flats.",
+    "grade": 1
+   },
+   {
+    "a": "near the telephone kiosk",
+    "b": "He lay sprawled between two trees.",
+    "grade": 1
+   },
+   {
+    "a": "I heard two or three quick pistol shots from the area of the tall flats.",
+    "b": "Then I heard several more shots, from a low velocity weapon, probably a pistol, over in the area of the side street.",
+    "grade": 1
+   },
+   {
+    "a": "Two armoured vehicles came along the main road and stopped out of my sight behind the flats. The crowd, around 200, panicked and went in all directions.",
+    "b": "The people at the meeting dispersed immediately, and so did those in the main road.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "The third was kneeling at the corner, by the lamp post",
+    "b": "He knelt down by a lamppost"
+   },
+   {
+    "a": "As he did I saw a man fall.",
+    "b": "who fell to the ground"
+   },
+   {
+    "a": "I saw nothing in his hands.",
+    "b": "So far as I could see he was not carrying a weapon"
+   }
+  ]
+ },
+ "P17": {
+  "contradictions": [
+   {
+    "a": "The groups there began to shadow the party chief and waited for the right moment.",
+    "b": "One said he had set up a regular watch over the party chief",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "went to the northern city in the autumn, to check how the preparations were getting on",
+    "b": "This man said it would be advisable to check, and that I should be sent."
+   },
+   {
+    "a": "The groups there began to shadow the party chief",
+    "b": "One said he had set up a regular watch over the party chief"
+   },
+   {
+    "a": "in the first place against the head of the country and the party chief in the northern city",
+    "b": "I knew only of those against the head of the country and the party chief"
+   }
+  ]
+ }
+}
