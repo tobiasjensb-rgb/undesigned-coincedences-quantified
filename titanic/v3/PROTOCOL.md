@@ -47,3 +47,9 @@ Two matching readers said that they recognised witnesses and boats from memory, 
 coincidence. So a separate reader now names the speaker and boat of each statement from memory. Matching is reported
 apart for boats where that reader placed both witnesses, one or neither. The main result counts only if it also holds
 where at most one was placed.
+
+## Added after the matching was scored
+
+The Opus reader placed all 24 real witnesses in the right boat from memory, so the matching result (72 of 72) says
+nothing about coincidences. Two follow-ups, planned with that result known: the same matching and recognition tasks for
+Haiku, a smaller model that may remember less, and a script that matches on shared uncommon words and has no memory.

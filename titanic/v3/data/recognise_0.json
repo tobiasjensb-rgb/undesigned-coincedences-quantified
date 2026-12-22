@@ -1,0 +1,146 @@
+{
+ "S39": {
+  "real": true,
+  "speaker": "Wheelton",
+  "boat": "11",
+  "confidence": 95
+ },
+ "S67": {
+  "real": false,
+  "speaker": "",
+  "boat": "",
+  "confidence": 0
+ },
+ "S06": {
+  "real": true,
+  "speaker": "Archer",
+  "boat": "16",
+  "confidence": 96
+ },
+ "S24": {
+  "real": false,
+  "speaker": "",
+  "boat": "",
+  "confidence": 0
+ },
+ "S36": {
+  "real": false,
+  "speaker": "",
+  "boat": "",
+  "confidence": 0
+ },
+ "S63": {
+  "real": false,
+  "speaker": "",
+  "boat": "",
+  "confidence": 0
+ },
+ "S29": {
+  "real": true,
+  "speaker": "Haines",
+  "boat": "9",
+  "confidence": 97
+ },
+ "S42": {
+  "real": true,
+  "speaker": "Hichens",
+  "boat": "6",
+  "confidence": 99
+ },
+ "S56": {
+  "real": false,
+  "speaker": "",
+  "boat": "",
+  "confidence": 0
+ },
+ "S60": {
+  "real": false,
+  "speaker": "",
+  "boat": "",
+  "confidence": 0
+ },
+ "S14": {
+  "real": false,
+  "speaker": "",
+  "boat": "",
+  "confidence": 0
+ },
+ "S15": {
+  "real": true,
+  "speaker": "Olliver",
+  "boat": "5",
+  "confidence": 97
+ },
+ "S41": {
+  "real": false,
+  "speaker": "",
+  "boat": "A",
+  "confidence": 10
+ },
+ "S52": {
+  "real": true,
+  "speaker": "Perkis",
+  "boat": "4",
+  "confidence": 97
+ },
+ "S08": {
+  "real": false,
+  "speaker": "",
+  "boat": "",
+  "confidence": 0
+ },
+ "S23": {
+  "real": true,
+  "speaker": "Osman",
+  "boat": "2",
+  "confidence": 97
+ },
+ "S61": {
+  "real": false,
+  "speaker": "",
+  "boat": "",
+  "confidence": 0
+ },
+ "S55": {
+  "real": true,
+  "speaker": "Gracie",
+  "boat": "B",
+  "confidence": 99
+ },
+ "S22": {
+  "real": true,
+  "speaker": "Ray",
+  "boat": "13",
+  "confidence": 98
+ },
+ "S32": {
+  "real": true,
+  "speaker": "Lowe",
+  "boat": "14",
+  "confidence": 99
+ },
+ "S40": {
+  "real": false,
+  "speaker": "",
+  "boat": "C",
+  "confidence": 8
+ },
+ "S01": {
+  "real": false,
+  "speaker": "",
+  "boat": "",
+  "confidence": 0
+ },
+ "S35": {
+  "real": true,
+  "speaker": "Buley",
+  "boat": "10",
+  "confidence": 97
+ },
+ "S27": {
+  "real": true,
+  "speaker": "Symons",
+  "boat": "1",
+  "confidence": 93
+ }
+}

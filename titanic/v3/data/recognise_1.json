@@ -1,0 +1,146 @@
+{
+ "S37": {
+  "real": true,
+  "speaker": "Etches",
+  "boat": "5",
+  "confidence": 97
+ },
+ "S30": {
+  "real": false,
+  "speaker": "",
+  "boat": "B",
+  "confidence": 70
+ },
+ "S71": {
+  "real": true,
+  "speaker": "Bride",
+  "boat": "B",
+  "confidence": 97
+ },
+ "S70": {
+  "real": true,
+  "speaker": "Andrews",
+  "boat": "16",
+  "confidence": 95
+ },
+ "S45": {
+  "real": true,
+  "speaker": "Peuchen",
+  "boat": "6",
+  "confidence": 99
+ },
+ "S03": {
+  "real": true,
+  "speaker": "Burke",
+  "boat": "10",
+  "confidence": 97
+ },
+ "S68": {
+  "real": false,
+  "speaker": "",
+  "boat": "12",
+  "confidence": 30
+ },
+ "S19": {
+  "real": false,
+  "speaker": "",
+  "boat": "15",
+  "confidence": 22
+ },
+ "S21": {
+  "real": false,
+  "speaker": "",
+  "boat": "3",
+  "confidence": 40
+ },
+ "S04": {
+  "real": false,
+  "speaker": "",
+  "boat": "14",
+  "confidence": 62
+ },
+ "S64": {
+  "real": false,
+  "speaker": "",
+  "boat": "7",
+  "confidence": 40
+ },
+ "S65": {
+  "real": false,
+  "speaker": "",
+  "boat": "16",
+  "confidence": 20
+ },
+ "S38": {
+  "real": false,
+  "speaker": "",
+  "boat": "13",
+  "confidence": 80
+ },
+ "S12": {
+  "real": true,
+  "speaker": "Cunningham",
+  "boat": "4",
+  "confidence": 97
+ },
+ "S51": {
+  "real": true,
+  "speaker": "Crowe",
+  "boat": "14",
+  "confidence": 98
+ },
+ "S07": {
+  "real": true,
+  "speaker": "Stengel",
+  "boat": "1",
+  "confidence": 98
+ },
+ "S10": {
+  "real": true,
+  "speaker": "Ward",
+  "boat": "9",
+  "confidence": 97
+ },
+ "S02": {
+  "real": true,
+  "speaker": "Brice",
+  "boat": "11",
+  "confidence": 97
+ },
+ "S54": {
+  "real": true,
+  "speaker": "Barrett",
+  "boat": "13",
+  "confidence": 98
+ },
+ "S09": {
+  "real": false,
+  "speaker": "",
+  "boat": "3",
+  "confidence": 15
+ },
+ "S46": {
+  "real": false,
+  "speaker": "",
+  "boat": "8",
+  "confidence": 35
+ },
+ "S62": {
+  "real": false,
+  "speaker": "",
+  "boat": "10",
+  "confidence": 35
+ },
+ "S66": {
+  "real": true,
+  "speaker": "Boxhall",
+  "boat": "2",
+  "confidence": 99
+ },
+ "S53": {
+  "real": false,
+  "speaker": "",
+  "boat": "4",
+  "confidence": 85
+ }
+}
