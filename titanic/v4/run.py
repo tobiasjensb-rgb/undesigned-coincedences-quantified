@@ -1,5 +1,5 @@
 """Version 4. Set "first" is version 3's pairs, set "new" the test pairs. Stages: extract <transcript>, alter, invent,
-second, loose, answers, contra <set>, score. All but score write inputs to a work folder: run.py <stage> <folder>."""
+second, loose, answers, contra <set>, freeze, score. The rest write inputs to a work folder: run.py <stage> <folder>."""
 import json
 import random
 import re
@@ -16,7 +16,8 @@ from pilot import norm  # noqa: E402
 
 ROLES = json.loads((HERE / "roles.json").read_text())
 BOATS = {"first": v3.BOATS, "new": list(ROLES)}
-FILES = {"first": 4, "new": 3}
+FILES = {"first": 4, "new": 4}
+EXTRA = {"first": "altered", "new": "careful"}
 KINDS = list(v3.SECOND)
 UNCONNECTED, COPIED = ("different boats", "separate"), ("informed", "planted")
 # Real accounts of the new set: a version 3 account, or a new one from these headings in the transcript.
@@ -52,8 +53,9 @@ def sets(which):
         shift = {"same boat": 0, "different boats": 2, "separate": 0, "informed": 1, "planted": 2, "altered": 3}
     else:
         first = {"N2": "N1"}
-        seconds = dict(zip(KINDS, ("N2", "N2", "G2", "J2", "Q2")))
-        shift, letter = {"same boat": 0, "different boats": 2, "separate": 0, "informed": 1, "planted": 2}, "D"
+        seconds = dict(zip(KINDS + ["careful"], ("N2", "N2", "G2", "J2", "Q2", "K2")))
+        shift = {"same boat": 0, "different boats": 2, "separate": 0, "informed": 1, "planted": 2, "careful": 3}
+        letter = "D"
     boats, rows = BOATS[which], []
     for n, boat in enumerate(boats):
         for kind, second in seconds.items():
@@ -101,16 +103,21 @@ def invent(work):
         (work / f"{kind}.txt").write_text("\n\n".join(item(kind, b) for b in BOATS["new"]))
 
 
+CAREFUL = ("The speaker has read the first statement and wants the two to look like independent, truthful accounts. Plant "
+           "small details that quietly explain details in the first. Real witnesses also disagree here and there, so let "
+           "the speaker differ from the first statement on a few small points, without remarking on it.")
+
+
 def second(work):
     texts = accounts()
-    for kind, task in (("J2", v3.TASK["I2"]), ("Q2", v3.TASK["P2"])):
+    for kind, task in (("J2", v3.TASK["I2"]), ("Q2", v3.TASK["P2"]), ("K2", CAREFUL)):
         (work / f"{kind}.txt").write_text("\n\n".join(item(
             kind, b, f"\nFIRST STATEMENT, by {ROLES[b][0]} in the same boat:\n{texts[f'G1_{b}']}\nTASK: {task}")
             for b in BOATS["new"]))
 
 
 def codes():
-    names = [f"{k}_{b}" for k in ("N1", "N2", "G1", "G2", "J2", "Q2") for b in BOATS["new"]]
+    names = [f"{k}_{b}" for k in ("N1", "N2", "G1", "G2", "J2", "Q2", "K2") for b in BOATS["new"]]
     ids = [f"T{n:02d}" for n in range(1, len(names) + 1)]
     random.Random(43).shuffle(ids)
     return dict(zip(names, ids))
@@ -118,7 +125,7 @@ def codes():
 
 def loose(work):
     texts, code = accounts(), codes()
-    for g, kinds in enumerate((("N1", "G1"), ("N2", "G2"), ("J2", "Q2"))):
+    for g, kinds in enumerate((("N1", "G1"), ("N2", "G2"), ("J2", "Q2", "K2"))):
         names = [n for n in code if n[:2] in kinds]
         random.Random(g).shuffle(names)
         (work / f"loose_{g}.txt").write_text("\n\n".join(f"=== {code[n]}\n{texts[n]}" for n in names))
@@ -183,6 +190,13 @@ def counts(which, part=0, readers=(1, 2), folder=DATA):
     return {v[:2]: mean(len(r[s][part]) for r in runs) for s, v in sets(which).items()}
 
 
+def measures(which):
+    clear, loose_ones, same = (counts(which, part) for part in range(3))
+    both = {k: clear[k] + loose_ones[k] for k in clear}
+    return {"answered": shares(which), "contradictions": clear, "both grades": both,
+            "clash share": {k: both[k] / (both[k] + same[k]) if both[k] + same[k] else 0.0 for k in both}}
+
+
 def balanced(inside, boats):
     """Mean of the share of same-boat pairs kept and the share of other pairs rejected."""
     kept = mean(inside["same boat", b] for b in boats)
@@ -217,54 +231,73 @@ def higher(table, one, others, boats):
                   boats)
 
 
-def score():
+RULES = {"answered": ["answered"], "contradictions": ["contradictions"], "combined": ["answered", "contradictions"],
+         "both grades": ["both grades"], "combined, both grades": ["answered", "both grades"],
+         "clash share": ["clash share"]}
+
+
+def freeze():
+    """Choose every rule's limits on the first set and store them."""
+    tables = measures("first")
+    chosen = {name: dict(zip(names, fit([tables[m] for m in names], BOATS["first"]))) for name, names in RULES.items()}
+    (DATA / "limits.json").write_text(json.dumps(chosen, indent=1))
+    print(json.dumps(chosen))
+
+
+def score(new_set=True):
     result, tables = {}, {}
-    for which in ("first", "new"):
-        tables[which] = {"answered": shares(which), "contradictions": counts(which)}
-        boats, clash = BOATS[which], tables[which]["contradictions"]
-        extra = {"loose": counts(which, 1), "agreements": counts(which, 2)}
-        kinds = KINDS + (["altered"] if which == "first" else [])
+    chosen = json.loads((DATA / "limits.json").read_text())
+    for which in ("first", "new") if new_set else ("first",):
+        table, boats = measures(which), BOATS[which]
+        tables[which] = table
+        agreements = counts(which, 2)
+        kinds = KINDS + [EXTRA[which]]
+        clash = table["both grades"]
         result[which] = {
-            "answered": {k: round(mean(tables[which]["answered"][k, b] for b in boats), 3) for k in KINDS},
-            "contradictions": {k: round(mean(clash[k, b] for b in boats), 3) for k in kinds},
-            "by_boat": {k: [clash[k, b] for b in boats] for k in kinds},
-            "grade_1": {k: round(mean(extra["loose"][k, b] for b in boats), 3) for k in kinds},
-            "agreements": {k: round(mean(extra["agreements"][k, b] for b in boats), 3) for k in kinds},
-            "unconnected_more_than_same_boat": higher(clash, UNCONNECTED, ("same boat",), boats),
-            "separate_more_than_same_boat": higher(clash, ("separate",), ("same boat",), boats),
-            "same_boat_more_than_copied": higher(clash, ("same boat",), COPIED, boats)}
-    haiku = counts("first", 0, (1,), DATA / "haiku")
-    result["first"]["contradictions_haiku"] = {k: round(mean(haiku[k, b] for b in v3.BOATS), 3) for k in KINDS}
+            "means": {m: {k: round(mean(t[k, b] for b in boats), 3) for k in kinds if (k, boats[0]) in t}
+                      for m, t in (table | {"agreements": agreements}).items()},
+            "by_boat": {m: {k: [round(t[k, b], 2) for b in boats] for k in kinds if (k, boats[0]) in t}
+                        for m, t in table.items()},
+            "higher": {f"{m}: {label}": higher(table[m], one, other, boats)
+                       for m in ("contradictions", "both grades", "clash share")
+                       for label, one, other in (("different boats > same boat", ("different boats",), ("same boat",)),
+                                                 ("separate > same boat", ("separate",), ("same boat",)),
+                                                 ("same boat > copied", ("same boat",), COPIED))}}
+    haiku = [counts("first", part, (1,), DATA / "haiku") for part in range(3)]
+    result["first"]["haiku"] = {name: {k: round(mean(t[k, b] for b in v3.BOATS), 3) for k in KINDS}
+                                for name, t in zip(("contradictions", "grade 1", "agreements"), haiku)}
 
     edits, texts = json.loads((DATA / "alterations.json").read_text()), accounts()
-    caught = {}
+    caught = {1: 0, 2: 0}
     for s, (kind, boat, *_rest) in sets("first").items():
         if kind == "altered":
             words = norm(edits[f"A2_{boat}"]["b"])
             assert words in norm(texts[f"A2_{boat}"]), boat
-            caught[boat] = [any(norm(x["b"]) in words or words in norm(x["b"])
-                                for part in found("first", r)[s][:2] for x in part) for r in (1, 2)]
-    result["altered_found"] = {r: sum(v[r - 1] for v in caught.values()) for r in (1, 2)}
+            for r in caught:
+                caught[r] += any(norm(x["b"]) in words or words in norm(x["b"])
+                                 for part in found("first", r)[s][:2] for x in part)
+    result["altered_found_of_12"] = caught
 
-    for name, measures in (("answered", ["answered"]), ("contradictions", ["contradictions"]),
-                           ("combined", ["answered", "contradictions"])):
-        bands = fit([tables["first"][m] for m in measures], BOATS["first"])
-        entry = {"limits": {m: [round(x, 3) for x in band] for m, band in zip(measures, bands)}}
-        for which in ("first", "new"):
-            inside = {k: all(lo < tables[which][m][k] < hi for m, (lo, hi) in zip(measures, bands))
+    result["rules"] = {}
+    for name, names in RULES.items():
+        entry = {"limits": {m: [round(x, 3) for x in chosen[name][m]] for m in names}}
+        for which in tables:
+            inside = {k: all(lo < tables[which][m][k] < hi for m, (lo, hi) in chosen[name].items())
                       for k in tables[which]["answered"]}
             entry[which] = {"balanced_accuracy": spread(lambda bs: balanced(inside, bs), BOATS[which]),
                             "called_real": {k: f"{sum(inside[k, b] for b in BOATS[which])}/{len(BOATS[which])}"
-                                            for k in KINDS}}
-        result.setdefault("rules", {})[name] = entry
+                                            for k in KINDS + [EXTRA[which]] if (k, BOATS[which][0]) in inside}}
+        result["rules"][name] = entry
     (HERE / "results.json").write_text(json.dumps(result, indent=1))
     print(json.dumps(result, indent=1))
 
 
 if __name__ == "__main__":
     stage, *rest = sys.argv[1:]
-    if stage == "score":
-        score()
+    if stage == "freeze":
+        freeze()
+    elif stage == "score":
+        score("--first" not in rest)
     else:
         folder = Path(rest[0])
         folder.mkdir(parents=True, exist_ok=True)

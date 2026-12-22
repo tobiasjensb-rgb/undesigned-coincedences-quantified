@@ -1,0 +1,46 @@
+{
+ "answered": {
+  "answered": [
+   0.09375,
+   0.34375
+  ]
+ },
+ "contradictions": {
+  "contradictions": [
+   0.25,
+   1.5
+  ]
+ },
+ "combined": {
+  "answered": [
+   0.09375,
+   0.34375
+  ],
+  "contradictions": [
+   -1.0,
+   1.5
+  ]
+ },
+ "both grades": {
+  "both grades": [
+   0.25,
+   3.25
+  ]
+ },
+ "combined, both grades": {
+  "answered": [
+   0.09375,
+   1.6875
+  ],
+  "both grades": [
+   0.25,
+   9.5
+  ]
+ },
+ "clash share": {
+  "clash share": [
+   0.05952380952380952,
+   0.8640350877192983
+  ]
+ }
+}

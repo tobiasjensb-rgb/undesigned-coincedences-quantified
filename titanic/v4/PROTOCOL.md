@@ -41,3 +41,16 @@ pairs.
 Names, headcounts, times, boat numbers and sides of the ship were removed to hide the boats. Those are common places for
 real contradictions, so real counts will be low. Different-boats pairs are true accounts of two boats, and count as
 "unconnected". Witnesses from five boats partly overlap with the first set.
+
+## Added after the first set was read, before any reading of the new set
+
+The readers found the changed detail in 11 and 12 of the 12 extra pairs, so the count is trusted. On the first set the
+hypothesis looks right, but grade 2 contradictions alone are too rare: half the same-boat pairs had none. Three further
+rules were therefore fixed on the first set and stored in data/limits.json: contradictions of both grades; the same
+combined with answered loose ends; and the clash share, which is contradictions of both grades divided by those plus
+agreements, or how often two accounts disagree where they touch the same matter. The original combination stays the
+main test. The others must meet the same mark and are reported as chosen later.
+
+One type is added to the new set, outside every accuracy figure: a **careful forger**, who has read the first statement,
+plants links and also adds a few small disagreements to look independent. It shows whether the rule can be beaten by
+someone who knows it.
