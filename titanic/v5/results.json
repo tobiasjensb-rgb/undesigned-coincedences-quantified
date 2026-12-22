@@ -158,5 +158,183 @@
     }
    }
   }
+ },
+ "lusitania": {
+  "opus": {
+   "means": {
+    "clear contradictions": {
+     "same place": 0,
+     "different place": 0,
+     "separate": 0.083,
+     "informed": 0,
+     "planted": 0,
+     "careful": 0.417
+    },
+    "small contradictions": {
+     "same place": 1.083,
+     "different place": 0.5,
+     "separate": 1.25,
+     "informed": 0.083,
+     "planted": 0.167,
+     "careful": 1.333
+    },
+    "agreements": {
+     "same place": 1,
+     "different place": 0.083,
+     "separate": 3,
+     "informed": 8.25,
+     "planted": 5.917,
+     "careful": 6.583
+    },
+    "clash share": {
+     "same place": 0.479,
+     "different place": 0.333,
+     "separate": 0.355,
+     "informed": 0.009,
+     "planted": 0.022,
+     "careful": 0.214
+    }
+   },
+   "limits from the Titanic": {
+    "limits": [
+     0.163,
+     0.817
+    ],
+    "balanced_accuracy": {
+     "value": 0.698,
+     "low": 0.552,
+     "high": 0.833
+    },
+    "called_real": {
+     "same place": "7/12",
+     "different place": "0/12",
+     "separate": "9/12",
+     "informed": "0/12",
+     "planted": "0/12",
+     "careful": "8/12"
+    }
+   },
+   "order": {
+    "real > copied": {
+     "value": 0.859,
+     "low": 0.719,
+     "high": 1.0
+    },
+    "unconnected > real": {
+     "value": 0.382,
+     "low": 0.22,
+     "high": 0.549
+    },
+    "different place > real": {
+     "value": 0.389,
+     "low": 0.191,
+     "high": 0.625
+    },
+    "separate > real": {
+     "value": 0.375,
+     "low": 0.122,
+     "high": 0.646
+    }
+   }
+  },
+  "haiku": {
+   "means": {
+    "clear contradictions": {
+     "same place": 0.5,
+     "different place": 0.583,
+     "separate": 0.5,
+     "informed": 0.333,
+     "planted": 0.583,
+     "careful": 0.667
+    },
+    "small contradictions": {
+     "same place": 1.25,
+     "different place": 0.417,
+     "separate": 0.917,
+     "informed": 0.333,
+     "planted": 0.667,
+     "careful": 1.833
+    },
+    "agreements": {
+     "same place": 1.5,
+     "different place": 0.333,
+     "separate": 2.25,
+     "informed": 3.5,
+     "planted": 2.75,
+     "careful": 3.333
+    },
+    "clash share": {
+     "same place": 0.542,
+     "different place": 0.451,
+     "separate": 0.393,
+     "informed": 0.138,
+     "planted": 0.281,
+     "careful": 0.433
+    }
+   },
+   "limits from the Titanic": {
+    "limits": [
+     0.163,
+     0.817
+    ],
+    "balanced_accuracy": {
+     "value": 0.698,
+     "low": 0.625,
+     "high": 0.76
+    },
+    "called_real": {
+     "same place": "11/12",
+     "different place": "2/12",
+     "separate": "9/12",
+     "informed": "6/12",
+     "planted": "8/12",
+     "careful": "12/12"
+    }
+   },
+   "order": {
+    "real > copied": {
+     "value": 0.852,
+     "low": 0.708,
+     "high": 0.97
+    },
+    "unconnected > real": {
+     "value": 0.372,
+     "low": 0.175,
+     "high": 0.568
+    },
+    "different place > real": {
+     "value": 0.486,
+     "low": 0.201,
+     "high": 0.764
+    },
+    "separate > real": {
+     "value": 0.257,
+     "low": 0.101,
+     "high": 0.434
+    }
+   }
+  },
+  "loose ends answered": {
+   "means": {
+    "same place": 0.089,
+    "different place": 0.026,
+    "separate": 0.135,
+    "informed": 0.365,
+    "planted": 0.349,
+    "careful": 0.375
+   },
+   "order": {
+    "copied > real": {
+     "value": 0.979,
+     "low": 0.95,
+     "high": 1.0
+    },
+    "real > unconnected": {
+     "value": 0.561,
+     "low": 0.451,
+     "high": 0.682
+    }
+   }
+  }
  }
 }

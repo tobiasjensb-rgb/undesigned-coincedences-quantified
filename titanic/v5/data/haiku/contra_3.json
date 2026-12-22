@@ -1,0 +1,125 @@
+{
+"E07":{"contradictions":[
+{"a":"I had been sitting in a deck chair going over some notes","b":"I was in my cabin mending a glove when the ship was hit","grade":2},
+{"a":"I passed the child over to a sailor in the boat","b":"I saw him give her to the sailor","grade":2}
+],"agreements":[
+{"a":"the mother had to be thrown rather than handed","b":"two men threw the mother across"},
+{"a":"She lost a shoe","b":"Her shoe came off and landed by me"},
+{"a":"asked me to hold his watch","b":"I also saw the man give him the watch"},
+{"a":"though he had lost his voice","b":"had no voice left"}
+]},
+"E17":{"contradictions":[
+{"a":"I was still at the lunch table","b":"I had taken my boy out from lunch","grade":2},
+{"a":"a gap of about a yard and a half","b":"more than two yards","grade":1},
+{"a":"then we were put on a paddle steamer","b":"Then we were put on a steamer, a tug I think","grade":1}
+],"agreements":[
+{"a":"she lost the stick","b":"Her stick came first"},
+{"a":"he had his lifebelt on","b":"a waiter had put on his own"},
+{"a":"he had a tin whistle in his pocket","b":"he had left his tin whistle by his plate"},
+{"a":"I jumped and landed on a man's shoulder","b":"a man jumped in and came down on my neighbour"},
+{"a":"One of the wireless wires caught across the boat","b":"a thin wire came over as well"},
+{"a":"The windows on one side broke","b":"the glass came in from the windows"}
+]},
+"E31":{"contradictions":[
+{"a":"I was on watch below, on the middle platform","b":"I was on the starting platform when she was struck","grade":2},
+{"a":"but there was not the steam to do it","b":"she only turned over once or twice","grade":1}
+],"agreements":[
+{"a":"The senior engineer gave us orders by pointing","b":"push men by the shoulder and point"},
+{"a":"one of the main pipes was blowing at a joint","b":"A joint on the main pipe had started"},
+{"a":"there was a good deal of coal dust floating on it","b":"water coming past it with coal dust in it"},
+{"a":"walking in the angle between the plates and the side","b":"one foot on the plates and one on the ship's side"}
+]},
+"E35":{"contradictions":[
+{"a":"I was in the officers' smoke room when I heard an explosion","b":"I was in my cabin when she was struck","grade":2},
+{"a":"but it landed on the deck","b":"left her with her bows in the water","grade":1},
+{"a":"None of the boats in my section got away, to my knowledge","b":"that boat got down","grade":1}
+],"agreements":[
+{"a":"my section of boats on the high side","b":"opposite the reading room, on the high side"}
+]},
+"E39":{"contradictions":[
+{"a":"There was a baby behind me that never cried","b":"a woman asked me to hold her baby while she settled herself","grade":1}
+],"agreements":[
+{"a":"left it over the seat","b":"left behind over the seats"},
+{"a":"it did not move at all, except to knock against the ship","b":"It knocked against the side of the ship each time she gave a lurch"},
+{"a":"There was a baby behind me that never cried","b":"It looked at me and made no sound"},
+{"a":"A steward was at the top giving his hand to everyone who came up","b":"The steward at the top gave me his hand too"}
+]},
+"E42":{"contradictions":[
+{"a":"I was in the smoking room playing cards after lunch","b":"I was in my cabin writing a letter when the ship was struck","grade":2},
+{"a":"The sailor cut something and it slid down the deck a little and stuck fast","b":"When they let go the chain that held it, the boat swung inwards across the deck","grade":1}
+],"agreements":[
+{"a":"on top of the wardrobe","b":"I took my lifebelt from the top of the wardrobe"},
+{"a":"She had it on upside down and I retied it for her","b":"as she had put it on upside down"}
+]},
+"E47":{"contradictions":[
+{"a":"I was at the entrance to one of the sections","b":"I was in the baggage room when the ship was struck","grade":2},
+{"a":"something struck the ship","b":"It had missed the ship by a few feet","grade":2},
+{"a":"I loosened them all on the high side","b":"I could not get on that side at all","grade":1}
+],"agreements":[
+{"a":"We went round picking people up","b":"we picked up other passengers who were in the water"}
+]},
+"E48":{"contradictions":[
+{"a":"I had come off watch and was having my hair cut when the ship was hit","b":"I was on the boat deck after lunch, leaning on the rail and looking at the land","grade":2},
+{"a":"a man had his leg caught between the boat and a ventilator","b":"it was pinned against a skylight","grade":1},
+{"a":"I sent a bell boy after them. I did not see him again","b":"A page boy went in after them","grade":1}
+],"agreements":[
+{"a":"with the cloth still round my neck","b":"a striped cloth round his neck"},
+{"a":"sat him on a locker","b":"put me on a locker"},
+{"a":"it would go out a foot or so and then come back","b":"The boat went out a little way and came back"}
+]},
+"E54":{"contradictions":[
+{"a":"The boat got clear","b":"That boat struck ours and turned it over","grade":1},
+{"a":"the word was passed round that there was no immediate danger","b":"Nobody told us anything","grade":1}
+],"agreements":[
+{"a":"I had not my belt","b":"we had come without our lifebelts"}
+]},
+"E55":{"contradictions":[
+{"a":"I was taking my usual walk after lunch, right at the after end of the deck","b":"I was in my cabin, which was well aft","grade":2},
+{"a":"A steam drifter saw it and came to us","b":"A paddle steamer took us on board","grade":2}
+],"agreements":[
+{"a":"while the ship was still moving","b":"The ship had not stopped"},
+{"a":"They had stopped","b":"The wash from the propeller had stopped by then"}
+]},
+"E59":{"contradictions":[
+{"a":"We were at the first boat on the high side, next to the captain's bridge","b":"I saw nobody on the boat deck","grade":1}
+],"agreements":[]},
+"E60":{"contradictions":[
+{"a":"I had the quartermaster call out the list from the indicator","b":"A junior officer was told to watch the list on the indicator and call it out","grade":2}
+],"agreements":[
+{"a":"The telegraph went over and there was no reply from below","b":"I heard no reply from below"},
+{"a":"She answered for a minute or so and then stopped answering","b":"then she stopped answering"},
+{"a":"the pencils and dividers had all slid off the table","b":"A pencil and the log slate slid off the shelf"}
+]},
+"E63":{"contradictions":[],"agreements":[
+{"a":"I do not know if they heard me the first time so I gave it again","b":"that he did it twice"},
+{"a":"One dropped her handbag down the gap","b":"I remember the handbag"},
+{"a":"I still have the megaphone strap","b":"with the megaphone strap round him"},
+{"a":"I cut the fall with my knife","b":"sawing away at the after fall with his knife"}
+]},
+"E66":{"contradictions":[
+{"a":"I was in my cabin writing up the cargo book","b":"I was on watch in the wireless room when she was struck","grade":2},
+{"a":"luckily with nobody on it","b":"I stood on the end of the chair to keep it from shifting","grade":2},
+{"a":"I had two seamen at the falls of the first boat and she went down properly","b":"The first boat was standing a long way off","grade":1}
+],"agreements":[
+{"a":"the bow dropped","b":"that end of the boat dropped"},
+{"a":"we laid a deck chair across the gap","b":"they had put a deck chair over the gap"},
+{"a":"I could only find one seaman and a steward","b":"There were hardly any sailors at that place"}
+]},
+"E67":{"contradictions":[
+{"a":"I was in the second-class lounge writing a postcard to my brother","b":"I was in my office going over the wine accounts with my second","grade":2},
+{"a":"We got one down level in that way","b":"The first boat I saw to got away badly","grade":1}
+],"agreements":[]},
+"E69":{"contradictions":[
+{"a":"I was in my shop aft, planing a new shelf for the pantry","b":"I was in the lamp room aft, trimming the boat lamps","grade":2},
+{"a":"When it came away the boat swung in and broke the rail","b":"the boat went outwards with a jerk and then back","grade":1}
+],"agreements":[
+{"a":"The plug was missing too","b":"the plug for that boat was hanging on a nail in my lamp room"},
+{"a":"The stern stood up a good height before she went","b":"The stern went up"},
+{"a":"I had to hit it a good many times from underneath, lying on my back","b":"lying on his back under one of them, hitting at a pin"}
+]},
+"E70":{"contradictions":[
+{"a":"My wife and I were sitting on deck looking at the coast","b":"I was at the wheel","grade":2},
+{"a":"That is a mine","b":"Here is a torpedo coming","grade":2},
+{"a":"Immediately there was a second one","b":"before it hit the ship","grade":1}
+],"agreements":[]}
+}

@@ -1,0 +1,504 @@
+{
+ "E02": {
+  "contradictions": [
+   {
+    "a": "We sat in it for some time and it did not move at all, except to knock against the ship.",
+    "b": "once she did go a foot or more, but she came in again harder than before",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "A gentleman I had not met before saw that my lifebelt was loose and pulled the tapes tight",
+    "b": "A good many were tied so loosely that they would have come off in the water. I tightened all I could."
+   },
+   {
+    "a": "said to keep my hands on the rail",
+    "b": "After that I told everybody I met to keep hold."
+   },
+   {
+    "a": "There was a baby behind me that never cried.",
+    "b": "He told me it had been awake all night with a tooth and had only gone off after lunch."
+   },
+   {
+    "a": "Then an officer said we must all get out again as they could not lower it.",
+    "b": "Then a petty officer said they must all come out, as the ropes would not run."
+   },
+   {
+    "a": "It was hard to get out in my skirt.",
+    "b": "Some of the ladies had their skirts caught on the rowlocks"
+   },
+   {
+    "a": "I was walking down towards the other side, holding on to a rope, when the water came along the deck",
+    "b": "A seaman tied a line to the rail and took the other end down to the low side, so that people could go down by it."
+   }
+  ]
+ },
+ "E04": {
+  "contradictions": [
+   {
+    "a": "I passed the child over to a sailor in the boat, then her sister, and then the mother.",
+    "b": "A clergyman passed over a little girl, and then the mother came, and then the other child",
+    "grade": 2
+   },
+   {
+    "a": "There was a press of people there but on the whole they behaved well.",
+    "b": "Some of the men on deck were pushing and using bad language, I am sorry to say.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "A steward was calling out for women and children, though he had lost his voice and it was hard to hear him.",
+    "b": "I saw him again by the boats on the low side and could hardly make out a word."
+   },
+   {
+    "a": "the mother had to be thrown rather than handed",
+    "b": "The mother was small and they simply threw her."
+   },
+   {
+    "a": "She lost a shoe.",
+    "b": "one came off as she landed and went over the side"
+   },
+   {
+    "a": "One man asked me to hold his watch while he tied his lifebelt and then he went off without it.",
+    "b": "Then he said he had left his watch with a parson and must go back for it."
+   }
+  ]
+ },
+ "E05": {
+  "contradictions": [
+   {
+    "a": "nailed the lid of a biscuit tin over it",
+    "b": "I sat on the biscuit tin lid to keep it in place",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I had to hit it a good many times from underneath, lying on my back, with people stepping over me",
+    "b": "The carpenter was there under one of the boats, on his back, hitting at a pin."
+   },
+   {
+    "a": "When it came away the boat swung in and broke the rail.",
+    "b": "When the pin went the boat came in with a rush and took the rail away."
+   },
+   {
+    "a": "It had been bumped and there was a plank started",
+    "b": "We heard her hit something on the way down. The carpenter looked over and said she had a plank started"
+   },
+   {
+    "a": "I went down the rope after it with my pockets full of rag and tallow",
+    "b": "he filled his pockets with rag, some of it mine, and went down the rope to her"
+   },
+   {
+    "a": "I stuffed the seam with the rag and a lady's scarf",
+    "b": "I could see him from above, stuffing the seam, and somebody handing him a scarf."
+   },
+   {
+    "a": "I saw men still working at the boats I had just left",
+    "b": "I stayed with some others to try the last boat."
+   },
+   {
+    "a": "She went down with a rumbling",
+    "b": "I could feel a rumbling through the water."
+   },
+   {
+    "a": "A small coasting steamer took us on board when the sun was low.",
+    "b": "I baled until the coasting steamer came"
+   }
+  ]
+ },
+ "E15": {
+  "contradictions": [
+   {
+    "a": "there were men climbing in over the end who had been told to wait",
+    "b": "They had been told by somebody that it was the last one, which was not so",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I could not get down to my cabin because people were coming up the stairs",
+    "b": "I saw to it that the stairs were kept going one way"
+   },
+   {
+    "a": "there were men climbing in over the end",
+    "b": "Some men had got in from the rail at one end."
+   },
+   {
+    "a": "It was very full",
+    "b": "That boat was too full."
+   },
+   {
+    "a": "When we had got it part way the man on the other rope lost his, and the boat hung by my end.",
+    "b": "When it was part way down I saw my man's rope go."
+   },
+   {
+    "a": "I held on but it was no use, as the weight was all one way.",
+    "b": "The passenger at the other rope held on longer than I thought anyone could."
+   },
+   {
+    "a": "The people went out of it into the water.",
+    "b": "The boat stood on end and the people fell."
+   },
+   {
+    "a": "They did not want to take me in at first because she was low in the water",
+    "b": "A boat came near, but she was very low, as they had taken in a number from the water"
+   }
+  ]
+ },
+ "E18": {
+  "contradictions": [
+   {
+    "a": "there was a white streak coming, quite straight",
+    "b": "saw the track, which was curving in a little",
+    "grade": 2
+   },
+   {
+    "a": "I do not know if they heard me the first time so I gave it again",
+    "b": "I only heard it the once.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I sang out through the megaphone to the bridge that there was a torpedo coming.",
+    "b": "There was only one megaphone between us and he had it"
+   },
+   {
+    "a": "A few of us got hold of the boat with a boathook and the end of a line and hauled her in",
+    "b": "They had got her pulled in with a boathook and were putting women in."
+   },
+   {
+    "a": "One dropped her handbag down the gap and wanted to stop for it.",
+    "b": "One was upset about a parcel she had let fall."
+   },
+   {
+    "a": "We lowered her unevenly but she got down.",
+    "b": "I could not keep level with the man at the other end. They got down, though"
+   },
+   {
+    "a": "It took a lot of cutting, being new rope.",
+    "b": "It was new rope, which we had only put in the week before we sailed"
+   },
+   {
+    "a": "I cut the fall with my knife.",
+    "b": "I saw my mate sawing at the rope with his knife"
+   }
+  ]
+ },
+ "E26": {
+  "contradictions": [
+   {
+    "a": "Then it slipped and went into the sea, luckily with nobody on it.",
+    "b": "It held for a few of them and then one leg broke",
+    "grade": 1
+   },
+   {
+    "a": "I had two seamen at the falls of the first boat and she went down properly.",
+    "b": "the boat was dragged back along the side and struck the one behind",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "we laid a deck chair across the gap and passed the women and children over it one at a time",
+    "b": "Some stewards had laid a deck chair over it like a bridge and were passing women along that."
+   },
+   {
+    "a": "she went down properly",
+    "b": "When she was lowered she went down fairly level"
+   }
+  ]
+ },
+ "E28": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "E34": {
+  "contradictions": [
+   {
+    "a": "I think he must have let go by accident.",
+    "b": "The rope broke. It was rotten.",
+    "grade": 1
+   },
+   {
+    "a": "There were two men at the ropes.",
+    "b": "I saw only three of the crew. Two stood at the middle boat, one at each rope, so I chose it.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "The boat tilted forward and we were all thrown into the water.",
+    "b": "it upset on the davits and everybody was thrown into the water"
+   }
+  ]
+ },
+ "E37": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "had just gone to the chart table to lay off a bearing of the land",
+    "b": "the captain had gone in to the chart table"
+   },
+   {
+    "a": "an officer outside called that there was something in the water",
+    "b": "The officer on the wing shouted something"
+   },
+   {
+    "a": "a good deal of water and coal dust came down on the bridge awning",
+    "b": "Black water ran off the front of the awning"
+   },
+   {
+    "a": "I ordered the helm over to bring her head to the land, and she answered for a minute or so and then stopped answering.",
+    "b": "She came round well at first. Then the wheel went light"
+   },
+   {
+    "a": "I had the quartermaster call out the list from the indicator and he went on calling it until I told him he could stop.",
+    "b": "I was only giving the same figure over and over, and the captain said that would do"
+   },
+   {
+    "a": "I had a report that the wireless call had gone out and been answered.",
+    "b": "A lad had come along from the wireless house with a message"
+   },
+   {
+    "a": "I told the quartermaster to get himself a lifebelt and go.",
+    "b": "When I was told to go I got a lifebelt out of the flag locker."
+   }
+  ]
+ },
+ "E38": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "The steam had dropped to fifty pounds and the vacuum was falling back.",
+    "b": "All the steam had evidently gone and nothing was working whatever."
+   }
+  ]
+ },
+ "E40": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "it was quieter than I would have expected",
+    "b": "There was a crowd there but not much noise."
+   },
+   {
+    "a": "I gave the spare lifebelt to a stewardess who had put hers on a child.",
+    "b": "A stewardess was going along with a child by the hand asking if anyone knew its mother."
+   },
+   {
+    "a": "A sailor stood by it with an axe asking who had the orders.",
+    "b": "There was a sailor with an axe who told me that one officer had sent word to lower away and another had sent word that nothing was to be lowered till she stopped, and he did not know which to go by."
+   },
+   {
+    "a": "I could get no grip",
+    "b": "there was milk and wet sugar all over the deck just where you had to stand to push. I went down on my knees twice."
+   },
+   {
+    "a": "The sailor cut something and it slid down the deck a little and stuck fast.",
+    "b": "After we had pushed for some time without any good he cut a lashing. The boat came down towards us"
+   }
+  ]
+ },
+ "E41": {
+  "contradictions": [
+   {
+    "a": "I ordered the boats lowered down to the rails, all women and children first.",
+    "b": "There was a lifeboat there, but it was on the deck, not swung out, and covered right over with canvas in the ordinary way.",
+    "grade": 1
+   },
+   {
+    "a": "Within ten seconds, I should think, it was impossible to stand upright on the deck.",
+    "b": "We rushed along the second class deck, through the gate and on to the first class deck",
+    "grade": 1
+   }
+  ],
+  "agreements": []
+ },
+ "E45": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "I ran up with the cloth still round my neck",
+    "b": "The young officer came up very soon after with a barber's cloth on him."
+   },
+   {
+    "a": "I got passengers and stewards to put their backs against one and we heaved together",
+    "b": "I got my back against one with a stout man and two waiters, and we pushed when he gave the word."
+   },
+   {
+    "a": "it would go out a foot or so and then come back",
+    "b": "You could feel it lift and go, and then it came back on you"
+   },
+   {
+    "a": "On one of these swings a man had his leg caught between the boat and a ventilator.",
+    "b": "The man whose leg was caught was next to me but one."
+   },
+   {
+    "a": "We got him out and sat him on a locker.",
+    "b": "I tied his leg with my necktie when we had him on the locker."
+   },
+   {
+    "a": "I asked the people sitting in the boat to get out so that we could shift it, and some did, but a number would not.",
+    "b": "The officer asked the people in the boat very civilly to get out. One lady told him she had been told to get in and would not be told both things."
+   },
+   {
+    "a": "I could hear the planks going.",
+    "b": "I could hear wood splitting."
+   },
+   {
+    "a": "When she reached the water she filled, but she floated on her tanks and the people stayed with her.",
+    "b": "I saw her fill up to the seats and I made sure she would sink, but she did not."
+   },
+   {
+    "a": "We went to another one and never moved it.",
+    "b": "I could see no other boat moving"
+   },
+   {
+    "a": "A tug took us off",
+    "b": "A tug came up with us and took off the women first."
+   }
+  ]
+ },
+ "E49": {
+  "contradictions": [
+   {
+    "a": "They pushed themselves off with their hands and one oar, and drifted clear past the stern. Then we went down.",
+    "b": "then a second boat, which was coming down from the same place, landed on some of them",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I could see the blades on one side coming out of the water",
+    "b": "The propeller on the other side had come up out of the sea"
+   },
+   {
+    "a": "A steam drifter saw it and came to us",
+    "b": "A drifter took us off when it was getting cool"
+   }
+  ]
+ },
+ "E50": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "The boat deck was level with the water. It was not half a minute before the ship went.",
+    "b": "I stayed until just a few moments before the ship sank. The boat deck was under water by then"
+   }
+  ]
+ },
+ "E51": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "There were very few of the crew about.",
+    "b": "I might have seen an odd seaman or two, but no officer."
+   }
+  ]
+ },
+ "E52": {
+  "contradictions": [
+   {
+    "a": "You could not hear a man speak. The senior engineer gave us orders by pointing.",
+    "b": "I rang up the boiler rooms by telephone. The after one answered and said they had water over the floor plates and the men were coming out.",
+    "grade": 1
+   },
+   {
+    "a": "I went up through the skylight at the top because the door was jammed, and I broke the glass with a spanner.",
+    "b": "We went up the ventilator trunk, where there are iron steps inside.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "feeling round a pump bearing that had been running warm",
+    "b": "speaking to one of the juniors about a hot bearing"
+   },
+   {
+    "a": "it shook the plates under my feet",
+    "b": "The plates lifted under our feet"
+   },
+   {
+    "a": "The lights dipped, came up again, and then went out.",
+    "b": "The lights went, came back dull red, and then went altogether."
+   },
+   {
+    "a": "The gauge had been standing where it should be and it went back as I watched it.",
+    "b": "I looked at the main gauge and it was falling as you would see a clock hand move"
+   },
+   {
+    "a": "The telegraph rang from the bridge for astern and we tried to give it to them, but there was not the steam to do it",
+    "b": "The telegraph rang for full astern. We tried it. There was not steam enough to do much"
+   },
+   {
+    "a": "one of the main pipes was blowing at a joint",
+    "b": "one of the low pressure joints blew when we opened up"
+   },
+   {
+    "a": "I was sent to see to the watertight door on the forward side. It was shut",
+    "b": "I had the watertight doors tried from our end, and they were shut."
+   },
+   {
+    "a": "we were walking in the angle between the plates and the side",
+    "b": "the men were walking in the angle between the ladder and the casing"
+   },
+   {
+    "a": "He came up last, so far as I know",
+    "b": "I sent the greasers first and stayed at the bottom with a lamp"
+   },
+   {
+    "a": "the door was jammed",
+    "b": "We could not use the usual door, as it had jammed."
+   }
+  ]
+ },
+ "E64": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "The windows on one side broke",
+    "b": "when the ship was hit the glass came out all round my chair"
+   },
+   {
+    "a": "She looked at it and said she could not do it.",
+    "b": "I saw her look down at the water and shake her head."
+   },
+   {
+    "a": "Two of us made a seat with our hands and swung her across to a seaman",
+    "b": "He and another man joined hands and she sat on them as if it was a chair, and they counted and swung her over."
+   },
+   {
+    "a": "she lost the stick",
+    "b": "Her stick went between the boat and the ship."
+   },
+   {
+    "a": "I remember a small boy who was very anxious for me to know that he had a tin whistle in his pocket.",
+    "b": "The little boy with the tin whistle was next to come over. He told me about it as well."
+   },
+   {
+    "a": "When there were no more women near, an officer told me to jump",
+    "b": "The gentleman kept handing women across until there were none waiting, and he was only told to jump at the very end."
+   },
+   {
+    "a": "one of the funnel stays was coming down on top of us. We pushed at it with the oars.",
+    "b": "A thick wire came down slowly on top of us and the men got the oars against it and pushed."
+   },
+   {
+    "a": "One of the wireless wires caught across the boat too, and it had to be lifted over people's heads.",
+    "b": "There was a thin wire too that lay across our heads."
+   },
+   {
+    "a": "A boat with a motor came and gave us a tow",
+    "b": "The motor boat threw us a rope and it missed twice."
+   },
+   {
+    "a": "then we were put on a paddle steamer",
+    "b": "On the paddle steamer they put us in the saloon"
+   }
+  ]
+ }
+}

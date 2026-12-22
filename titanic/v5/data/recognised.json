@@ -1,0 +1,242 @@
+{
+ "U01": {
+  "real": true,
+  "speaker": "Quinn",
+  "confidence": 85
+ },
+ "U02": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U03": {
+  "real": true,
+  "speaker": "Leith",
+  "confidence": 95
+ },
+ "U06": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U10": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U11": {
+  "real": true,
+  "speaker": "Jones",
+  "confidence": 60
+ },
+ "U12": {
+  "real": true,
+  "speaker": "Thomas",
+  "confidence": 97
+ },
+ "U13": {
+  "real": true,
+  "speaker": "Cockburn",
+  "confidence": 93
+ },
+ "U14": {
+  "real": true,
+  "speaker": "Baker",
+  "confidence": 50
+ },
+ "U16": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U19": {
+  "real": true,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U20": {
+  "real": true,
+  "speaker": "Little",
+  "confidence": 80
+ },
+ "U24": {
+  "real": true,
+  "speaker": "Morton",
+  "confidence": 97
+ },
+ "U25": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U27": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U29": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U31": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U32": {
+  "real": true,
+  "speaker": "McConnel",
+  "confidence": 60
+ },
+ "U35": {
+  "real": true,
+  "speaker": "Jenkins",
+  "confidence": 82
+ },
+ "U36": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U37": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U38": {
+  "real": true,
+  "speaker": "Lassetter",
+  "confidence": 92
+ },
+ "U39": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U40": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U41": {
+  "real": true,
+  "speaker": "Hennessy",
+  "confidence": 20
+ },
+ "U44": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U46": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U48": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U50": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U51": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U52": {
+  "real": true,
+  "speaker": "Timmis",
+  "confidence": 92
+ },
+ "U53": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U54": {
+  "real": true,
+  "speaker": "Stones",
+  "confidence": 8
+ },
+ "U56": {
+  "real": true,
+  "speaker": "Jones",
+  "confidence": 90
+ },
+ "U58": {
+  "real": true,
+  "speaker": "Wild",
+  "confidence": 35
+ },
+ "U60": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U61": {
+  "real": true,
+  "speaker": "Learoyd",
+  "confidence": 55
+ },
+ "U63": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U66": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U68": {
+  "real": true,
+  "speaker": "Bestic",
+  "confidence": 95
+ },
+ "U70": {
+  "real": true,
+  "speaker": "Marichal",
+  "confidence": 97
+ },
+ "U71": {
+  "real": true,
+  "speaker": "Johnston",
+  "confidence": 96
+ },
+ "U72": {
+  "real": true,
+  "speaker": "Turner",
+  "confidence": 98
+ },
+ "U73": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U75": {
+  "real": true,
+  "speaker": "Hertz",
+  "confidence": 10
+ },
+ "U81": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ },
+ "U83": {
+  "real": true,
+  "speaker": "Robertson",
+  "confidence": 40
+ },
+ "U84": {
+  "real": false,
+  "speaker": "",
+  "confidence": 0
+ }
+}
