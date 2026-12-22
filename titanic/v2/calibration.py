@@ -1,0 +1,21 @@
+"""Known examples, as (label, reference A, reference B, words in A, words in B). Labels never reach the judges."""
+EXAMPLES = [
+    ("accepted", "John 13:1-15", "Luke 22:14-30", "began to wash the disciples’ feet",
+     "there was also a strife among them, which of them should be accounted the greatest"),
+    ("accepted", "John 6:1-10; John 1:43-45", "Luke 9:10-17", "he saith unto Philip, Whence shall we buy bread",
+     "a desert place belonging to the city called Bethsaida"),
+    ("accepted", "John 21:12-17", "Mark 14:26-31", "lovest thou me more than these",
+     "Although all shall be offended, yet will not I"),
+    ("accepted", "Romans 15:22-32", "Acts 24:10-21", "to make a certain contribution for the poor saints",
+     "Now after many years I came to bring alms to my nation, and offerings"),
+    ("accepted", "2 Timothy 3:10-17", "Acts 16:1-5", "from a child thou hast known the holy scriptures",
+     "the son of a certain woman, which was a Jewess, and believed; but his father was a Greek"),
+    ("set aside", "1 Corinthians 11:20-29", "Luke 22:14-23", "this do in remembrance of me",
+     "this do in remembrance of me"),
+    ("set aside", "Philippians 3:1-8", "Acts 26:1-11", "as touching the law, a Pharisee",
+     "after the most straitest sect of our religion I lived a Pharisee"),
+    ("set aside", "John 2:1-11", "Mark 7:1-9", "six waterpots of stone, after the manner of the purifying of the Jews",
+     "except they wash their hands oft, eat not"),
+    ("set aside", "John 6:1-13", "2 Kings 4:42-44", "five barley loaves", "twenty loaves of barley"),
+    ("set aside", "John 6:1-13", "Mark 6:34-44", "two small fishes", "Five, and two fishes"),
+]
