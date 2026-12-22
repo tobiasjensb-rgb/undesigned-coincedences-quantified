@@ -1,0 +1,22 @@
+{
+ "opus": {
+  "means": {
+   "answered": {
+    "lies": 0.167,
+    "real": 0.075
+   }
+  },
+  "higher": {
+   "answered: real > lies": [
+    0.267,
+    0.072,
+    0.517
+   ]
+  }
+ },
+ "pairs": {
+  "lies": 9,
+  "real": 10
+ },
+ "loose ends per statement": 8
+}

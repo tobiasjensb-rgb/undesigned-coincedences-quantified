@@ -121,16 +121,18 @@ class Event:
         """{pair id: {measure: value}}, counting only exact quotes."""
         links, judged, contra, out = self.answered(), self.load("judge"), self.load("contra", reader), {}
         for p in self.pairs:
-            hits = [x is not None for x in links[p["id"]]]
+            out[p["id"]] = {"answered": mean(x is not None for x in links[p["id"]])}
+            if judged:
+                out[p["id"]]["links"] = sum(counts(v) for v in judged.get(p["id"], {}).values())
+            if not contra:  # an event may leave out the contradictions
+                continue
             good = {part: [x for x in contra[p["id"]][part]
                            if self.quoted(x["a"], p["a"]) and self.quoted(x["b"], p["b"])]
                     for part in ("contradictions", "agreements")}
             c, a = len(good["contradictions"]), len(good["agreements"])
-            out[p["id"]] = {"answered": mean(hits), "contradictions": c, "agreements": a,
-                            "clear contradictions": sum(x.get("grade") == 2 for x in good["contradictions"]),
-                            "clash share": c / (c + a) if c + a else None}
-            if judged:
-                out[p["id"]]["links"] = sum(counts(v) for v in judged.get(p["id"], {}).values())
+            out[p["id"]] |= {"contradictions": c, "agreements": a,
+                             "clear contradictions": sum(x.get("grade") == 2 for x in good["contradictions"]),
+                             "clash share": c / (c + a) if c + a else None}
         return out
 
     def table(self, reader=""):
@@ -173,7 +175,7 @@ def higher(table, first, second, draws=4000):
 
 def score(event):
     result = {}
-    readers = [r for r in ("", "haiku") if event.load("contra", r)]
+    readers = [""] + ["haiku"] * bool(event.load("contra", "haiku"))
     for reader in readers:
         table = event.table(reader)
         result[reader or "opus"] = {

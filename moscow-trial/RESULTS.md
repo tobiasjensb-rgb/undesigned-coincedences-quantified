@@ -35,8 +35,8 @@ together with the trial:
 The real pair answers more in 79% of comparisons (60% to 95%). This is what the argument from undesigned coincidences
 expects: real witnesses explain each other's stray details, and people who lie do so less. It is the first support for it
 from human lies. It is not yet a result: the grouping was chosen after seeing the numbers, two very different kinds of
-story are compared, and the three false pairs that the report puts down to possible mistakes scored high (36%). Next step:
-fix this prediction in advance and test it on a new event.
+story are compared, and the three false pairs that the report puts down to possible mistakes scored high (36%). It was then
+fixed in advance and tested on new material, and **it failed**: see [`liars-explain-less`](../liars-explain-less/RESULTS.md).
 
 ## How steady the readers are
 

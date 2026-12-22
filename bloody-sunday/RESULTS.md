@@ -40,7 +40,8 @@ The false pairs fall into two groups that behave differently:
 
 Accepted pairs answer more loose ends than the knowingly untrue ones 72% of the time (49% to 93%). That is the direction
 the argument from undesigned coincidences expects: soldiers who each invented their own reason for shooting explain each
-other less than witnesses do. It rests on 5 pairs and was picked after seeing the numbers, so it needs a new event.
+other less than witnesses do. It rests on 5 pairs and was picked after seeing the numbers. A separate test on new
+material [failed](../liars-explain-less/RESULTS.md).
 
 ## Reading
 
