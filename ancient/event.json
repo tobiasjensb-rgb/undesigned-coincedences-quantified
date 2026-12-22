@@ -1,0 +1,23 @@
+{
+ "files": 2,
+ "loose_files": 3,
+ "prompts": {
+  "statements": "passages from old books, each telling one episode",
+  "pair": "In every pair two authors tell the same episode.",
+  "look": "Look at who did what and where, the order of events, places and distances, numbers, objects and clothing, what was said and by whom, reasons given, and what happened afterwards.",
+  "matter": "of the same episode"
+ },
+ "compare": [
+  ["links", ["history"], ["legend"]],
+  ["answered", ["history"], ["legend"]],
+  ["agreements", ["copied"], ["gospel"]],
+  ["clash share", ["gospel"], ["copied"]],
+  ["links", ["gospel"], ["legend"]],
+  ["answered", ["gospel"], ["legend"]],
+  ["links", ["gospel"], ["history"]],
+  ["links", ["gospel"], ["copied"]],
+  ["answered", ["copied"], ["gospel"]],
+  ["agreements", ["history"], ["legend"]],
+  ["clash share", ["legend"], ["history"]]
+ ]
+}

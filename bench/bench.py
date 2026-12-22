@@ -6,6 +6,7 @@ or story that is resampled for the intervals.
 
     bench.py inputs  <event> <work folder>   writes the loose-end and contradiction files for the readers
     bench.py answers <event> <work folder>   writes the answer files, once the loose ends are in
+    bench.py judge   <event> <work folder>   writes the answered loose ends for the judge, once the answers are in
     bench.py score   <event>                 prints and saves the means per type
 
 Readers' answers go to data/ (Opus) and data/haiku/, under the name of the input file with .json."""
@@ -18,7 +19,7 @@ from pathlib import Path
 from statistics import mean
 
 PROMPTS = Path(__file__).parent / "prompts"
-MEASURES = ("answered", "clash share", "contradictions", "agreements")
+MARKS = ("gap", "specific", "indirect", "hard_to_borrow")
 
 
 def norm(text):
@@ -90,15 +91,37 @@ class Event:
                     blocks.append(f"##### {p['id']}{side}\nACCOUNT:\n{self.texts[answering]}\nQUESTIONS:\n{questions}")
                 write(work / f"answers_{f}{side}.txt", blocks)
 
+    def answered(self):
+        """{pair id: [(words in A, words in B) or None for every loose end]}, exact quotes only"""
+        ends, answers, out = self.loose_ends(), self.load("answers"), {}
+        for p in self.pairs:
+            out[p["id"]] = []
+            for side, asking, answering in (("a", p["a"], p["b"]), ("b", p["b"], p["a"])):
+                for n, end in enumerate(ends[asking], 1):
+                    words = str(answers[p["id"] + side].get(str(n), "none"))
+                    found = words.strip().lower().strip(".") != "none" and self.quoted(words, answering)
+                    fit = (end["quote"], words) if side == "a" else (words, end["quote"])
+                    out[p["id"]].append(fit if found else None)
+        return out
+
+    def judge(self, work):
+        """Candidate links per pair, in files that hold no text twice."""
+        links = self.answered()
+        for f, pairs in enumerate(self.split()):
+            blocks = []
+            for p in pairs:
+                listed = "\n".join(f'{n}. A: "{a}" / B: "{b}"' for n, (a, b) in
+                                   enumerate((x for x in links[p["id"]] if x), 1))
+                if listed:
+                    blocks.append(f"##### {p['id']}\n--- A ---\n{self.texts[p['a']]}\n\n--- B ---\n{self.texts[p['b']]}"
+                                  f"\n\nCANDIDATES:\n{listed}")
+            write(work / f"judge_{f}.txt", blocks)
+
     def measure(self, reader=""):
         """{pair id: {measure: value}}, counting only exact quotes."""
-        ends, answers, contra, out = self.loose_ends(), self.load("answers"), self.load("contra", reader), {}
+        links, judged, contra, out = self.answered(), self.load("judge"), self.load("contra", reader), {}
         for p in self.pairs:
-            hits = []
-            for side, asking, answering in (("a", p["a"], p["b"]), ("b", p["b"], p["a"])):
-                for n in range(1, len(ends[asking]) + 1):
-                    words = str(answers[p["id"] + side].get(str(n), "none"))
-                    hits.append(words.strip().lower().strip(".") != "none" and self.quoted(words, answering))
+            hits = [x is not None for x in links[p["id"]]]
             good = {part: [x for x in contra[p["id"]][part]
                            if self.quoted(x["a"], p["a"]) and self.quoted(x["b"], p["b"])]
                     for part in ("contradictions", "agreements")}
@@ -106,6 +129,8 @@ class Event:
             out[p["id"]] = {"answered": mean(hits), "contradictions": c, "agreements": a,
                             "clear contradictions": sum(x.get("grade") == 2 for x in good["contradictions"]),
                             "clash share": c / (c + a) if c + a else None}
+            if judged:
+                out[p["id"]]["links"] = sum(counts(v) for v in judged.get(p["id"], {}).values())
         return out
 
     def table(self, reader=""):
@@ -115,6 +140,12 @@ class Event:
                 if value is not None:
                     out.setdefault(name, {}).setdefault(p["type"], {}).setdefault(p["unit"], []).append(value)
         return out
+
+
+def counts(verdict):
+    """The rule of titanic/v2: different details, not a double, no mark of 0 and at least 6 of 8 points."""
+    marks = [verdict[m] for m in MARKS]
+    return bool(verdict["different"]) and not verdict["same_as"] and min(marks) >= 1 and sum(marks) >= 6
 
 
 def write(path, blocks):

@@ -1,0 +1,488 @@
+{
+ "gospels": {
+  "G1": {
+   "episode": "the traders in the temple",
+   "Matthew": "21:12-16",
+   "Mark": "11:15-18",
+   "John": "2:13-22"
+  },
+  "G2": {
+   "episode": "the five thousand fed",
+   "Matthew": "14:13-21",
+   "Mark": "6:31-44",
+   "John": "6:1-15"
+  },
+  "G3": {
+   "episode": "walking on the sea",
+   "Matthew": "14:22-34",
+   "Mark": "6:45-53",
+   "John": "6:16-25"
+  },
+  "G4": {
+   "episode": "the anointing at Bethany",
+   "Matthew": "26:6-13",
+   "Mark": "14:3-9",
+   "John": "12:1-8"
+  },
+  "G5": {
+   "episode": "the entry into Jerusalem",
+   "Matthew": "21:1-11",
+   "Mark": "11:1-11",
+   "John": "12:12-19"
+  },
+  "G6": {
+   "episode": "the betrayer and the denial foretold",
+   "Matthew": "26:20-35",
+   "Mark": "14:17-31",
+   "John": "13:21-38"
+  },
+  "G7": {
+   "episode": "the arrest",
+   "Matthew": "26:47-56",
+   "Mark": "14:43-52",
+   "John": "18:1-12"
+  },
+  "G8": {
+   "episode": "the high priest's house and Peter's denial",
+   "Matthew": "26:57-75",
+   "Mark": "14:53-72",
+   "John": "18:12-27"
+  },
+  "G9": {
+   "episode": "before Pilate",
+   "Matthew": "27:11-26",
+   "Mark": "15:1-15",
+   "John": "18:28-40"
+  },
+  "G10": {
+   "episode": "the crucifixion",
+   "Matthew": "27:32-54",
+   "Mark": "15:21-39",
+   "John": "19:16-30"
+  },
+  "G11": {
+   "episode": "the burial",
+   "Matthew": "27:57-61",
+   "Mark": "15:42-47",
+   "John": "19:38-42"
+  },
+  "G12": {
+   "episode": "the empty tomb",
+   "Matthew": "28:1-10",
+   "Mark": "16:1-8",
+   "John": "20:1-18"
+  }
+ },
+ "legend": {
+  "L1": {
+   "episode": "the twins exposed and suckled by the wolf (Livy 1.4; Plutarch, Romulus)",
+   "livy": {
+    "file": "livy1.txt",
+    "from": 368,
+    "to": 390,
+    "start": "The vestal Rhea, being deflowered by force, when",
+    "end": "that this gave rise to the surprising story."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 1508,
+    "to": 1533,
+    "start": "In time she brought forth two boys, of",
+    "end": "had come to her dressed up in armor."
+   }
+  },
+  "L2": {
+   "episode": "the birds and the death of Remus (Livy 1.6-7; Romulus)",
+   "livy": {
+    "file": "livy1.txt",
+    "from": 454,
+    "to": 480,
+    "start": "Thus the government of Alba being committed to",
+    "end": "was called after the name of its founder."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 1708,
+    "to": 1743,
+    "start": "Their minds being fully bent upon building, there",
+    "end": "story tells us, helped to bring up Romulus."
+   }
+  },
+  "L3": {
+   "episode": "the seizure of the Sabine women at the games (Livy 1.9; Romulus)",
+   "livy": {
+    "file": "livy1.txt",
+    "from": 613,
+    "to": 638,
+    "start": "Romulus, in order that he might afford a",
+    "end": "this circumstance this term became a nuptial one."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 1864,
+    "to": 1887,
+    "start": "First, he gave it out as if he",
+    "end": "their neighbors by the greatest and surest bonds."
+   }
+  },
+  "L4": {
+   "episode": "Tarpeia betrays the citadel (Livy 1.11; Romulus)",
+   "livy": {
+    "file": "livy1.txt",
+    "from": 717,
+    "to": 734,
+    "start": "The last war broke out on the part",
+    "end": "killed by the reward of her own choosing."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 1994,
+    "to": 2017,
+    "start": "The rest of the Sabines, enraged hereat, choosing",
+    "end": "of treason, as Juba says Sulpicius Galba relates."
+   }
+  },
+  "L5": {
+   "episode": "the Sabine women step between the armies (Livy 1.12-13; Romulus)",
+   "livy": {
+    "file": "livy1.txt",
+    "from": 778,
+    "to": 801,
+    "start": "At this juncture the Sabine women, from the",
+    "end": "and parents, and above all to Romulus himself."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 2081,
+    "to": 2118,
+    "start": "For the daughters of the Sabines, who had",
+    "end": "towards them with all kindness and respect imaginable."
+   }
+  },
+  "L6": {
+   "episode": "the disappearance of Romulus and the report of Proculus (Livy 1.16; Romulus)",
+   "livy": {
+    "file": "livy1.txt",
+    "from": 901,
+    "to": 934,
+    "start": "After performing these immortal achievements, while he was",
+    "end": "was assuaged upon the assurance of his immortality."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 2394,
+    "to": 2425,
+    "start": "The tempest being over and the light breaking",
+    "end": "to Quirinus and saluted him as a god."
+   }
+  },
+  "L7": {
+   "episode": "the sons of Brutus and the plot found out by a slave (Livy 2.4-5; Poplicola)",
+   "livy": {
+    "file": "livy1.txt",
+    "from": 3214,
+    "to": 3242,
+    "start": "After plundering the tyrants' effects, the traitors were",
+    "end": "be admitted to the rights of Roman citizens.[69]"
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 6221,
+    "to": 6247,
+    "start": "When the consuls had quieted the tumult, Vindicius",
+    "end": "than Romulus in the foundation of the city."
+   }
+  },
+  "L8": {
+   "episode": "Horatius at the bridge (Livy 2.10; Poplicola)",
+   "livy": {
+    "file": "livy1.txt",
+    "from": 3480,
+    "to": 3506,
+    "start": "He then advances to the first entrance of",
+    "end": "to obtain more fame than credit with posterity."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 6544,
+    "to": 6560,
+    "start": "The same fortune fell upon Lucretius, so that",
+    "end": "requital for the lameness caused by his wound."
+   }
+  },
+  "L9": {
+   "episode": "Mucius in the king's camp (Livy 2.12-13; Poplicola)",
+   "livy": {
+    "file": "livy1.txt",
+    "from": 3568,
+    "to": 3600,
+    "start": "There, when the soldiers were receiving their pay,",
+    "end": "valour stood on the side of my country."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 6567,
+    "to": 6590,
+    "start": "The story of Mucius is variously given; we,",
+    "end": "Romans, as in admiration of the Roman courage."
+   }
+  },
+  "L10": {
+   "episode": "Cloelia and the hostages cross the river (Livy 2.13; Poplicola)",
+   "livy": {
+    "file": "livy1.txt",
+    "from": 3625,
+    "to": 3648,
+    "start": "By this honour paid to valour the women",
+    "end": "placed at the top of the Via Sacra."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 6608,
+    "to": 6635,
+    "start": "Upon these assurances, Porsenna ceased from all acts",
+    "end": "is the statue of Cloelia, others of Valeria."
+   }
+  },
+  "L11": {
+   "episode": "Coriolanus and his mother (Livy 2.40; Coriolanus)",
+   "livy": {
+    "file": "livy1.txt",
+    "from": 4751,
+    "to": 4785,
+    "start": "Then the matrons assemble in a body around",
+    "end": "moved his camp farther back from the city."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 14646,
+    "to": 14667,
+    "start": "Marcius listened to his mother while she spoke,",
+    "end": "again to Rome, as they desired of him."
+   }
+  },
+  "L12": {
+   "episode": "the geese and Manlius save the Capitol (Livy 5.47; Camillus)",
+   "livy": {
+    "file": "livy1.txt",
+    "from": 13970,
+    "to": 13998,
+    "start": "47. Whilst these things were going on at",
+    "end": "still kept them in a state of anxiety."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 8768,
+    "to": 8800,
+    "start": "When the king had thus spoken, the Gauls",
+    "end": "and one eighth of a pint of wine."
+   }
+  }
+ },
+ "history": {
+  "H1": {
+   "episode": "the oxen with burning horns (Livy 22.16-17; Fabius)",
+   "livy": {
+    "file": "livy2.txt",
+    "from": 8233,
+    "to": 8266,
+    "start": "The preparation of his wily stratagem was of",
+    "end": "kept them from commencing the battle till morning."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 11115,
+    "to": 11135,
+    "start": "Thus reduced, Hannibal had recourse to stratagem; he",
+    "end": "came up and safely marched through the passes."
+   }
+  },
+  "H2": {
+   "episode": "Fabius rescues Minucius, who then calls him father (Livy 22.28-30; Fabius)",
+   "livy": {
+    "file": "livy2.txt",
+    "from": 8781,
+    "to": 8802,
+    "start": "The signal being given, there was a general",
+    "end": "accursed, was turned into a day of joy."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 11343,
+    "to": 11363,
+    "start": "Having said this, he commanded the Roman eagles",
+    "end": "one another with gladness and tears of joy."
+   }
+  },
+  "H3": {
+   "episode": "the battle of Cannae and the death of Aemilius Paulus with Lentulus (Livy 22.46-49; Fabius)",
+   "livy": {
+    "file": "livy2.txt",
+    "from": 9465,
+    "to": 9501,
+    "start": "On the other side of the field, Paulus,",
+    "end": "was: in the confusion his horse rescued Lentulus."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 11456,
+    "to": 11477,
+    "start": "The consul Varro, with a thin company, fled",
+    "end": "ten thousand in the camp of both consuls."
+   }
+  },
+  "H4": {
+   "episode": "Bandius of Nola won over by Marcellus (Livy 23.15; Marcellus)",
+   "livy": {
+    "file": "livy2.txt",
+    "from": 10722,
+    "to": 10758,
+    "start": "Apprehensions were entertained of the commons, particularly Lucius",
+    "end": "courage or fidelity in aiding the Roman cause."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 18959,
+    "to": 18985,
+    "start": "There was in the town one Bantius, a",
+    "end": "discoverer of those that attempted innovation and sedition."
+   }
+  },
+  "H5": {
+   "episode": "the machines of Archimedes defend Syracuse (Livy 24.34; Marcellus)",
+   "livy": {
+    "file": "livy2.txt",
+    "from": 13811,
+    "to": 13848,
+    "start": "That person was Archimedes, a man of unrivalled",
+    "end": "it took in a great quantity of water."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 19136,
+    "to": 19162,
+    "start": "When, therefore, the Romans assaulted the walls in",
+    "end": "sounded a retreat to his forces on land."
+   }
+  },
+  "H6": {
+   "episode": "the recapture of Tarentum by treachery (Livy 27.15-16; Fabius)",
+   "livy": {
+    "file": "livy3.txt",
+    "from": 939,
+    "to": 972,
+    "start": "Fabius, concluding that the guard was withdrawn, both",
+    "end": "and unarmed indiscriminately, Carthaginians and Tarentines without distinction."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 11661,
+    "to": 11693,
+    "start": "Whilst these matters were thus in process, to",
+    "end": "us leave their angry gods to the Tarentines.\""
+   }
+  },
+  "H7": {
+   "episode": "the ambush and death of Marcellus (Livy 27.26-27; Marcellus)",
+   "livy": {
+    "file": "livy3.txt",
+    "from": 1522,
+    "to": 1545,
+    "start": "Before the camp there was a small plain;",
+    "end": "and young Marcellus, who was himself also wounded."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 19660,
+    "to": 19681,
+    "start": "Marcellus, therefore, taking with him his colleague Crispinus,",
+    "end": "one that had never before befallen the Romans."
+   }
+  },
+  "H8": {
+   "episode": "the freedom of Greece proclaimed at the Isthmian games (Livy 33.32; Flamininus)",
+   "livy": {
+    "file": "livy3.txt",
+    "from": 14146,
+    "to": 14179,
+    "start": "But on this occasion, all were led thither",
+    "end": "to exclude the sense of all other pleasures."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 23216,
+    "to": 23240,
+    "start": "It was now the time of the celebration",
+    "end": "over the course, fell down dead into it."
+   }
+  },
+  "H9": {
+   "episode": "the battle against Antiochus at Thermopylae and the path over the heights (Livy 36.17-19; Marcus Cato)",
+   "livy": {
+    "file": "livy3.txt",
+    "from": 19930,
+    "to": 19957,
+    "start": "The Macedonians, posted before the rampart, for some",
+    "end": "that they threw down their arms and fled."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 21359,
+    "to": 21394,
+    "start": "And now the day began to give some",
+    "end": "of the swords and blows of the enemy."
+   }
+  },
+  "H10": {
+   "episode": "the death of Hannibal in Bithynia (Livy 39.51; Flamininus)",
+   "livy": {
+    "file": "livy4.txt",
+    "from": 6955,
+    "to": 6983,
+    "start": "The Carthaginian had always foreseen some such end",
+    "end": "was the end of the life of Hannibal."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 23609,
+    "to": 23630,
+    "start": "But there is a sandy place in Bithynia,",
+    "end": "against the poison prepared for him by traitors.\""
+   }
+  },
+  "H11": {
+   "episode": "the start of the battle of Pydna (Livy 44.40-42; Aemilius Paulus)",
+   "livy": {
+    "file": "livy4.txt",
+    "from": 16166,
+    "to": 16193,
+    "start": "While there was quiet at the river, neither",
+    "end": "and to turn an accident into an opportunity."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 16896,
+    "to": 16923,
+    "start": "When it grew towards evening, some tell us,",
+    "end": "but two furlongs distance from the Roman camp."
+   }
+  },
+  "H12": {
+   "episode": "the triumph of Aemilius Paulus and the deaths of his sons (Livy 45.40-41; Aemilius Paulus)",
+   "livy": {
+    "file": "livy4.txt",
+    "from": 18390,
+    "to": 18414,
+    "start": "Last came Paullus himself, in his chariot, making",
+    "end": "was memorable, and worthy of a Roman chief."
+   },
+   "plutarch": {
+    "file": "plut.txt",
+    "from": 17418,
+    "to": 17443,
+    "start": "After these were carried four hundred crowns, all",
+    "end": "and laments with songs of victory and triumph."
+   }
+  }
+ }
+}
