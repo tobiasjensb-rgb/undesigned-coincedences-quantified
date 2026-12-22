@@ -26,7 +26,7 @@
   "C4": {"incident": "a second youth shot in the car park", "a": ["Michael Bradley", "55.228-231"], "b": ["Derrik Tucker Senior", "55.240-241"], "basis": "55.233, 55.239"},
   "C5": {"incident": "the father at the barricade", "a": ["Alexander Nash", "86.484-492"], "b": ["Kevin McGonagle", "86.516-518"], "basis": "86.412, 86.476"},
   "C6": {"incident": "the wounded man shot on the ground in the courtyard", "a": ["Malachy Coyle", "104.290-290 104.366-368 109.4-4"], "b": ["William O'Reilly", "104.310-315"], "basis": "104.320, 104.340, 104.345"},
-  "C7": {"incident": "youths shot at the barricade", "a": ["Matthew Connolly", "86.295-298"], "b": ["Michael McCusker", "86.337-338"], "basis": "86.311-313, 86.150, 86.191"},
+  "C7": {"incident": "youths shot at the barricade", "a": ["Matthew Connolly", "86.295-298"], "b": ["Denis Patrick McLaughlin", "86.338-341"], "basis": "86.311-313, 86.150, 86.191"},
   "C8": {"incident": "the man with the white cloth shot at the end of the flats", "a": ["Geraldine McBride", "118.273-277"], "b": ["Paul McLaughlin", "118.271-272"], "basis": "118.279"}
  }
 }

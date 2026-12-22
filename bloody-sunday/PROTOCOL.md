@@ -76,3 +76,11 @@ numbers: 8 false, 7 accepted soldiers and police, 8 accepted civilians. Four rul
 - **Two grades of false.** In 5 pairs the report calls the accounts knowingly untrue or invented. In 3 (F6 to F8) it says
   the thing described did not happen but that the soldiers may have been mistaken. All 8 count for the marks. The 5 are
   also reported on their own.
+
+## Amendment 2 (after the statements were prepared, before any was read for scoring)
+
+- C7: paragraph 86.338 was listed under the wrong name. It is Denis Patrick McLaughlin's account, not Michael
+  McCusker's. The second witness of C7 is now Denis Patrick McLaughlin (86.338 to 86.341), prepared again.
+- S7 is dropped: both statements stayed under 120 words (98 and 67). That leaves 8 false and 14 accepted pairs.
+- C2: the second witness was photographing. That had been left out by mistake as "nothing about photographs", which was
+  meant for photographs shown at the inquiry. Prepared again.

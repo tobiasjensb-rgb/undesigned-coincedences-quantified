@@ -1,0 +1,310 @@
+[
+ {
+  "id": "P01",
+  "type": "false",
+  "unit": "F8",
+  "a": "W33",
+  "b": "W20"
+ },
+ {
+  "id": "P02",
+  "type": "accepted soldiers, other incident",
+  "unit": "S1",
+  "a": "W36",
+  "b": "W40"
+ },
+ {
+  "id": "P03",
+  "type": "accepted civilians",
+  "unit": "C5",
+  "a": "W14",
+  "b": "W46"
+ },
+ {
+  "id": "P04",
+  "type": "false, other incident",
+  "unit": "F3",
+  "a": "W17",
+  "b": "W29"
+ },
+ {
+  "id": "P05",
+  "type": "false, other incident",
+  "unit": "F8",
+  "a": "W33",
+  "b": "W02"
+ },
+ {
+  "id": "P06",
+  "type": "false",
+  "unit": "F3",
+  "a": "W17",
+  "b": "W34"
+ },
+ {
+  "id": "P07",
+  "type": "accepted civilians, other incident",
+  "unit": "C1",
+  "a": "W38",
+  "b": "W44"
+ },
+ {
+  "id": "P08",
+  "type": "accepted soldiers, other incident",
+  "unit": "S3",
+  "a": "W05",
+  "b": "W11"
+ },
+ {
+  "id": "P09",
+  "type": "accepted civilians",
+  "unit": "C6",
+  "a": "W18",
+  "b": "W30"
+ },
+ {
+  "id": "P10",
+  "type": "accepted soldiers, other incident",
+  "unit": "S4",
+  "a": "W25",
+  "b": "W41"
+ },
+ {
+  "id": "P11",
+  "type": "false, other incident",
+  "unit": "F1",
+  "a": "W12",
+  "b": "W34"
+ },
+ {
+  "id": "P12",
+  "type": "false, other incident",
+  "unit": "F6",
+  "a": "W04",
+  "b": "W20"
+ },
+ {
+  "id": "P13",
+  "type": "accepted civilians, other incident",
+  "unit": "C6",
+  "a": "W18",
+  "b": "W42"
+ },
+ {
+  "id": "P14",
+  "type": "accepted civilians",
+  "unit": "C7",
+  "a": "W19",
+  "b": "W37"
+ },
+ {
+  "id": "P15",
+  "type": "accepted soldiers, other incident",
+  "unit": "S6",
+  "a": "W09",
+  "b": "W31"
+ },
+ {
+  "id": "P16",
+  "type": "accepted civilians, other incident",
+  "unit": "C5",
+  "a": "W14",
+  "b": "W37"
+ },
+ {
+  "id": "P17",
+  "type": "accepted soldiers",
+  "unit": "S3",
+  "a": "W05",
+  "b": "W40"
+ },
+ {
+  "id": "P18",
+  "type": "accepted civilians",
+  "unit": "C8",
+  "a": "W01",
+  "b": "W42"
+ },
+ {
+  "id": "P19",
+  "type": "accepted civilians, other incident",
+  "unit": "C2",
+  "a": "W08",
+  "b": "W06"
+ },
+ {
+  "id": "P20",
+  "type": "accepted soldiers, other incident",
+  "unit": "S2",
+  "a": "W07",
+  "b": "W24"
+ },
+ {
+  "id": "P21",
+  "type": "accepted civilians",
+  "unit": "C4",
+  "a": "W16",
+  "b": "W06"
+ },
+ {
+  "id": "P22",
+  "type": "false",
+  "unit": "F1",
+  "a": "W12",
+  "b": "W45"
+ },
+ {
+  "id": "P23",
+  "type": "accepted civilians, other incident",
+  "unit": "C4",
+  "a": "W16",
+  "b": "W30"
+ },
+ {
+  "id": "P24",
+  "type": "accepted civilians",
+  "unit": "C1",
+  "a": "W38",
+  "b": "W26"
+ },
+ {
+  "id": "P25",
+  "type": "accepted soldiers",
+  "unit": "S5",
+  "a": "W03",
+  "b": "W11"
+ },
+ {
+  "id": "P26",
+  "type": "false, other incident",
+  "unit": "F2",
+  "a": "W23",
+  "b": "W21"
+ },
+ {
+  "id": "P27",
+  "type": "accepted soldiers",
+  "unit": "S6",
+  "a": "W09",
+  "b": "W41"
+ },
+ {
+  "id": "P28",
+  "type": "accepted civilians",
+  "unit": "C2",
+  "a": "W08",
+  "b": "W13"
+ },
+ {
+  "id": "P29",
+  "type": "false",
+  "unit": "F6",
+  "a": "W04",
+  "b": "W15"
+ },
+ {
+  "id": "P30",
+  "type": "false, other incident",
+  "unit": "F7",
+  "a": "W22",
+  "b": "W45"
+ },
+ {
+  "id": "P31",
+  "type": "false",
+  "unit": "F5",
+  "a": "W39",
+  "b": "W29"
+ },
+ {
+  "id": "P32",
+  "type": "false",
+  "unit": "F4",
+  "a": "W27",
+  "b": "W21"
+ },
+ {
+  "id": "P33",
+  "type": "accepted soldiers",
+  "unit": "S1",
+  "a": "W36",
+  "b": "W10"
+ },
+ {
+  "id": "P34",
+  "type": "false, other incident",
+  "unit": "F5",
+  "a": "W39",
+  "b": "W28"
+ },
+ {
+  "id": "P35",
+  "type": "accepted soldiers",
+  "unit": "S2",
+  "a": "W07",
+  "b": "W31"
+ },
+ {
+  "id": "P36",
+  "type": "accepted civilians, other incident",
+  "unit": "C7",
+  "a": "W19",
+  "b": "W26"
+ },
+ {
+  "id": "P37",
+  "type": "accepted soldiers",
+  "unit": "S4",
+  "a": "W25",
+  "b": "W24"
+ },
+ {
+  "id": "P38",
+  "type": "accepted soldiers, other incident",
+  "unit": "S5",
+  "a": "W03",
+  "b": "W10"
+ },
+ {
+  "id": "P39",
+  "type": "false",
+  "unit": "F7",
+  "a": "W22",
+  "b": "W28"
+ },
+ {
+  "id": "P40",
+  "type": "accepted civilians",
+  "unit": "C3",
+  "a": "W35",
+  "b": "W44"
+ },
+ {
+  "id": "P41",
+  "type": "false, other incident",
+  "unit": "F4",
+  "a": "W27",
+  "b": "W15"
+ },
+ {
+  "id": "P42",
+  "type": "accepted civilians, other incident",
+  "unit": "C3",
+  "a": "W35",
+  "b": "W46"
+ },
+ {
+  "id": "P43",
+  "type": "false",
+  "unit": "F2",
+  "a": "W23",
+  "b": "W02"
+ },
+ {
+  "id": "P44",
+  "type": "accepted civilians, other incident",
+  "unit": "C8",
+  "a": "W01",
+  "b": "W13"
+ }
+]

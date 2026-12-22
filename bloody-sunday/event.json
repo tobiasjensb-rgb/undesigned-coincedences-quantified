@@ -1,0 +1,20 @@
+{
+ "files": 2,
+ "loose_files": 2,
+ "prompts": {
+  "statements": "statements by people who were in a town on the afternoon when soldiers went in after a march and shots were fired",
+  "pair": "In every pair both speakers claim to have seen or taken part in the same incident on the afternoon when soldiers went into a town quarter after a march and shots were fired.",
+  "look": "Look at who did what and where, positions and distances, clothing and appearance, weapons and objects, the number and order of shots, who fell and how, what the crowd did, what was said, and what happened afterwards.",
+  "matter": "of the same afternoon"
+ },
+ "compare": [
+  ["answered", ["false"], ["accepted soldiers", "accepted civilians"]],
+  ["answered", ["false"], ["accepted soldiers"]],
+  ["answered", ["false"], ["accepted civilians"]],
+  ["answered", ["false"], ["false, other incident"]],
+  ["answered", ["accepted soldiers", "accepted civilians"], ["accepted soldiers, other incident", "accepted civilians, other incident"]],
+  ["clash share", ["accepted soldiers", "accepted civilians"], ["false"]],
+  ["clash share", ["accepted soldiers"], ["false"]],
+  ["clash share", ["accepted civilians"], ["false"]]
+ ]
+}

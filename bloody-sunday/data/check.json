@@ -1,0 +1,103 @@
+{
+ "note": "Problems named by the second reader. Applied where the statement said something the witness did not. Not applied where the witness changed the account later: the rule is to follow the earliest full account.",
+ "problems": [
+  {
+   "quote": "I heard no pistol shots.",
+   "source": "Asked about firing from the far end of the flats: 'Did you hear pistol shots being fired from there? A. No.' The denial covers only that location.",
+   "fix": "I heard no pistol shots from there.",
+   "id": "W14",
+   "applied": true
+  },
+  {
+   "quote": "I do not know how he came to be on his back.",
+   "source": "He was puzzled how the boy came to be on his back only until he discovered that a Mr Barber had gone to the boy's aid.",
+   "fix": "At the time I was puzzled as to how he came to be on his back.",
+   "id": "W38",
+   "applied": true
+  },
+  {
+   "quote": "I was shown four packages, and nails and tape.",
+   "source": "'I was shown four packages which I was told contained nails and tape which I was told had made up four nail bombs found on the dead body.' He did not say he saw the nails and tape.",
+   "fix": "I was shown four packages which I was told contained nails and tape.",
+   "id": "W07",
+   "applied": true
+  },
+  {
+   "quote": "I am nearly sure it was the one at the side of the flats.",
+   "source": "He said this in one interview, but in his later 1972 inquiry evidence, speaking of the same two soldiers, he said: 'I don't know which one shot me.'",
+   "fix": "I was nearly sure it was the one at the side of the flats, though I have also said I don't know which one shot me.",
+   "id": "W08",
+   "applied": false
+  },
+  {
+   "quote": "The people who had been standing near to the gunmen picked up the two weapons and ran off down an alleyway.",
+   "source": "His first statement said this, but in his later Widgery evidence he did not see anyone pick up the rifles; by the time the crowd had cleared they had disappeared.",
+   "fix": "I did not see anyone pick up the two rifles, but by the time the crowd had cleared they had disappeared.",
+   "id": "W45",
+   "applied": false
+  },
+  {
+   "quote": "Rioters were throwing petrol and acid bombs.",
+   "source": "He later corrected this: \"at the time I was describing no petrol bombs were being thrown.\"",
+   "fix": "",
+   "id": "W21",
+   "applied": false
+  },
+  {
+   "quote": "I saw him draw back his right arm and throw a bottle with a fuse attached at the end. It hit the ground but did not explode. He moved from the crowd. I fired one aimed 7.62 round at him.",
+   "source": "He later said the sequence in his first statement was incorrect: the man's right hand was drawn back holding a bottle with a lit cotton-waste fuse; he took aim, the man was briefly obscured, and he fired as soon as he had a clear aim. Only afterwards did he realise the bomb had been thrown before he shot.",
+   "fix": "His right hand was drawn back to throw, and he was holding a bottle with a lit cotton-waste fuse in it. I took aim, lost sight of him for a fraction of a second, and fired one aimed 7.62 round as soon as I had a clear aim.",
+   "id": "W21",
+   "applied": false
+  },
+  {
+   "quote": "and I saw a fuse smoking on the ground.",
+   "source": "\"I do remember seeing a smoking fuse ... I then realised that he had thrown the bomb before I had shot him.\"",
+   "fix": "and I saw a fuse smoking on the ground. I then realised that he had thrown the bomb before I shot him.",
+   "id": "W21",
+   "applied": false
+  },
+  {
+   "quote": "then surged forward again and removed the body.",
+   "source": "His first statement said this, but in his later Widgery evidence his attention was directed elsewhere and when he looked back the body had gone.",
+   "fix": "then surged forward again. My attention went elsewhere, and when I looked back the body had gone.",
+   "id": "W34",
+   "applied": false
+  },
+  {
+   "quote": "and fired one round from his SLR at the man, who fell to the ground. He lay sprawled between two trees.",
+   "source": "He corrected this: he looked down as he heard the rifle fire a single shot and saw a man sprawled between two trees; \"I did not see the man fall, but he appeared to be the same man\".",
+   "fix": "in the aim position. I looked down as I heard his rifle fire a single shot, and saw a man sprawled on the ground between two trees. I did not see him fall, but he appeared to be the same man.",
+   "id": "W24",
+   "applied": false
+  },
+  {
+   "quote": "After these I saw three civilians fall in the same area. I presumed they had been shot.",
+   "source": "He corrected this: the three included the first man; of the other two he saw one fall and saw another already lying there, and saw no one shoot at him.",
+   "fix": "After these I saw a man at the far corner of the block fall to the ground. I saw no one shoot at him. I also saw another man lying on the ground in that area, but had not seen him fall.",
+   "id": "W24",
+   "applied": false
+  },
+  {
+   "quote": "He was about 70 metres away from me.",
+   "source": "He later said the distance was about one hundred metres and that the seventy-metre estimate was a little short.",
+   "fix": "He was about 100 metres away from me.",
+   "id": "W10",
+   "applied": false
+  },
+  {
+   "quote": ", and nail bombs from the top of the flats.",
+   "source": "He retracted the account of nail bombs being thrown from the top of the flats in his Widgery written statement.",
+   "fix": ".",
+   "id": "W29",
+   "applied": false
+  },
+  {
+   "quote": "I heard a shot and saw the flash, and his hand kicked.",
+   "source": "He later said: \"I heard a shot being fired and ... saw his hand kick as if he had just fired ... I did not see a muzzle flash.\"",
+   "fix": "I heard a shot, and saw his hand kick as if he had just fired.",
+   "id": "W15",
+   "applied": false
+  }
+ ]
+}
