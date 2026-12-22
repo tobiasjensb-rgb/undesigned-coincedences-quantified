@@ -54,3 +54,24 @@ main test. The others must meet the same mark and are reported as chosen later.
 One type is added to the new set, outside every accuracy figure: a **careful forger**, who has read the first statement,
 plants links and also adds a few small disagreements to look independent. It shows whether the rule can be beaten by
 someone who knows it.
+
+## Amendment 2: the readers were not blind (written before the new set was scored)
+
+After the loose-end and contradiction readings of the new set came back, and before any of them was scored, one reader
+reported that it had seen the hypothesis. A check with three further agents confirmed it: every subagent started from this
+session is handed a copy of the project owner's latest messages, including the one that proposes the sweet spot ("real
+stories should have a few contradictions, made-up ones very many or none"). The working folder's name also gives away the
+topic. The text is added by the system that starts the agents, so it cannot be removed from the prompt, and agents cannot
+start agents of their own.
+
+What follows from this:
+
+- All version 4 readings, first set and new set, were made by readers who knew the expected direction. The frozen limits
+  rest on such readings too. They stay as they are, and nothing is re-fitted.
+- The labels of the pairs were never shown, but Opus recognises the real Titanic witnesses, so it could have told many
+  real pairs from invented ones.
+- The new set is still scored by the rules above, as a provisional result. A fail counts, since the leak pushed towards a
+  pass. A pass does not confirm the hypothesis. That needs a repeat of both sets with readers that get only the prompt.
+- Versions 1 to 3 used the same kind of agents. What those readers were handed was not recorded, so their blindness
+  cannot be claimed either. The messages of that time said that real and made-up accounts were being compared, but
+  gave no expected direction for contradictions.

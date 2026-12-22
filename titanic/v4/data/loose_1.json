@@ -1,0 +1,690 @@
+{
+ "T38": {
+  "loose_ends": [
+   {
+    "quote": "The ropes were new and stiff",
+    "question": "Why were the falls new and still stiff, had they never been worked?"
+   },
+   {
+    "quote": "I shouted back that it was fouled",
+    "question": "What had fouled the after fall?"
+   },
+   {
+    "quote": "some fool had not filled it full",
+    "question": "Who had filled the lamp, given that the speaker trimmed the lamps himself?"
+   },
+   {
+    "quote": "I had not got them all placed",
+    "question": "Which boats were left without lamps?"
+   },
+   {
+    "quote": "He did not like it but he kept it on",
+    "question": "Why did the stoker not like being given the shawl?"
+   },
+   {
+    "quote": "One did, and we tied alongside",
+    "question": "Which boat was it, and who was in it?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T56": {
+  "loose_ends": [
+   {
+    "quote": "a large black object going along the side of the ship",
+    "question": "What was the black object?"
+   },
+   {
+    "quote": "an old gentleman's shoes",
+    "question": "Why did he have to tie an old gentleman's shoes?"
+   },
+   {
+    "quote": "The captain pointed out a light",
+    "question": "What was the light?"
+   },
+   {
+    "quote": "the wick kept falling down",
+    "question": "Why would the wick not stay up in a lamp that was full of oil?"
+   },
+   {
+    "quote": "a lady had the tiller all night",
+    "question": "Why was a lady steering rather than one of the crew?"
+   },
+   {
+    "quote": "Some in the boat said not to go for the light",
+    "question": "Why did they object to going for the light?"
+   },
+   {
+    "quote": "Sometimes she seemed to get closer and other times to be getting away",
+    "question": "Was the other vessel moving, and why did she not come?"
+   },
+   {
+    "quote": "I heard a sharp explosion",
+    "question": "What exploded?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T42": {
+  "loose_ends": [
+   {
+    "quote": "wait to be called back to the gangway door to take more",
+    "question": "Why were more people to be taken from a gangway door rather than the deck?"
+   },
+   {
+    "quote": "No door opened that I saw",
+    "question": "Why was the door never opened?"
+   },
+   {
+    "quote": "One gentleman wished to give me orders",
+    "question": "Who was he, and what did he want done?"
+   },
+   {
+    "quote": "a pantry lad",
+    "question": "How did a pantry lad come to be in the boat?"
+   },
+   {
+    "quote": "only deck chairs and a lot of cork",
+    "question": "Where did the loose cork come from?"
+   },
+   {
+    "quote": "the lad, who was crying",
+    "question": "What was the lad crying about?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T09": {
+  "loose_ends": [
+   {
+    "quote": "a sailor at the davit said if we were going we had better go",
+    "question": "Why were two men passengers let into a boat already on its way down?"
+   },
+   {
+    "quote": "with room in it",
+    "question": "Why was the boat lowered with room in it?"
+   },
+   {
+    "quote": "My friend did not follow",
+    "question": "Why did the friend not follow, and what became of him?"
+   },
+   {
+    "quote": "a man with a bandaged foot who had been carried there",
+    "question": "Who was he and how had he hurt his foot?"
+   },
+   {
+    "quote": "Nobody seemed to be in command",
+    "question": "Why was nobody in command when there were crew aboard?"
+   },
+   {
+    "quote": "A lady in a long motoring veil took the tiller",
+    "question": "Who was she and how did she know how to steer?"
+   },
+   {
+    "quote": "came away with a woollen cap and left the money",
+    "question": "Why did he leave the money he had gone down for?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T30": {
+  "loose_ends": [
+   {
+    "quote": "a rip that gave a slight twist to the whole room",
+    "question": "What was the rip that twisted the room?"
+   },
+   {
+    "quote": "a lady who was in my care",
+    "question": "Who was she and why was she in his care?"
+   },
+   {
+    "quote": "the electric lights along the ceiling were turning red",
+    "question": "Why were the lights turning red?"
+   },
+   {
+    "quote": "with nobody in the bows",
+    "question": "Why was the boat lowered with its bows empty?"
+   },
+   {
+    "quote": "we pulled in a man who was swimming just beneath us",
+    "question": "Who was he and how had he come to be in the water already?"
+   },
+   {
+    "quote": "a lantern with no oil in it and a water breaker with no water in it",
+    "question": "Why had the lantern and breaker been left empty?"
+   },
+   {
+    "quote": "The lady beside me had a broken elbow bone",
+    "question": "How had she broken her elbow?"
+   },
+   {
+    "quote": "A small child woke crying",
+    "question": "Whose child was it, and was it alone?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T35": {
+  "loose_ends": [
+   {
+    "quote": "The engines stopped, went on for a few moments, then stopped again",
+    "question": "Why were the engines started again?"
+   },
+   {
+    "quote": "No one knocked at our door",
+    "question": "Why were they not warned by a steward?"
+   },
+   {
+    "quote": "There's a boat coming up over there",
+    "question": "What boat was coming up, and what happened to it?"
+   },
+   {
+    "quote": "I want a megaphone",
+    "question": "What did the captain want the megaphone for?"
+   },
+   {
+    "quote": "the captain ordered the crew out of our boat, every man of them",
+    "question": "Why had crew filled the boat, and why were all sent out leaving no rowers?"
+   },
+   {
+    "quote": "A man from the steerage faced me",
+    "question": "How did he come to be in the boat after the men were ordered out?"
+   },
+   {
+    "quote": "I heard an explosion",
+    "question": "What exploded?"
+   },
+   {
+    "quote": "The officer had put in a tin of green lights",
+    "question": "Why did he think to put green lights in the boat?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T18": {
+  "loose_ends": [
+   {
+    "quote": "the floor was wet in the alleyway by the squash court stairs",
+    "question": "Where was the water coming from there?"
+   },
+   {
+    "quote": "crowded at one end",
+    "question": "Why had everyone crowded at one end?"
+   },
+   {
+    "quote": "Some men tried to rush it from the deck",
+    "question": "Who were the men who rushed the boat?"
+   },
+   {
+    "quote": "a lit room with chairs and a card table all set, nobody in it",
+    "question": "What room was it?"
+   },
+   {
+    "quote": "the hooks would not let go",
+    "question": "Why would the hooks not release?"
+   },
+   {
+    "quote": "a man sawed at the rope with a table knife",
+    "question": "Why did he have a table knife with him?"
+   },
+   {
+    "quote": "A man beside me prayed in a language I did not know",
+    "question": "Who was he and what language was it?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T47": {
+  "loose_ends": [
+   {
+    "quote": "you haven't half an hour to live",
+    "question": "How did the boatswain know so early that she had so little time?"
+   },
+   {
+    "quote": "he was by himself",
+    "question": "Why was the captain on his own?"
+   },
+   {
+    "quote": "I saw a boat off the quarter",
+    "question": "Which boat was it, and why was it lying there?"
+   },
+   {
+    "quote": "A man I knew was standing up in the boat",
+    "question": "Who was the man?"
+   },
+   {
+    "quote": "Not all of them lived",
+    "question": "Who died, and what was done with them?"
+   },
+   {
+    "quote": "We made for another boat's light",
+    "question": "Whose boat had the light?"
+   },
+   {
+    "quote": "It was an upturned boat",
+    "question": "How did the boat come to be upside down with men on it?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T50": {
+  "loose_ends": [
+   {
+    "quote": "My own I very nearly forgot",
+    "question": "How did the speaker come to remember the belt in the end?"
+   },
+   {
+    "quote": "a fireman who knew what he was about",
+    "question": "How did a fireman come to know boat work?"
+   },
+   {
+    "quote": "held it in her glove and would not look at it",
+    "question": "Why would she not look at the watch, and where was her husband?"
+   },
+   {
+    "quote": "we heard the band, or some say we did. I heard something",
+    "question": "What was it that was heard?"
+   },
+   {
+    "quote": "an upturned raft or some wreckage",
+    "question": "Which was it, and how did the men come to be on it?"
+   },
+   {
+    "quote": "One was a steward I knew from the pantry",
+    "question": "Who was he, and did he survive?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T43": {
+  "loose_ends": [
+   {
+    "quote": "I went to the deck where I had charge of the bath",
+    "question": "Why go to the bath deck instead of the boats?"
+   },
+   {
+    "quote": "there was nobody there but the bedroom steward",
+    "question": "Where had everyone gone, and why was the bedroom steward still there?"
+   },
+   {
+    "quote": "the purser sent me along to another",
+    "question": "Why was he sent away from his own boat?"
+   },
+   {
+    "quote": "some biscuits came up from the storekeeper",
+    "question": "Who had ordered biscuits up, and why were they not in the boat already?"
+   },
+   {
+    "quote": "Then she pulled her hand away and went back to the door",
+    "question": "Why did she turn back at the last moment?"
+   },
+   {
+    "quote": "she had gone down the stairs",
+    "question": "Where was she going, and what became of her?"
+   },
+   {
+    "quote": "keep about a hundred yards off",
+    "question": "Why was the boat to stay so near?"
+   },
+   {
+    "quote": "I was the only one amongst us that had a knife",
+    "question": "Why did none of the others, the boatswain's mate included, have a knife?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T06": {
+  "loose_ends": [
+   {
+    "quote": "told me to leave the jewel case",
+    "question": "Why did the stewardess tell her to leave it?"
+   },
+   {
+    "quote": "the steam was roaring",
+    "question": "Why was steam being blown off?"
+   },
+   {
+    "quote": "There was a gap between the boat and the rail",
+    "question": "Why did the boat hang away from the rail?"
+   },
+   {
+    "quote": "Our boat went down in jerks, one end and then the other",
+    "question": "Why was it lowered so unevenly?"
+   },
+   {
+    "quote": "had no lantern that would burn",
+    "question": "Why would the lantern not burn?"
+   },
+   {
+    "quote": "a great noise of things sliding inside her",
+    "question": "What was sliding inside the ship?"
+   },
+   {
+    "quote": "A child's stocking had come off",
+    "question": "Whose child was it, and how had the stocking come off?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T70": {
+  "loose_ends": [
+   {
+    "quote": "A mate of mine said she had dropped a blade off a screw",
+    "question": "Why did the mate think it was a propeller blade?"
+   },
+   {
+    "quote": "she climbed out again",
+    "question": "Why did the wife climb out again?"
+   },
+   {
+    "quote": "water was pouring from a pump discharge",
+    "question": "Were the pumps still running, and why was it not shut off?"
+   },
+   {
+    "quote": "thinking of the lads who had the watch",
+    "question": "Who had the watch, and what happened to them?"
+   },
+   {
+    "quote": "had water round our ankles",
+    "question": "Why had the plug not been put in before lowering?"
+   },
+   {
+    "quote": "a woman said she was sitting on something hard",
+    "question": "Was that the plug, and how did it get there?"
+   },
+   {
+    "quote": "We had no bread that I could find",
+    "question": "Why was there no bread in the boat?"
+   },
+   {
+    "quote": "one lady going on about her husband",
+    "question": "What was she saying about her husband?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T61": {
+  "loose_ends": [
+   {
+    "quote": "I rang, and nobody came for some while",
+    "question": "Why did nobody answer the bell?"
+   },
+   {
+    "quote": "My wife was not travelling with me",
+    "question": "Why was his wife not with him?"
+   },
+   {
+    "quote": "The people hung back",
+    "question": "Why did people hang back?"
+   },
+   {
+    "quote": "a man jumped from the deck above and landed across the thwarts",
+    "question": "Who was the man who jumped?"
+   },
+   {
+    "quote": "a light which he said was a fishing vessel",
+    "question": "What was the light really?"
+   },
+   {
+    "quote": "Then he stopped rowing",
+    "question": "Why did the seaman give up then?"
+   },
+   {
+    "quote": "showed red for a moment",
+    "question": "Why did the lights turn red?"
+   },
+   {
+    "quote": "A foreign woman had a loaf tied in a cloth",
+    "question": "Why did she have a loaf with her?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T53": {
+  "loose_ends": [
+   {
+    "quote": "there were no more women to be seen about that part of the deck",
+    "question": "Where were the remaining women?"
+   },
+   {
+    "quote": "I have since had looks about it",
+    "question": "Who gave him looks, and what do they accuse him of?"
+   },
+   {
+    "quote": "the thole pin kept jumping",
+    "question": "Why would the thole pin not stay in place?"
+   },
+   {
+    "quote": "Somebody had brought a small dog inside a coat",
+    "question": "Whose dog was it and how was it let aboard?"
+   },
+   {
+    "quote": "stayed so, and slid",
+    "question": "Why did the stern stand still before going?"
+   },
+   {
+    "quote": "put my cigarette case and a flask in my overcoat",
+    "question": "Why did he choose to take those things?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T15": {
+  "loose_ends": [
+   {
+    "quote": "another seaman chucked a big lump of ice on the deck",
+    "question": "Where did he get the ice, and why throw it down?"
+   },
+   {
+    "quote": "She was hanging about two and a half feet off the ship",
+    "question": "Why was the boat hanging so far out?"
+   },
+   {
+    "quote": "a young ship's baker were chucking the children in",
+    "question": "Why was a baker loading the boat?"
+   },
+   {
+    "quote": "a foreigner jumped across into the boat",
+    "question": "Who was he, and was anything done about it?"
+   },
+   {
+    "quote": "but no lantern",
+    "question": "Why was there no lantern when there were other stores?"
+   },
+   {
+    "quote": "I saw the ship part between the third and fourth funnels",
+    "question": "Why did the ship break there?"
+   },
+   {
+    "quote": "we took them to be the other boats cheering one another",
+    "question": "Why would they think the boats were cheering?"
+   },
+   {
+    "quote": "I was afraid to look over the side",
+    "question": "What was he afraid of seeing?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T16": {
+  "loose_ends": [
+   {
+    "quote": "I thought it was a narrow shave",
+    "question": "What had he seen from the nest before she struck?"
+   },
+   {
+    "quote": "it could have took a few more forward",
+    "question": "Why were no more put in if there was room?"
+   },
+   {
+    "quote": "a man passenger got over the life lanyard, swung in and came down the fall",
+    "question": "Who was he, and why was he able to get in?"
+   },
+   {
+    "quote": "It was one bright white light",
+    "question": "What was the light, and where did it go by daybreak?"
+   },
+   {
+    "quote": "No lady had it, I am positive",
+    "question": "Why does he insist on this, who had said a lady steered?"
+   },
+   {
+    "quote": "a stowaway showed himself from underneath the seat",
+    "question": "How had he got into the boat unseen?"
+   },
+   {
+    "quote": "with a bandage around his arm",
+    "question": "How had he hurt his arm?"
+   },
+   {
+    "quote": "the quartermaster would not hear of it",
+    "question": "Why did the quartermaster refuse to go back?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T22": {
+  "loose_ends": [
+   {
+    "quote": "We were told to lie down",
+    "question": "Why were they told to lie down with ice on the deck?"
+   },
+   {
+    "quote": "with their bags ready",
+    "question": "Why had the firemen and sailors packed their bags?"
+   },
+   {
+    "quote": "there was a steward with a woman and her children",
+    "question": "Who were the woman and children, and what became of them?"
+   },
+   {
+    "quote": "the men forward shouted to go aft",
+    "question": "Why did the men shout to go aft?"
+   },
+   {
+    "quote": "She was upside down",
+    "question": "How had the boat come to be upside down?"
+   },
+   {
+    "quote": "we all told him not to get on",
+    "question": "Who was the man they turned away?"
+   },
+   {
+    "quote": "A big foreigner hung on to me at the stern all the time",
+    "question": "Who was he, and why did he cling to the speaker?"
+   },
+   {
+    "quote": "We shouted to a green light, but it was a lifeboat",
+    "question": "Why was a lifeboat showing a green light?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T54": {
+  "loose_ends": [
+   {
+    "quote": "there were some men with wrenches on our deck",
+    "question": "Who were the men and what were they doing?"
+   },
+   {
+    "quote": "one was trying to turn something in a brass plate in the floor",
+    "question": "What was the thing in the brass plate?"
+   },
+   {
+    "quote": "This one won't work. Let's try another one",
+    "question": "What would not work, and why?"
+   },
+   {
+    "quote": "They let out the rope on one side faster than the other",
+    "question": "Why was the boat let down unevenly?"
+   },
+   {
+    "quote": "Then they could not get the boat loose from the tackle",
+    "question": "Why would the tackle not release?"
+   },
+   {
+    "quote": "They did not even have matches",
+    "question": "Why was the boat sent off with no light or matches?"
+   },
+   {
+    "quote": "I do not know if there was any in it",
+    "question": "Why did nobody check whether the cask held water?"
+   },
+   {
+    "quote": "There was a box about the size of a soapbox, all nailed up",
+    "question": "What was in the box, and why was it nailed up?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T46": {
+  "loose_ends": [
+   {
+    "quote": "the steerage people were bunched at a gate with a steward holding it",
+    "question": "Why was the gate being held against them?"
+   },
+   {
+    "quote": "someone remarked on it",
+    "question": "What was said, and by whom?"
+   },
+   {
+    "quote": "We were lowered unevenly",
+    "question": "Why was the boat lowered unevenly?"
+   },
+   {
+    "quote": "The boat leaked, or else the water came in by the plug",
+    "question": "Which was it, and why was it not stopped?"
+   },
+   {
+    "quote": "a woman gave me a toilet case",
+    "question": "Why had she brought a toilet case into the boat?"
+   },
+   {
+    "quote": "a sort of smoke lying on the water",
+    "question": "What was the smoke?"
+   },
+   {
+    "quote": "a stranger in an apron gave me hot coffee with something in it",
+    "question": "What was in the coffee?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ },
+ "T51": {
+  "loose_ends": [
+   {
+    "quote": "He said, \"Not in the least,\"",
+    "question": "Why did the steward say there was no danger?"
+   },
+   {
+    "quote": "which we did not do",
+    "question": "Why did they not believe the steward?"
+   },
+   {
+    "quote": "I rapped on the door opposite mine, where there was a lady",
+    "question": "Who was the lady, and did she get away?"
+   },
+   {
+    "quote": "I had my back turned and was looking the other way",
+    "question": "What was he looking at?"
+   },
+   {
+    "quote": "Here, you are a big fellow; get into the boat",
+    "question": "Why did being big earn him a place while women were being called?"
+   },
+   {
+    "quote": "we took some people into our boat from another boat",
+    "question": "Why were people moved over from the other boat?"
+   },
+   {
+    "quote": "We had no light on our boat",
+    "question": "Why was there no light?"
+   },
+   {
+    "quote": "we did not know about the water until after we reached the Merrow",
+    "question": "Why did nobody in the boat know the tank held water?"
+   }
+  ],
+  "recognised": "sinking of the RMS Titanic, 1912"
+ }
+}
