@@ -1,0 +1,425 @@
+{
+ "P41": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P04": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P26": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P08": {
+  "contradictions": [
+   {
+    "a": "It was covered in white tape and was clear and plain to be seen.",
+    "b": "He was covered up to the neck by a dark blanket",
+    "grade": 1
+   }
+  ],
+  "agreements": []
+ },
+ "P19": {
+  "contradictions": [
+   {
+    "a": "The next thing I felt was a thud on the left thigh.",
+    "b": "he suddenly grasped his right leg with his right arm",
+    "grade": 2
+   },
+   {
+    "a": "I was hobbling towards the side street when two fellows ran out",
+    "b": "hopped into the top corner of the car park where the kiddies' play area is",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I didn't go down. I was hobbling",
+    "b": "he suddenly grasped his right leg with his right arm and hopped"
+   },
+   {
+    "a": "standing out a few feet from the back wall of the houses",
+    "b": "Another ran to the wall at the backs of the houses in the side street"
+   }
+  ]
+ },
+ "P33": {
+  "contradictions": [
+   {
+    "a": "It had gone through his flak jacket from side to side without injuring him.",
+    "b": "It passed from side to side through his flak jacket and grazed his chest.",
+    "grade": 2
+   },
+   {
+    "a": "Three shots were fired at me in quick succession from a gun port at the bottom of a bricked-up doorway in some derelict houses. I saw the muzzle flashes and the outline of a man behind them. One shot hit the road in front of me and one hit the wall.",
+    "b": "I saw a male person step round the corner of the junction and fire a shot at my sergeant. The round bounced off a wall and hit one of our men.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "A man stepped around the corner of two streets ahead.",
+    "b": "I saw a male person step round the corner of the junction"
+   },
+   {
+    "a": "a light brownish quilted anorak",
+    "b": "He was wearing a light brown anorak"
+   },
+   {
+    "a": "a white scarf or handkerchief round his neck",
+    "b": "had a white handkerchief round his neck"
+   },
+   {
+    "a": "His shot hit the wall above my head",
+    "b": "The round bounced off a wall"
+   },
+   {
+    "a": "It had gone through his flak jacket from side to side",
+    "b": "It passed from side to side through his flak jacket"
+   },
+   {
+    "a": "I fired one round as I was still raising it from the hip",
+    "b": "My sergeant and I each fired one 7.62 round at the gunman."
+   },
+   {
+    "a": "I moved forward along the north side of the side street",
+    "b": "in a doorway on the northern side of the side street"
+   }
+  ]
+ },
+ "P09": {
+  "contradictions": [
+   {
+    "a": "I could see three unarmed men lying on the ground in the courtyard.",
+    "b": "I saw 13 or 14 people come running out of the alleyway from the courtyard. The last one to run out suddenly fell down.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "the one with the eye wound looked up at us",
+    "b": "When he was on the ground he lifted his head and tried to look round."
+   },
+   {
+    "a": "I knew then that he had been shot again, in the back of the left-hand shoulder",
+    "b": "It was in my mind that he had been shot while he was lying there"
+   }
+  ]
+ },
+ "P22": {
+  "contradictions": [
+   {
+    "a": "One of the three had what appeared to be a rifle.",
+    "b": "Both of them were holding what appeared to be small rifles in their hands",
+    "grade": 2
+   },
+   {
+    "a": "the three men were in front of us on the other side of the courtyard",
+    "b": "I saw two men standing about twenty-five metres away",
+    "grade": 1
+   },
+   {
+    "a": "The one on the extreme left turned towards us.",
+    "b": "I don't recall them turning towards us at any stage",
+    "grade": 1
+   },
+   {
+    "a": "I saw it fizzle and spark and I realised it was some form of bomb. It looked like a nail bomb.",
+    "b": "I did not see anyone with a nail bomb there.",
+    "grade": 1
+   },
+   {
+    "a": "We advanced together towards the rioters and they dispersed.",
+    "b": "a crowd came round the bodies. The people who had been standing near to the gunmen picked up the two weapons and ran off down an alleyway.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "on the other side of the courtyard, about thirty metres away",
+    "b": "about twenty-five metres away, on the footpath at the opposite side"
+   },
+   {
+    "a": "The other soldier and I dropped down on one knee.",
+    "b": "He was in a kneeling position at the corner of the courtyard"
+   },
+   {
+    "a": "I fired two aimed shots at the man, both within a split second.",
+    "b": "Another soldier fired at the same time, one or two shots."
+   },
+   {
+    "a": "I saw the soldier who was with me fire and hit another of the men",
+    "b": "I assumed that I had shot one and he had shot the other"
+   }
+  ]
+ },
+ "P18": {
+  "contradictions": [
+   {
+    "a": "A man was shouting out that he did not want to die.",
+    "b": "I did not hear anyone call for help.",
+    "grade": 1
+   },
+   {
+    "a": "The man who had brought me to the box said he was going to try to reach him",
+    "b": "I assumed he was going to help the wounded man, because he was moving in that direction.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "just about four paces out from the wall",
+    "b": "He had taken no more than five steps when he fell."
+   },
+   {
+    "a": "We could hear the cries of wounded at the other end of the shops.",
+    "b": "I became aware of a wounded man lying somewhere over between the shops and the next row of houses."
+   },
+   {
+    "a": "brought me over to the box. There were about half a dozen people there taking cover.",
+    "b": "I sheltered by the telephone box."
+   },
+   {
+    "a": "he was going to try to reach him, because he didn't want him to die alone",
+    "b": "he was going to help the wounded man, because he was moving in that direction"
+   }
+  ]
+ },
+ "P39": {
+  "contradictions": [
+   {
+    "a": "I saw nobody near him when I fired.",
+    "b": "He was in front of about eight others and kept looking back at them.",
+    "grade": 1
+   },
+   {
+    "a": "He had on a blue cardigan or windcheater",
+    "b": "had a light-coloured windcheater on",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I heard two explosions on the waste ground at the side of the building.",
+    "b": "I heard two nail bombs explode to my left, in the waste ground beside the house."
+   },
+   {
+    "a": "the men below fired rubber bullets at them",
+    "b": "Two of our men had baton guns and fired them"
+   },
+   {
+    "a": "He had something in his left hand, and I saw him brush it against the wall where he was standing. It caught fire like a match.",
+    "b": "With his left hand he struck a match on the wall."
+   },
+   {
+    "a": "in that hand was an object about the size of his fist",
+    "b": "In his right hand he had a black cylindrical object"
+   },
+   {
+    "a": "He brought his two hands together.",
+    "b": "Then he brought both hands together."
+   },
+   {
+    "a": "saw a man about 50 metres away",
+    "b": "He was about 50 metres away."
+   },
+   {
+    "a": "I fired one round from the window, sort of kneeling, and missed. I fired a second",
+    "b": "another soldier had fired twice from the window above me"
+   },
+   {
+    "a": "I did not know then that another soldier was firing at the same man from the ground floor.",
+    "b": "It was only afterwards in the vehicle that I found out another soldier had fired"
+   },
+   {
+    "a": "dragged him away. I did not see what happened to the object",
+    "b": "I did not see what happened to the object. There was no explosion. Two others dragged him away"
+   }
+  ]
+ },
+ "P36": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P37": {
+  "contradictions": [
+   {
+    "a": "The kneeling soldier then fired two deliberate shots",
+    "b": "fired one round from his SLR at the man, who fell to the ground",
+    "grade": 2
+   },
+   {
+    "a": "He was a few paces out from the end of the left-hand block, near the telephone kiosk",
+    "b": "He lay sprawled between two trees.",
+    "grade": 1
+   },
+   {
+    "a": "They moved away when he was hit.",
+    "b": "A priest came to him and ten or twelve others gathered round.",
+    "grade": 1
+   },
+   {
+    "a": "I heard two or three quick pistol shots from the area of the tall flats.",
+    "b": "I heard several more shots, from a low velocity weapon, probably a pistol, over in the area of the side street.",
+    "grade": 1
+   },
+   {
+    "a": "When I looked back another body was lying close to the first man.",
+    "b": "After these I saw three civilians fall in the same area.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "The third was kneeling at the corner, by the lamp post",
+    "b": "He knelt down by a lamppost"
+   },
+   {
+    "a": "I saw nothing in his hands.",
+    "b": "So far as I could see he was not carrying a weapon"
+   }
+  ]
+ },
+ "P01": {
+  "contradictions": [
+   {
+    "a": "He got to the doorway and pulled the first man in with him, on his back.",
+    "b": "he was dragged inside. The second man kept on crawling behind.",
+    "grade": 2
+   },
+   {
+    "a": "The second man lurched up against the wall as the other fell away.",
+    "b": "He still kept crawling, so I fired one aimed shot at him. He jerked and rolled over.",
+    "grade": 1
+   },
+   {
+    "a": "He got to the doorway and pulled the first man in with him",
+    "b": "Then about 10 or 15 people came out of the doorway and stood round where he was. When they went back in he was gone.",
+    "grade": 2
+   },
+   {
+    "a": "A few seconds later a shot was fired from that doorway.",
+    "b": "Then about 10 or 15 people came out of the doorway",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "they started to leopard crawl away",
+    "b": "It was a leopard crawl."
+   },
+   {
+    "a": "I could see the butt of one sticking out.",
+    "b": "I could see the shape of the butt."
+   },
+   {
+    "a": "Mine had a light grey suit and fair hair.",
+    "b": "One was in a dark suit and the other in a grey suit."
+   },
+   {
+    "a": "He had a dark blue suit.",
+    "b": "One was in a dark suit"
+   },
+   {
+    "a": "Another of our soldiers fired at them.",
+    "b": "Somebody else fired at him, I do not know who."
+   },
+   {
+    "a": "He got to the doorway and pulled the first man in",
+    "b": "with his hands near the doorway and he was dragged inside"
+   }
+  ]
+ },
+ "P44": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P15": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P31": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "My sergeant was standing beside me and fired his SLR at him.",
+    "b": "He fired, I believe two shots. I could not see what at."
+   }
+  ]
+ },
+ "P40": {
+  "contradictions": [
+   {
+    "a": "We were trying to find out where the shooting was coming from and which way to go to get away from it. Then a girl was shot beside me.",
+    "b": "I saw another one appear and raise his gun. He seemed to point it at me and I faltered. Just then a woman ran across my path.",
+    "grade": 1
+   },
+   {
+    "a": "She was picked up instantly",
+    "b": "I thought it was a rubber bullet. I ran back and pulled her towards the cover of the wall.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "taken to the last house on the left-hand side of the street",
+    "b": "The fellow and I carried her to a house in the side street."
+   }
+  ]
+ },
+ "P25": {
+  "contradictions": [
+   {
+    "a": "The top part of the zip of his trousers was undone and his clothes were disarranged there, where there seemed to be blood.",
+    "b": "He was covered up to the neck by a dark blanket",
+    "grade": 2
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I saw one of our soldiers holding on to the wing mirror of a second car",
+    "b": "I was left at the car, holding the wing mirror to stop it from rolling back down the street"
+   },
+   {
+    "a": "the car had no brakes",
+    "b": "said that he had no handbrake"
+   },
+   {
+    "a": "He shouted to me",
+    "b": "I shouted to another soldier to assist me."
+   },
+   {
+    "a": "I got into the driver's seat and drove the car forward through the barrier.",
+    "b": "got into the car and drove it up through the barrier"
+   }
+  ]
+ },
+ "P24": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "I went to him and gave him the last rites.",
+    "b": "A priest seemed to be attending to him."
+   }
+  ]
+ },
+ "P11": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P16": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "saw my son lying on his stomach",
+    "b": "rolled over onto his face"
+   },
+   {
+    "a": "I saw no other men with guns.",
+    "b": "None of them was armed."
+   }
+  ]
+ }
+}

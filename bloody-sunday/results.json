@@ -1,0 +1,182 @@
+{
+ "opus": {
+  "means": {
+   "answered": {
+    "false": 0.215,
+    "accepted soldiers, other incident": 0.011,
+    "accepted civilians": 0.217,
+    "false, other incident": 0.032,
+    "accepted civilians, other incident": 0.04,
+    "accepted soldiers": 0.259
+   },
+   "contradictions": {
+    "false": 2,
+    "accepted soldiers, other incident": 0.167,
+    "accepted civilians": 2,
+    "false, other incident": 0,
+    "accepted civilians, other incident": 0.25,
+    "accepted soldiers": 2.5
+   },
+   "agreements": {
+    "false": 3.375,
+    "accepted soldiers, other incident": 0,
+    "accepted civilians": 2.25,
+    "false, other incident": 0,
+    "accepted civilians, other incident": 0.5,
+    "accepted soldiers": 4.5
+   },
+   "clear contradictions": {
+    "false": 0.375,
+    "accepted soldiers, other incident": 0,
+    "accepted civilians": 0,
+    "false, other incident": 0,
+    "accepted civilians, other incident": 0.125,
+    "accepted soldiers": 0.667
+   },
+   "clash share": {
+    "false": 0.365,
+    "accepted civilians": 0.429,
+    "accepted soldiers, other incident": 1.0,
+    "accepted civilians, other incident": 0.25,
+    "accepted soldiers": 0.373
+   }
+  },
+  "higher": {
+   "answered: false > accepted soldiers + accepted civilians": [
+    0.478,
+    0.232,
+    0.728
+   ],
+   "answered: false > accepted soldiers": [
+    0.417,
+    0.104,
+    0.719
+   ],
+   "answered: false > accepted civilians": [
+    0.523,
+    0.227,
+    0.812
+   ],
+   "answered: false > false, other incident": [
+    0.914,
+    0.727,
+    1
+   ],
+   "answered: accepted soldiers + accepted civilians > accepted soldiers, other incident + accepted civilians, other incident": [
+    0.926,
+    0.814,
+    0.995
+   ],
+   "clash share: accepted soldiers + accepted civilians > false": [
+    0.589,
+    0.317,
+    0.83
+   ],
+   "clash share: accepted soldiers > false": [
+    0.542,
+    0.229,
+    0.833
+   ],
+   "clash share: accepted civilians > false": [
+    0.625,
+    0.336,
+    0.906
+   ]
+  }
+ },
+ "haiku": {
+  "means": {
+   "answered": {
+    "false": 0.215,
+    "accepted soldiers, other incident": 0.011,
+    "accepted civilians": 0.217,
+    "false, other incident": 0.032,
+    "accepted civilians, other incident": 0.04,
+    "accepted soldiers": 0.259
+   },
+   "contradictions": {
+    "false": 2.5,
+    "accepted soldiers, other incident": 0.333,
+    "accepted civilians": 0.5,
+    "false, other incident": 2.375,
+    "accepted civilians, other incident": 0.375,
+    "accepted soldiers": 1.5
+   },
+   "agreements": {
+    "false": 1.375,
+    "accepted soldiers, other incident": 0.167,
+    "accepted civilians": 0.875,
+    "false, other incident": 0.75,
+    "accepted civilians, other incident": 0.625,
+    "accepted soldiers": 2
+   },
+   "clear contradictions": {
+    "false": 0.75,
+    "accepted soldiers, other incident": 0,
+    "accepted civilians": 0,
+    "false, other incident": 0.25,
+    "accepted civilians, other incident": 0,
+    "accepted soldiers": 0.333
+   },
+   "clash share": {
+    "false": 0.696,
+    "false, other incident": 0.793,
+    "accepted soldiers, other incident": 0.667,
+    "accepted civilians": 0.278,
+    "accepted civilians, other incident": 0.333,
+    "accepted soldiers": 0.444
+   }
+  },
+  "higher": {
+   "answered: false > accepted soldiers + accepted civilians": [
+    0.478,
+    0.232,
+    0.728
+   ],
+   "answered: false > accepted soldiers": [
+    0.417,
+    0.104,
+    0.719
+   ],
+   "answered: false > accepted civilians": [
+    0.523,
+    0.227,
+    0.812
+   ],
+   "answered: false > false, other incident": [
+    0.914,
+    0.727,
+    1
+   ],
+   "answered: accepted soldiers + accepted civilians > accepted soldiers, other incident + accepted civilians, other incident": [
+    0.926,
+    0.814,
+    0.995
+   ],
+   "clash share: accepted soldiers + accepted civilians > false": [
+    0.167,
+    0,
+    0.401
+   ],
+   "clash share: accepted soldiers > false": [
+    0.198,
+    0,
+    0.49
+   ],
+   "clash share: accepted civilians > false": [
+    0.135,
+    0,
+    0.375
+   ]
+  }
+ },
+ "pairs": {
+  "accepted civilians": 8,
+  "accepted civilians, other incident": 8,
+  "accepted soldiers": 6,
+  "accepted soldiers, other incident": 6,
+  "false": 8,
+  "false, other incident": 8
+ },
+ "loose ends per statement": 7.7
+}

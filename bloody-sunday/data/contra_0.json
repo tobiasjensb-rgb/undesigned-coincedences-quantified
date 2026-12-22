@@ -1,0 +1,353 @@
+{
+ "P12": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P30": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P02": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P38": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P35": {
+  "contradictions": [
+   {
+    "a": "I could only see the top, but from the wrapper it looked like gelignite.",
+    "b": "It was covered in cream masking tape, the kind used when you spray a vehicle",
+    "grade": 1
+   },
+   {
+    "a": "covered with a rug",
+    "b": "covered, I think by a light coloured bedcover",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "three cars had been brought to the army post where I was",
+    "b": "Three cars were brought in."
+   },
+   {
+    "a": "The third car was a white Cortina",
+    "b": "the lad in the white Cortina was dead"
+   },
+   {
+    "a": "His head was against the door behind the driver's seat",
+    "b": "His head was against the rear door behind the driver's seat"
+   },
+   {
+    "a": "his feet were on the floor behind the front passenger seat",
+    "b": "his feet were on the floor behind the front passenger seat"
+   },
+   {
+    "a": "I could see the bulge in the right trouser pocket",
+    "b": "sticking slightly out of the right hand trouser pocket"
+   },
+   {
+    "a": "Four nail bombs were found on the body and made safe.",
+    "b": "The technical officer found four nail bombs altogether in the pockets and defused them."
+   }
+  ]
+ },
+ "P03": {
+  "contradictions": [
+   {
+    "a": "There were two other bodies, one on either side of him, on their backs.",
+    "b": "Two youths were lying on the near side of it.",
+    "grade": 1
+   },
+   {
+    "a": "put my right hand up to stop the soldiers from shooting",
+    "b": "He was beckoning to someone I could not see, slowly waving his hands back towards his face.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "the bullets were hitting the stones",
+    "b": "I saw a puff of dust rise off it at the same instant as the noise"
+   },
+   {
+    "a": "I heard more shots and I went down on the ground.",
+    "b": "The man fell backwards."
+   },
+   {
+    "a": "I was not carrying anything.",
+    "b": "I could see his palms and there was nothing in them."
+   }
+  ]
+ },
+ "P23": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P43": {
+  "contradictions": [
+   {
+    "a": "There were about six men coming towards us.",
+    "b": "I saw three youths about 70 metres away, hiding behind the wall.",
+    "grade": 1
+   },
+   {
+    "a": "saw two of the rioters fall to the ground, in the centre of the far end",
+    "b": "aimed at the youth in the middle, at the centre of the stomach, and fired two rounds of 7.62. The other two soldiers fired at the others. All three youths fell.",
+    "grade": 1
+   }
+  ],
+  "agreements": []
+ },
+ "P07": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P21": {
+  "contradictions": [
+   {
+    "a": "I was standing with my back to the back of the shops, looking across at the army.",
+    "b": "The second man was crouching at the little wall that divides the service area of the shops from the car park.",
+    "grade": 1
+   },
+   {
+    "a": "Suddenly I felt a heavy pain in my right arm, like a thud.",
+    "b": "I saw him clutch his stomach and bend over.",
+    "grade": 1
+   },
+   {
+    "a": "An armoured car was just stopping in the courtyard.",
+    "b": "The soldier at the nearside front wheel started firing and I saw a man fall to the ground.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I saw soldiers jump out and take up firing positions at the front of it.",
+    "b": "One soldier ran to the front nearside wheel and took up a firing position."
+   },
+   {
+    "a": "I jumped over the small wall at the back of the shops.",
+    "b": "the little wall that divides the service area of the shops from the car park"
+   }
+  ]
+ },
+ "P05": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P28": {
+  "contradictions": [
+   {
+    "a": "The next thing I felt was a thud on the left thigh.",
+    "b": "he was shot twice in the leg",
+    "grade": 1
+   },
+   {
+    "a": "standing out a few feet from the back wall of the houses, with his rifle at his shoulder aiming at me",
+    "b": "the soldier, who was taking cover at an armoured car",
+    "grade": 1
+   },
+   {
+    "a": "with a priest bending over him and two other blokes",
+    "b": "with about 10 people around him",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I ran into the car park and there was a young fellow lying up off the wall",
+    "b": "When I got to the car park at the flats I saw a bloke lying on the ground"
+   },
+   {
+    "a": "I turned round, screamed at the soldiers and walked towards them.",
+    "b": "turned and faced the soldiers, shouting"
+   },
+   {
+    "a": "The next thing I felt was a thud on the left thigh.",
+    "b": "shot twice in the leg"
+   }
+  ]
+ },
+ "P32": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "bottles were being dropped on them from the flats",
+    "b": "Bottles with liquid in them were being thrown from the flats on my right."
+   }
+  ]
+ },
+ "P13": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P42": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P27": {
+  "contradictions": [
+   {
+    "a": "You could tell the acid bombs by their creamy colour",
+    "b": "I noticed there was a liquid in the bottles, greenish",
+    "grade": 2
+   },
+   {
+    "a": "When the first bottle broke it was about three or four feet from me and almost on top of one of my men.",
+    "b": "After a couple had broken I smelt a strong acid smell.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "He was wearing a white shirt, a dark tie and a suit jacket.",
+    "b": "He had a white shirt on with a blue tie and jacket."
+   },
+   {
+    "a": "It splashed him on the legs.",
+    "b": "The liquid covered the front of my trousers from the waist to the knee."
+   },
+   {
+    "a": "I smelled acid.",
+    "b": "I smelt a strong acid smell"
+   },
+   {
+    "a": "I ordered him to shoot at the man if he threw another one.",
+    "b": "He told me to fire at whoever was dropping the acid bombs if I saw him about to throw any more."
+   },
+   {
+    "a": "heard him fire two shots",
+    "b": "I fired a second shot."
+   },
+   {
+    "a": "No more acid bombs were thrown after that.",
+    "b": "After that no more acid bombs came"
+   }
+  ]
+ },
+ "P34": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P06": {
+  "contradictions": [
+   {
+    "a": "It seemed they had rifles, from the way they were holding them",
+    "b": "came under gunfire, I think from a pistol but I cannot be certain",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "We could hear the rounds going overhead.",
+    "b": "Two bullets struck the wall just above our heads."
+   }
+  ]
+ },
+ "P29": {
+  "contradictions": [
+   {
+    "a": "I cocked my SLR and fired one aimed shot at the pistol.",
+    "b": "The other soldier fired one.",
+    "grade": 1
+   },
+   {
+    "a": "the other soldier fired just a split second before me",
+    "b": "I fired two rounds.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "on the right side of the third storey of the first block of flats",
+    "b": "On the third storey, at the fourth window"
+   },
+   {
+    "a": "He told me shots had come from a window across the road",
+    "b": "Another soldier came up and I told him where I had fired."
+   },
+   {
+    "a": "The man appeared to be thrown backwards and went out of sight.",
+    "b": "The man seemed to be thrown backwards and I did not see him again."
+   },
+   {
+    "a": "The glass was broken just where the hole had pierced it.",
+    "b": "There was a hole in the glass."
+   },
+   {
+    "a": "He had fairly long hair, dark from where I was, and a dark jumper.",
+    "b": "He had a blue jumper and fairly long dark hair."
+   }
+  ]
+ },
+ "P17": {
+  "contradictions": [
+   {
+    "a": "It was covered in white tape",
+    "b": "covered with what appeared to be cream-coloured insulating tape",
+    "grade": 1
+   },
+   {
+    "a": "was clear and plain to be seen. Anyone with normal eyesight would not have missed it.",
+    "b": "I could see a bulge in the right pocket of his denim jeans.",
+    "grade": 1
+   },
+   {
+    "a": "I looked first of all through the window of the car.",
+    "b": "I covered the man again and closed the door gently.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I saw a nail bomb sticking out of the right trouser pocket.",
+    "b": "I could see a bulge in the right pocket of his denim jeans."
+   },
+   {
+    "a": "He had denim clothes on.",
+    "b": "his denim jeans"
+   }
+  ]
+ },
+ "P14": {
+  "contradictions": [
+   {
+    "a": "a young fellow of about 16 or 17 fell in front of me",
+    "b": "I saw a man in a brown suit, with black hair, running over the loose stones of the barricade.",
+    "grade": 1
+   },
+   {
+    "a": "Then I saw someone crawling out towards the boy who had been hit, with his head down.",
+    "b": "Then a boy came out and I turned and saw him shot in the head.",
+    "grade": 1
+   },
+   {
+    "a": "Another boy stepped out from the gable end to go towards the two of them.",
+    "b": "Then a third man walked out slowly. There were more shots and he fell on top of me.",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "I thought he was hit somewhere in the head.",
+    "b": "saw him shot in the head"
+   },
+   {
+    "a": "He only got into the open and was shot in the left shoulder.",
+    "b": "There was a hole in his shoulder and I knew he was shot."
+   }
+  ]
+ },
+ "P20": {
+  "contradictions": [],
+  "agreements": []
+ },
+ "P10": {
+  "contradictions": [],
+  "agreements": []
+ }
+}
