@@ -32,10 +32,9 @@ point of view. So such fits also occur in testimony that is known to be invented
 
 ## Reading
 
-What drives the score is how closely two people describe one and the same moment, not whether it happened. The three
-highest false pairs share a meeting, a car crash and a train wreck. The Katyn witnesses who shared a camp for months or
-a house for years score zero. Those who shared one visit score higher. In the accepted Bloody Sunday pairs both
-stood at the same spot in the same minutes, and that explains their 24%.
+How closely two people describe one and the same moment may matter more than whether it happened. The three highest false
+pairs share a meeting, a car crash and a train wreck. Of the four Katyn pairs on a single visit three score above zero, of
+the six on a camp, a house or a job only two. This was seen afterwards and is not tested.
 
 A fair test of truth would therefore need pairs matched on how much they share. None of the sets so far does that well.
 
