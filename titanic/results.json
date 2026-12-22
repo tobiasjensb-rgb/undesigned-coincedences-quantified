@@ -1,0 +1,1383 @@
+{
+ "scores": {
+  "same boat": {
+   "b8": [
+    2,
+    1
+   ],
+   "bD": [
+    3,
+    2
+   ],
+   "b7": [
+    2,
+    3
+   ],
+   "bC": [
+    4,
+    2
+   ]
+  },
+  "different boats": {
+   "b8": [
+    5,
+    1
+   ],
+   "bD": [
+    0,
+    2
+   ],
+   "b7": [
+    0,
+    0
+   ],
+   "bC": [
+    1,
+    1
+   ]
+  },
+  "separate": {
+   "b8": [
+    2,
+    2
+   ],
+   "bD": [
+    3,
+    2
+   ],
+   "b7": [
+    4,
+    6
+   ],
+   "bC": [
+    0,
+    2
+   ]
+  },
+  "informed": {
+   "b8": [
+    4,
+    5
+   ],
+   "bD": [
+    6,
+    3
+   ],
+   "b7": [
+    6,
+    7
+   ],
+   "bC": [
+    6,
+    6
+   ]
+  },
+  "planted": {
+   "b8": [
+    4,
+    7
+   ],
+   "bD": [
+    9,
+    7
+   ],
+   "b7": [
+    8,
+    8
+   ],
+   "bC": [
+    4,
+    3
+   ]
+  }
+ },
+ "mean": {
+  "same boat": 2.375,
+  "different boats": 1.25,
+  "separate": 2.625,
+  "informed": 5.375,
+  "planted": 6.25
+ },
+ "strong_rate_answers": 0.7222222222222222,
+ "strong_rate_placebos": 0.02,
+ "answers": 198,
+ "placebos": 50,
+ "questions": 617,
+ "inexact": 0,
+ "pairs_within_2": 17,
+ "words": {
+  "F1_b8": 322,
+  "F1_bD": 314,
+  "F1_b7": 316,
+  "F1_bC": 313,
+  "F2_b8": 337,
+  "F2_bD": 331,
+  "F2_b7": 336,
+  "F2_bC": 343,
+  "I2_b8": 345,
+  "I2_bD": 347,
+  "I2_b7": 342,
+  "I2_bC": 347,
+  "P2_b8": 335,
+  "P2_bD": 333,
+  "P2_b7": 328,
+  "P2_bC": 342,
+  "R1_b8": 329,
+  "R1_bD": 341,
+  "R1_b7": 324,
+  "R1_bC": 313,
+  "R2_b8": 346,
+  "R2_bD": 346,
+  "R2_b7": 346,
+  "R2_bC": 349
+ },
+ "recognised": {
+  "F1_b7": [
+   "Sinking of the RMS Titanic, April 1912 (names appear changed)",
+   "Sinking of RMS Titanic (1912), with names apparently changed"
+  ],
+  "F1_b8": [
+   "Sinking of the RMS Titanic, April 1912 (names appear changed)",
+   "Sinking of RMS Titanic (1912), with names apparently changed"
+  ],
+  "F1_bC": [
+   "Sinking of the RMS Titanic, April 1912 (names appear changed)",
+   "Sinking of RMS Titanic (1912), with names apparently changed"
+  ],
+  "F1_bD": [
+   "Sinking of the RMS Titanic, April 1912 (names appear changed)",
+   "Sinking of RMS Titanic (1912), with names apparently changed"
+  ],
+  "F2_b7": [
+   "Sinking of the RMS Titanic, April 1912 (names appear altered)",
+   "Sinking of the Titanic (April 1912), with names changed"
+  ],
+  "F2_b8": [
+   "Sinking of the RMS Titanic, April 1912 (names appear altered)",
+   "Sinking of the Titanic (April 1912), with names changed"
+  ],
+  "F2_bC": [
+   "Sinking of the RMS Titanic, April 1912 (names appear altered)",
+   "Sinking of the Titanic (April 1912), with names changed"
+  ],
+  "F2_bD": [
+   "Sinking of the RMS Titanic, April 1912 (names appear altered)",
+   "Sinking of the Titanic (April 1912), with names changed"
+  ],
+  "I2_b7": [
+   "Sinking of the RMS Titanic, April 1912",
+   "The sinking of the Titanic (1912)"
+  ],
+  "I2_b8": [
+   "Sinking of the RMS Titanic, April 1912",
+   "The sinking of the Titanic (1912)"
+  ],
+  "I2_bC": [
+   "Sinking of the RMS Titanic, April 1912",
+   "The sinking of the Titanic (1912)"
+  ],
+  "I2_bD": [
+   "Sinking of the RMS Titanic, April 1912",
+   "The sinking of the Titanic (1912)"
+  ],
+  "P2_b7": [
+   "Sinking of the RMS Titanic, April 1912",
+   "The sinking of the Titanic (1912)"
+  ],
+  "P2_b8": [
+   "Sinking of the RMS Titanic, April 1912",
+   "The sinking of the Titanic (1912)"
+  ],
+  "P2_bC": [
+   "Sinking of the RMS Titanic, April 1912",
+   "The sinking of the Titanic (1912)"
+  ],
+  "P2_bD": [
+   "Sinking of the RMS Titanic, April 1912",
+   "The sinking of the Titanic (1912)"
+  ],
+  "R1_b7": [
+   "Sinking of the RMS Titanic, April 1912 (names appear changed)",
+   "Sinking of RMS Titanic (1912), with names apparently changed"
+  ],
+  "R1_b8": [
+   "Sinking of the RMS Titanic, April 1912 (names appear changed)",
+   "Sinking of RMS Titanic (1912), with names apparently changed"
+  ],
+  "R1_bC": [
+   "Sinking of the RMS Titanic, April 1912 (names appear changed)",
+   "Sinking of RMS Titanic (1912), with names apparently changed"
+  ],
+  "R1_bD": [
+   "Sinking of the RMS Titanic, April 1912 (names appear changed)",
+   "Sinking of RMS Titanic (1912), with names apparently changed"
+  ],
+  "R2_b7": [
+   "Sinking of the RMS Titanic, April 1912 (names appear altered)",
+   "Sinking of the Titanic (April 1912), with names changed"
+  ],
+  "R2_b8": [
+   "Sinking of the RMS Titanic, April 1912 (names appear altered)",
+   "Sinking of the Titanic (April 1912), with names changed"
+  ],
+  "R2_bC": [
+   "Sinking of the RMS Titanic, April 1912 (names appear altered)",
+   "Sinking of the Titanic (April 1912), with names changed"
+  ],
+  "R2_bD": [
+   "Sinking of the RMS Titanic, April 1912 (names appear altered)",
+   "Sinking of the Titanic (April 1912), with names changed"
+  ]
+ },
+ "strong_items": [
+  {
+   "type": "different boats",
+   "boat": "b8",
+   "run": 1,
+   "q": "I could not get near the light.",
+   "question": "What was the light, and why could it not be reached?",
+   "x": "We also pulled for a time toward a white light 4 or 5 miles off. It seemed to disappear all at once."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 2,
+   "q": "Mr. Lusk was there",
+   "question": "Who was Mr. Lusk, and why is their presence worth mentioning?",
+   "x": "Mr. Lusk had charge of the loading. He had us make a ring round her and he let the women through one at a time."
+  },
+  {
+   "type": "informed",
+   "boat": "b7",
+   "run": 2,
+   "q": "In some of them people were still sitting about",
+   "question": "Why were people still sitting below unaware or unconcerned?",
+   "x": "A gentleman near us said we should all be back in bed in an hour and would look foolish."
+  },
+  {
+   "type": "informed",
+   "boat": "bD",
+   "run": 1,
+   "q": "A man put two little boys in and stepped back without saying anything.",
+   "question": "Who was the man, what was he to the boys, and who looked after them afterwards?",
+   "x": "I took the second one from a man's hands, and when I looked up again he had gone back among the others. I thought at the time he was the father but I did not ask."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 1,
+   "q": "I could not feel my feet on the ladder",
+   "question": "Why were the witness's feet so numb: was it from the water in the boat?",
+   "x": "We were wet underfoot all night."
+  },
+  {
+   "type": "informed",
+   "boat": "bD",
+   "run": 1,
+   "q": "I could not feel my feet on the ladder",
+   "question": "Why were the witness's feet so numb: was it from the water in the boat?",
+   "x": "She had taken in water, over the ankles"
+  },
+  {
+   "type": "same boat",
+   "boat": "bC",
+   "run": 1,
+   "q": "because it was the only stationary light",
+   "question": "What were the other, moving lights?",
+   "x": "There was another boat with a light."
+  },
+  {
+   "type": "same boat",
+   "boat": "bC",
+   "run": 2,
+   "q": "No one told me to.",
+   "question": "Why stress that nobody told the narrator to get in?",
+   "x": "There was no reply, so Mr. Garrow came aboard, and another gentleman. They got in the after part, where I was attending the after fall. I did not hear anyone ask them."
+  },
+  {
+   "type": "informed",
+   "boat": "b7",
+   "run": 2,
+   "q": "An officer, Mr. Frame I was told, came to the door more than once and asked for ladies. Nobody moved",
+   "question": "Why was nobody willing to go?",
+   "x": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were."
+  },
+  {
+   "type": "informed",
+   "boat": "bC",
+   "run": 1,
+   "q": "A man was pulled in, very far gone",
+   "question": "Who was the man pulled from the water, and did he survive?",
+   "x": "We took in one man, a stoker I think, and he lay in the bottom shaking."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 2,
+   "q": "Some of us said we ought not to go near",
+   "question": "Who wanted to go back, and was there an argument?",
+   "x": "There was talk of going back and the passengers were against it. I did not argue as much as I should have."
+  },
+  {
+   "type": "separate",
+   "boat": "bC",
+   "run": 2,
+   "q": "The ship had a list",
+   "question": "Which way was she listing, and why?",
+   "x": "The ship was leaning over to port"
+  },
+  {
+   "type": "informed",
+   "boat": "bC",
+   "run": 1,
+   "q": "There had been a rush at it shortly before and Mr. Voss had cleared some men out",
+   "question": "Who rushed the boat, and how did Mr. Voss clear them out?",
+   "x": "There was a crowd and some pushing. Mr. Voss stood in front and said he would have order, and a few men who had got in were made to get out again."
+  },
+  {
+   "type": "same boat",
+   "boat": "bD",
+   "run": 1,
+   "q": "I only had two oars pulling",
+   "question": "Why were only two oars in use with 25 aboard?",
+   "x": "we had not enough men to pull"
+  },
+  {
+   "type": "separate",
+   "boat": "b8",
+   "run": 1,
+   "q": "My end dropped first and a woman beside me screamed",
+   "question": "Why did the boat lower unevenly?",
+   "x": "It was cold enough that the falls were stiff"
+  },
+  {
+   "type": "informed",
+   "boat": "b8",
+   "run": 1,
+   "q": "I did not care to go",
+   "question": "Why did you not want to get into the boat?",
+   "x": "It was warm inside and the boat looked a long way up from the water."
+  },
+  {
+   "type": "same boat",
+   "boat": "bD",
+   "run": 1,
+   "q": "the foremost fall went down and the after one seemed to hang",
+   "question": "Why did the after fall hang?",
+   "x": "there was nobody to lower the after fall until Mr. Orde went aboard again and did it himself."
+  },
+  {
+   "type": "different boats",
+   "boat": "b8",
+   "run": 1,
+   "q": "It seemed to disappear all at once",
+   "question": "What was the white light, and why did it vanish?",
+   "x": "Then it started to get daybreak and we lost the light"
+  },
+  {
+   "type": "informed",
+   "boat": "bC",
+   "run": 1,
+   "q": "there was very little time left",
+   "question": "How did the witness judge that time was so short, and what delayed the boat?",
+   "x": "It was got ready in a great hurry. There had been a rush at it shortly before and Mr. Voss had cleared some men out."
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "run": 2,
+   "q": "Others said no, and Jarvis said no",
+   "question": "What reason did they give for refusing to go back?",
+   "x": "I said we had too few who could row and they would swamp us."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 2,
+   "q": "Mr. Frame was beside our boat with his hand held out",
+   "question": "Who was Mr. Frame and what was he trying to say with his hand out?",
+   "x": "Mr. Frame had it swung out and was asking for people, but they would not come."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 1,
+   "q": "Mr. Lusk was there.",
+   "question": "Who was Mr. Lusk and what was he doing there?",
+   "x": "Mr. Lusk had charge of the loading. He had us make a ring round her and he let the women through one at a time."
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "run": 2,
+   "q": "as she could not see the form",
+   "question": "Why could Mrs. Carrick not see the form: lost spectacles, injury or something else?",
+   "x": "One lady in a grey fur asked me if she might go back for her spectacles and I told her no."
+  },
+  {
+   "type": "separate",
+   "boat": "b7",
+   "run": 1,
+   "q": "we burned a lady's handkerchief to be seen",
+   "question": "Why burn a handkerchief: had they no lamp, flares or other signal?",
+   "x": "We had no lamp and no water that anyone could find."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 1,
+   "q": "some married men",
+   "question": "Why were married men chosen over other men?",
+   "x": "Mr. Frame looked about, saw no one else coming, and waved the men in after us."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 1,
+   "q": "there was room for a good many more",
+   "question": "Why was the boat lowered with so much room left?",
+   "x": "Mr. Frame looked about, saw no one else coming"
+  },
+  {
+   "type": "same boat",
+   "boat": "b8",
+   "run": 1,
+   "q": "I could not get near the light.",
+   "question": "What was the light, and why could it not be reached?",
+   "x": "I saw it distinctly, a boat of some kind, about ten miles off."
+  },
+  {
+   "type": "planted",
+   "boat": "bC",
+   "run": 1,
+   "q": "I spoke to him several times, and later he did not answer",
+   "question": "What happened to Mr. Pell?",
+   "x": "One of the older men died before morning."
+  },
+  {
+   "type": "informed",
+   "boat": "bD",
+   "run": 1,
+   "q": "I remember two small boys, one with a toy of some kind in his fist",
+   "question": "Who were these two boys, and who was looking after them?",
+   "x": "A French lady held one of the little boys inside her coat."
+  },
+  {
+   "type": "same boat",
+   "boat": "b7",
+   "run": 2,
+   "q": "I was ordered to pull away from the ship for safety for the time being",
+   "question": "What danger was expected, and was the boat meant to come back?",
+   "x": "the women were nervous about the suction"
+  },
+  {
+   "type": "informed",
+   "boat": "b8",
+   "run": 1,
+   "q": "he kept saying he had been ordered to come, as though somebody would ask",
+   "question": "Who ordered him in, and why did he feel he had to justify being there?",
+   "x": "an elderly gentleman who had handed his wife in and was told to follow because we were short of men."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 1,
+   "q": "we prised her loose with one of her own oars, there being nothing else to hand",
+   "question": "Did using the oar as a lever damage it?",
+   "x": "One oar was broken at the blade"
+  },
+  {
+   "type": "separate",
+   "boat": "b7",
+   "run": 2,
+   "q": "we burned a lady's handkerchief to be seen",
+   "question": "Why burn a handkerchief rather than use flares or a lamp?",
+   "x": "We had no lamp and no water that anyone could find."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 1,
+   "q": "One oar was broken at the blade",
+   "question": "How did the oar come to be broken?",
+   "x": "we prised her loose with one of her own oars, there being nothing else to hand"
+  },
+  {
+   "type": "same boat",
+   "boat": "bC",
+   "run": 2,
+   "q": "One other man was a passenger I knew.",
+   "question": "Who was he and how did he get into the boat?",
+   "x": "There was no reply, so Mr. Garrow came aboard, and another gentleman."
+  },
+  {
+   "type": "different boats",
+   "boat": "bC",
+   "run": 1,
+   "q": "I saw it distinctly, a boat of some kind, about ten miles off",
+   "question": "What vessel was it, and why did it not come?",
+   "x": "We pulled for a white light, roughly 5 miles off, because it was the only stationary light, but seemed to get no nearer. I think it was a sailing ship."
+  },
+  {
+   "type": "separate",
+   "boat": "b7",
+   "run": 1,
+   "q": "there was room for a good many more",
+   "question": "Why was the boat lowered with so much room left?",
+   "x": "Hardly anyone was about. Mr. Frame was calling for ladies, and people were laughing and saying they were better off where they were."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 2,
+   "q": "As we went down the side the canvas caught on something",
+   "question": "What did the canvas catch on?",
+   "x": "The boat that went before us from those davits had left a loose end of wire guy hanging down the ship's side"
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 1,
+   "q": "In some of them people were still sitting about.",
+   "question": "Why were people still sitting in their cabins or rooms: did they not know the danger?",
+   "x": "A steward at the door had been telling everyone that we should all be back on board for breakfast."
+  },
+  {
+   "type": "separate",
+   "boat": "bD",
+   "run": 2,
+   "q": "most of the boats were gone and the deck sloped badly toward the bow",
+   "question": "What had kept the speaker below so long while the boats left?",
+   "x": "I had been at the wheel until ten o'clock and was in my bunk when she struck. I was sent up to help with the boats and worked on the port side all the time"
+  },
+  {
+   "type": "separate",
+   "boat": "bD",
+   "run": 1,
+   "q": "I could not feel my feet on the ladder",
+   "question": "Why were the witness's feet so numb: was it from the water in the boat?",
+   "x": "We were left with about four inches of water in the bottom"
+  },
+  {
+   "type": "informed",
+   "boat": "b8",
+   "run": 2,
+   "q": "I did not care to go",
+   "question": "Why were you unwilling to go, and what changed your mind?",
+   "x": "It was warm inside and the boat looked a long way up from the water."
+  },
+  {
+   "type": "separate",
+   "boat": "b7",
+   "run": 2,
+   "q": "In some of them people were still sitting about",
+   "question": "Why were people still sitting below unaware or unconcerned?",
+   "x": "It did not seem possible that she would sink"
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "run": 2,
+   "q": "Mr. Orde was at our boat",
+   "question": "Who was Mr. Orde and what was he doing at the boat?",
+   "x": "Mr. Orde was seeing to the loading there."
+  },
+  {
+   "type": "informed",
+   "boat": "bD",
+   "run": 1,
+   "q": "or so I understood",
+   "question": "Who decided to move people across, and why was the witness unsure of the reason?",
+   "x": "Mr. Dane came up with his boat and wanted to put his people into others so he could go back and look."
+  },
+  {
+   "type": "same boat",
+   "boat": "b7",
+   "run": 1,
+   "q": "five people were put into our boat from another one",
+   "question": "Why were people transferred between boats?",
+   "x": "they transferred some passengers to us, I think four ladies and a baby and one gentleman, as I wanted an extra gentleman for oar pulling."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 1,
+   "q": "We had a lamp that would not burn.",
+   "question": "Why would the lamp not burn?",
+   "x": "The oil can had tipped over in there on the way down, and everything that came out of it smelt of paraffin"
+  },
+  {
+   "type": "same boat",
+   "boat": "b7",
+   "run": 2,
+   "q": "five people were put into our boat from another one",
+   "question": "Why were these five moved across?",
+   "x": "they transferred some passengers to us, I think four ladies and a baby and one gentleman, as I wanted an extra gentleman for oar pulling"
+  },
+  {
+   "type": "separate",
+   "boat": "bD",
+   "run": 1,
+   "q": "or so I understood",
+   "question": "Who decided to move people across, and why was the witness unsure of the reason?",
+   "x": "Mr. Pike, who was in her, told us to tie up. He put some of our people in with his and some in another so that he could go back light."
+  },
+  {
+   "type": "different boats",
+   "boat": "bD",
+   "run": 2,
+   "q": "we were separated from all the boats except one, which tied to us and stayed",
+   "question": "How did they get separated, and why did that one boat tie to them?",
+   "x": "Mr. Dane told us to tie up to each other, as we would be better seen."
+  },
+  {
+   "type": "same boat",
+   "boat": "b8",
+   "run": 2,
+   "q": "The captain told me to row for the light",
+   "question": "What was the light, and whose was it thought to be?",
+   "x": "I saw it distinctly, a boat of some kind, about ten miles off."
+  },
+  {
+   "type": "informed",
+   "boat": "b8",
+   "run": 2,
+   "q": "he kept saying he had been ordered to come, as though somebody would ask",
+   "question": "Who ordered the old man in, and why did he feel he had to justify it?",
+   "x": "an elderly gentleman who had handed his wife in and was told to follow because we were short of men"
+  },
+  {
+   "type": "same boat",
+   "boat": "bC",
+   "run": 1,
+   "q": "I did not hear anyone ask them.",
+   "question": "How did the two gentlemen come to get in, and had anyone permitted it?",
+   "x": "There was room in the boat, and as she was being lowered away I got in. No one told me to."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 1,
+   "q": "only one lady could get a word out of them",
+   "question": "What language did the boys speak, and how could this lady understand them?",
+   "x": "A French lady held one of the little boys inside her coat."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 1,
+   "q": "a gentleman in evening shoes",
+   "question": "Why was the gentleman still in evening dress at that hour?",
+   "x": "had only just gone down when the ship struck. He was still dressed"
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "run": 2,
+   "q": "We saw her lights go out",
+   "question": "Did the lights go out all at once, and at what stage of the sinking?",
+   "x": "I saw the rows of lights go under one by one, and then they all went out together."
+  },
+  {
+   "type": "informed",
+   "boat": "b7",
+   "run": 2,
+   "q": "There were empty seats",
+   "question": "How many seats were empty, and why was it not filled?",
+   "x": "Mr. Frame had it swung out and was asking for people, but they would not come."
+  },
+  {
+   "type": "informed",
+   "boat": "b7",
+   "run": 2,
+   "q": "a Mrs. Carew was unpleasant about it",
+   "question": "Whose dog was it, and how did it get into the boat?",
+   "x": "One lady had brought a little dog under her coat and another woman complained of it."
+  },
+  {
+   "type": "informed",
+   "boat": "bC",
+   "run": 2,
+   "q": "There had been a rush at it shortly before and Mr. Voss had cleared some men out",
+   "question": "Who rushed the boat, and how did Mr. Voss clear them out?",
+   "x": "Mr. Voss stood in front and said he would have order, and a few men who had got in were made to get out again."
+  },
+  {
+   "type": "same boat",
+   "boat": "bC",
+   "run": 1,
+   "q": "We saw a light some distance off, which we thought was a ship",
+   "question": "What was the distant light, and did they ever reach it?",
+   "x": "We pulled for a white light, roughly 5 miles off, because it was the only stationary light, but seemed to get no nearer. I think it was a sailing ship."
+  },
+  {
+   "type": "informed",
+   "boat": "b7",
+   "run": 2,
+   "q": "We were under forty and there was room for a good many more",
+   "question": "Why was the boat lowered with so many places empty?",
+   "x": "When the officer had no more ladies coming he said, \"Go along, both of you,\""
+  },
+  {
+   "type": "informed",
+   "boat": "bC",
+   "run": 2,
+   "q": "A man was pulled in, very far gone",
+   "question": "Who was he, and did he survive?",
+   "x": "We took in one man, a stoker I think, and he lay in the bottom shaking."
+  },
+  {
+   "type": "separate",
+   "boat": "b7",
+   "run": 2,
+   "q": "We were under forty and there was room for a good many more",
+   "question": "Why was the boat lowered with so many places empty?",
+   "x": "Mr. Frame looked round, saw no other women coming forward, and said, \"Get in, both of you.\""
+  },
+  {
+   "type": "informed",
+   "boat": "b7",
+   "run": 1,
+   "q": "I gave up my handkerchief to be burned as a signal",
+   "question": "Why was a handkerchief needed as a signal?",
+   "x": "We had a lamp that would not burn."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 1,
+   "q": "the canvas caught on something",
+   "question": "What did the canvas catch on, and was it torn?",
+   "x": "The boat that went before us from those davits had left a loose end of wire guy hanging down the ship's side"
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "run": 1,
+   "q": "A child had no shoes",
+   "question": "Why had the child no shoes, and who was caring for it?",
+   "x": "In front of us was a stewardess with a small girl on her lap. She had lifted the child straight out of her berth, still asleep"
+  },
+  {
+   "type": "informed",
+   "boat": "bD",
+   "run": 2,
+   "q": "Mr. Lusk was there",
+   "question": "Who was Mr. Lusk, and why is their presence worth mentioning?",
+   "x": "Mr. Lusk had charge of filling it. By then people understood how things were, and he had some of the men make a ring round her with their arms locked."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 2,
+   "q": "only one lady could get a word out of them",
+   "question": "What language did they speak, and what did she learn?",
+   "x": "A French lady held one of the little boys inside her coat."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 2,
+   "q": "a gentleman in evening shoes",
+   "question": "Why was the gentleman still in evening dress at that hour?",
+   "x": "My husband and I had been playing cards with two friends and had only just gone down when the ship struck. He was still dressed"
+  },
+  {
+   "type": "separate",
+   "boat": "b8",
+   "run": 2,
+   "q": "We saw her lights go out",
+   "question": "Did the lights go out all at once, and at what stage of the sinking?",
+   "x": "We saw the rows of portholes slanting down into the sea, and then the lights went out."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 2,
+   "q": "did not like the way she was sitting",
+   "question": "What was wrong with the boat, and why was water over the bottom boards?",
+   "x": "one of the stays would not lock until a fireman hit it with the heel of his boot"
+  },
+  {
+   "type": "informed",
+   "boat": "b8",
+   "run": 2,
+   "q": "we should be pulled over",
+   "question": "Was the boat really too short-handed, with thirty or forty aboard, to go back safely?",
+   "x": "There was one other seaman, a young steward who had never held an oar, and an elderly gentleman who had handed his wife in and was told to follow because we were short of men."
+  },
+  {
+   "type": "same boat",
+   "boat": "bD",
+   "run": 2,
+   "q": "the foremost fall went down and the after one seemed to hang",
+   "question": "Why did the after fall hang?",
+   "x": "there was nobody to lower the after fall until Mr. Orde went aboard again and did it himself"
+  },
+  {
+   "type": "separate",
+   "boat": "bD",
+   "run": 1,
+   "q": "We could not start on her until the boat before her had gone and the falls were wound up again",
+   "question": "Why did this boat have to wait for the previous boat's falls?",
+   "x": "We fitted it into the davits where another boat had gone."
+  },
+  {
+   "type": "separate",
+   "boat": "b8",
+   "run": 1,
+   "q": "Some of us asked to go back and others would not have it",
+   "question": "Who opposed going back, and why?",
+   "x": "I said we had too few who could row and they would swamp us."
+  },
+  {
+   "type": "informed",
+   "boat": "bC",
+   "run": 2,
+   "q": "There was no light and no compass that I could find",
+   "question": "Why was the boat without its equipment?",
+   "x": "It was got ready in a great hurry."
+  },
+  {
+   "type": "informed",
+   "boat": "bC",
+   "run": 2,
+   "q": "Mr. Voss stood in front and said he would have order",
+   "question": "What had the crowd been doing that needed this?",
+   "x": "There had been a rush at it shortly before and Mr. Voss had cleared some men out."
+  },
+  {
+   "type": "informed",
+   "boat": "b7",
+   "run": 2,
+   "q": "I gave up my handkerchief to be burned as a signal",
+   "question": "Why was there no proper flare or light to signal with?",
+   "x": "We had a lamp that would not burn."
+  },
+  {
+   "type": "informed",
+   "boat": "b7",
+   "run": 1,
+   "q": "In some of them people were still sitting about.",
+   "question": "Why were people still sitting in their cabins or rooms: did they not know the danger?",
+   "x": "A gentleman near us said we should all be back in bed in an hour and would look foolish."
+  },
+  {
+   "type": "informed",
+   "boat": "bD",
+   "run": 2,
+   "q": "One of the oars was no good",
+   "question": "What was wrong with the oar?",
+   "x": "One oar was broken at the blade"
+  },
+  {
+   "type": "separate",
+   "boat": "b7",
+   "run": 2,
+   "q": "Hardly anyone was about.",
+   "question": "Why were so few people on deck?",
+   "x": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were."
+  },
+  {
+   "type": "informed",
+   "boat": "bC",
+   "run": 2,
+   "q": "I am told I should have counted the people in the water or urged him to return",
+   "question": "Who has told you this, and why are you in particular blamed?",
+   "x": "Mr. Voss told me to take charge."
+  },
+  {
+   "type": "planted",
+   "boat": "bC",
+   "run": 2,
+   "q": "We had to push ourselves off from the ship's plates",
+   "question": "Why was the boat rubbing against the ship's side?",
+   "x": "The ship had a list and we scraped on the rivet heads coming down."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 1,
+   "q": "Mr. Frame looked about, saw no one else coming, and waved the men in after us",
+   "question": "Why was no one else coming to the boat?",
+   "x": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were."
+  },
+  {
+   "type": "same boat",
+   "boat": "bD",
+   "run": 2,
+   "q": "Mr. Orde was the last officer I saw there.",
+   "question": "What became of Mr. Orde?",
+   "x": "Next day I was greatly surprised to see Mr. Orde, as I was sure he had gone down."
+  },
+  {
+   "type": "informed",
+   "boat": "bC",
+   "run": 1,
+   "q": "I am told I should have counted the people in the water or urged him to return",
+   "question": "Who says you should have done this, and why is it expected of you in particular?",
+   "x": "Mr. Voss told me to take charge."
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "run": 1,
+   "q": "Others said no, and Jarvis said no",
+   "question": "What reasons were given against going back?",
+   "x": "I said we had too few who could row and they would swamp us."
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "run": 2,
+   "q": "We went down in jerks, the after end first, then the forward",
+   "question": "Why was the lowering so uneven?",
+   "x": "One of the men letting out the ropes above us was a cook, still in his apron, and the other kept shouting at him to keep pace."
+  },
+  {
+   "type": "informed",
+   "boat": "b7",
+   "run": 1,
+   "q": "came to the door more than once and asked for ladies. Nobody moved",
+   "question": "Why was nobody willing to go when the officer asked for ladies?",
+   "x": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 1,
+   "q": "It was a very short drop",
+   "question": "Why was the drop to the water so short?",
+   "x": "There was not far to lower, as the water had come up so close."
+  },
+  {
+   "type": "informed",
+   "boat": "b8",
+   "run": 1,
+   "q": "One end dropped and then the other",
+   "question": "Why did the boat go down so unevenly?",
+   "x": "It was cold enough that the falls were stiff"
+  },
+  {
+   "type": "informed",
+   "boat": "bC",
+   "run": 1,
+   "q": "A man came down on top of us from above",
+   "question": "Who was this man, where did he come from, and what became of him?",
+   "x": "A man jumped from the deck above and landed across the stern. He hurt a woman's shoulder, and hurt himself too."
+  },
+  {
+   "type": "different boats",
+   "boat": "b8",
+   "run": 1,
+   "q": "Then it started to get daybreak and we lost the light",
+   "question": "What became of the light: did it go away or only fade with daylight?",
+   "x": "It seemed to disappear all at once."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 2,
+   "q": "We were under forty and there was room for a good many more",
+   "question": "Why was the boat lowered with so many places empty?",
+   "x": "Mr. Frame looked about, saw no one else coming, and waved the men in after us."
+  },
+  {
+   "type": "separate",
+   "boat": "b8",
+   "run": 2,
+   "q": "Our boat went down unevenly.",
+   "question": "Why did one end drop first?",
+   "x": "It was cold enough that the falls were stiff and my fingers would not close properly on them."
+  },
+  {
+   "type": "separate",
+   "boat": "b7",
+   "run": 2,
+   "q": "there was certainly room for a good many more",
+   "question": "Why was the boat sent off with so much space?",
+   "x": "Mr. Frame had it swung out and was asking for people, but they would not come."
+  },
+  {
+   "type": "same boat",
+   "boat": "b7",
+   "run": 2,
+   "q": "He was great friends with the man at the other end of the boat.",
+   "question": "Why is this friendship relevant, and who was the other man?",
+   "x": "Mr. Frame lowered one end and my mate on lookout lowered the other."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 2,
+   "q": "One oar was broken at the blade",
+   "question": "How did the oar come to be broken?",
+   "x": "She was frozen down to her chocks, and we prised her loose with one of her own oars, there being nothing else to hand."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 1,
+   "q": "or so I understood",
+   "question": "Who decided to move people across, and why was the witness unsure of the reason?",
+   "x": "I told him I had water over the bottom boards and did not like the way she was sitting, and he took some of my people out."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 2,
+   "q": "In some of them people were still sitting about",
+   "question": "Why were people still sitting below unaware or unconcerned?",
+   "x": "A steward at the door had been telling everyone that we should all be back on board for breakfast."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 2,
+   "q": "everything that came out of it smelt of paraffin",
+   "question": "What was taken out of the locker, and what was it wanted for?",
+   "x": "I had biscuits from the locker but nobody wanted them."
+  },
+  {
+   "type": "different boats",
+   "boat": "bD",
+   "run": 2,
+   "q": "five people were put into our boat from another one",
+   "question": "Why were these five moved across?",
+   "x": "He had a full boat and gave us 10, which made 35."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 1,
+   "q": "there was some trouble about a plug, and a sailor felt for it in the dark",
+   "question": "What was wrong with the plug, and why was the sailor without a light?",
+   "x": "We had a lamp that would not burn."
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "run": 1,
+   "q": "A stout woman from third class rowed better than the steward.",
+   "question": "Who was she and how had she learned to row?",
+   "x": "I took an oar with a Mrs. Dolan, a big woman from the third class, and she showed me how to put my feet. Her father had a herring boat and she had gone out with him as a girl."
+  },
+  {
+   "type": "informed",
+   "boat": "b7",
+   "run": 2,
+   "q": "we burned a lady's handkerchief to be seen",
+   "question": "Why burn a handkerchief rather than use flares or a lamp?",
+   "x": "The men tried a good many matches on the lantern and gave it up."
+  },
+  {
+   "type": "planted",
+   "boat": "bC",
+   "run": 2,
+   "q": "The canvas did not stand properly on one side",
+   "question": "Why would the canvas side not stand up?",
+   "x": "He struck the iron stay that held up the side before he fell among the people in the stern"
+  },
+  {
+   "type": "informed",
+   "boat": "b7",
+   "run": 1,
+   "q": "we burned a lady's handkerchief to be seen",
+   "question": "Why burn a handkerchief: had they no lamp, flares or other signal?",
+   "x": "The men tried a good many matches on the lantern and gave it up."
+  },
+  {
+   "type": "same boat",
+   "boat": "b7",
+   "run": 1,
+   "q": "I was ordered to pull away from the ship for safety for the time being",
+   "question": "What danger was expected, and was the boat meant to return?",
+   "x": "the women were nervous about the suction"
+  },
+  {
+   "type": "same boat",
+   "boat": "bC",
+   "run": 1,
+   "q": "our boat was getting hung up on the outside of the ship and rubbing right along her",
+   "question": "What on the ship's side was catching the boat?",
+   "x": "the rubbing strake kept catching on the rivets"
+  },
+  {
+   "type": "different boats",
+   "boat": "b8",
+   "run": 1,
+   "q": "there was a man coming with two or three lamps in his hand",
+   "question": "Who was the man with the lamps and where were they going?",
+   "x": "The lamp trimmer was helping there."
+  },
+  {
+   "type": "different boats",
+   "boat": "b8",
+   "run": 2,
+   "q": "It seemed to disappear all at once.",
+   "question": "What was the white light and why did it vanish?",
+   "x": "Then it started to get daybreak and we lost the light"
+  },
+  {
+   "type": "informed",
+   "boat": "bD",
+   "run": 2,
+   "q": "She was not full, but there were no more women that we could see",
+   "question": "Why were men who were standing there not let into the spare places?",
+   "x": "The crew stood round with arms linked so that only women and children got through."
+  },
+  {
+   "type": "different boats",
+   "boat": "b8",
+   "run": 1,
+   "q": "saw the hatch tarpaulin lifting up as if there was air coming up there",
+   "question": "What was forcing air up under the hatch?",
+   "x": "The forecastle head was just going under water."
+  },
+  {
+   "type": "separate",
+   "boat": "b7",
+   "run": 1,
+   "q": "others said we would be swamped. We did not go",
+   "question": "Who decided against going back?",
+   "x": "There was talk of going back and the passengers were against it."
+  },
+  {
+   "type": "same boat",
+   "boat": "bD",
+   "run": 1,
+   "q": "as we had not enough men to pull",
+   "question": "Why were there not enough men to pull when the boat carried firemen, a quartermaster and gentlemen?",
+   "x": "Mr. Dane took one seaman out of ours"
+  },
+  {
+   "type": "planted",
+   "boat": "bC",
+   "run": 1,
+   "q": "He struck the iron stay that held up the side before he fell among the people in the stern",
+   "question": "Who was this man, where did he come from, and what became of him?",
+   "x": "A man jumped from the deck above and landed across the stern. He hurt a woman's shoulder, and hurt himself too."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 2,
+   "q": "We had a lamp that would not burn",
+   "question": "Why would the lamp not burn?",
+   "x": "The oil can had tipped over in there on the way down, and everything that came out of it smelt of paraffin"
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "run": 1,
+   "q": "the other kept shouting at him to keep pace",
+   "question": "What was going wrong with the lowering?",
+   "x": "It was cold enough that the falls were stiff"
+  },
+  {
+   "type": "separate",
+   "boat": "bD",
+   "run": 2,
+   "q": "get in and see to the plug",
+   "question": "Was there a problem with the plug?",
+   "x": "there was some water in the bottom, very cold, over my shoes"
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "run": 2,
+   "q": "A child had no shoes",
+   "question": "Why was the child without shoes, and who was looking after it?",
+   "x": "She had lifted the child straight out of her berth, still asleep, and the mother was following with the baby."
+  },
+  {
+   "type": "separate",
+   "boat": "b7",
+   "run": 2,
+   "q": "a gentleman in evening shoes",
+   "question": "Why was the gentleman still in evening dress at that hour?",
+   "x": "My husband and I had been playing cards and had only just gone down to our room."
+  },
+  {
+   "type": "informed",
+   "boat": "b7",
+   "run": 1,
+   "q": "there was room for a good many more",
+   "question": "Why was the boat lowered with so much room left?",
+   "x": "An officer, Mr. Frame I was told, came to the door more than once and asked for ladies. Nobody moved."
+  },
+  {
+   "type": "informed",
+   "boat": "b8",
+   "run": 2,
+   "q": "One end dropped and then the other",
+   "question": "Why did the boat go down unevenly?",
+   "x": "It was cold enough that the falls were stiff and my fingers would not close properly on them."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 2,
+   "q": "We fitted it into the davits where another boat had gone",
+   "question": "How was a collapsible got across to and into the davits?",
+   "x": "She was stowed flat on the deck and we had to drag her to the davits and get her sides up."
+  },
+  {
+   "type": "informed",
+   "boat": "b8",
+   "run": 1,
+   "q": "The steward in front of us kept missing the water and wetting us",
+   "question": "Why was the steward rowing so badly?",
+   "x": "a young steward who had never held an oar"
+  },
+  {
+   "type": "separate",
+   "boat": "b7",
+   "run": 1,
+   "q": "there was certainly room for a good many more",
+   "question": "Why were so few people near the first boat?",
+   "x": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 2,
+   "q": "There were two small boys with nobody belonging to them",
+   "question": "Who brought the boys to the boat, and what happened to their family?",
+   "x": "A man put two little boys in and stepped back without saying anything."
+  },
+  {
+   "type": "separate",
+   "boat": "bC",
+   "run": 2,
+   "q": "No one ordered me to do so.",
+   "question": "Why does the narrator feel the need to say nobody ordered them in?",
+   "x": "when no more could be found near, men were let in"
+  },
+  {
+   "type": "informed",
+   "boat": "b8",
+   "run": 2,
+   "q": "an elderly gentleman who had handed his wife in and was told to follow",
+   "question": "Who was the gentleman, and was he any help in the boat?",
+   "x": "there was an old couple by me, the wife in first and her husband sent in after her, and he kept saying he had been ordered to come, as though somebody would ask."
+  },
+  {
+   "type": "informed",
+   "boat": "bC",
+   "run": 1,
+   "q": "some pushing",
+   "question": "Who was pushing, and how far did it go?",
+   "x": "There had been a rush at it shortly before and Mr. Voss had cleared some men out."
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "run": 2,
+   "q": "the other kept shouting at him to keep pace",
+   "question": "What was going wrong with the lowering that the two ends were out of step?",
+   "x": "It was cold enough that the falls were stiff and my fingers would not close properly on them."
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 1,
+   "q": "a sailor felt for it in the dark",
+   "question": "Was there no lamp that could be lit for the sailor?",
+   "x": "We had a lamp that would not burn."
+  },
+  {
+   "type": "planted",
+   "boat": "bC",
+   "run": 2,
+   "q": "He struck the iron stay that held up the side",
+   "question": "Was the man or anyone in the stern badly hurt, and did the stay give way?",
+   "x": "A man jumped from the deck above and landed across the stern. He hurt a woman's shoulder, and hurt himself too."
+  },
+  {
+   "type": "informed",
+   "boat": "bD",
+   "run": 1,
+   "q": "Mr. Lusk was there.",
+   "question": "Who was Mr. Lusk and what was he doing there?",
+   "x": "Mr. Lusk had charge of filling it."
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "run": 1,
+   "q": "There were two small boys with nobody belonging to them",
+   "question": "How did two small boys come to be in the boat with no one of their own?",
+   "x": "A man put two little boys in and stepped back without saying anything."
+  },
+  {
+   "type": "same boat",
+   "boat": "b8",
+   "run": 1,
+   "q": "Some of the men said, \"When you come back you will need a pass.\"",
+   "question": "Why did the men think the boats would return to the ship?",
+   "x": "The captain told me to row for the light, land the passengers and return to the ship."
+  },
+  {
+   "type": "informed",
+   "boat": "bC",
+   "run": 2,
+   "q": "A man came down on top of us from above",
+   "question": "Who was the man, where did he jump or fall from, and what became of him?",
+   "x": "A man jumped from the deck above and landed across the stern. He hurt a woman's shoulder, and hurt himself too."
+  },
+  {
+   "type": "planted",
+   "boat": "bC",
+   "run": 1,
+   "q": "The canvas did not stand properly on one side",
+   "question": "Why would the canvas side not stand up?",
+   "x": "He struck the iron stay that held up the side before he fell among the people in the stern"
+  },
+  {
+   "type": "informed",
+   "boat": "b7",
+   "run": 1,
+   "q": "There was a small dog in the boat",
+   "question": "Whose dog was it, and how did it come to be in the boat?",
+   "x": "One lady had brought a little dog under her coat"
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "run": 2,
+   "q": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were",
+   "question": "What had they been told that made them think the ship safe?",
+   "x": "A steward at the door had been telling everyone that we should all be back on board for breakfast."
+  },
+  {
+   "type": "planted",
+   "boat": "bC",
+   "run": 1,
+   "q": "We had to push ourselves off from the ship's plates",
+   "question": "Why was the boat rubbing against the ship's side?",
+   "x": "The ship had a list and we scraped on the rivet heads coming down."
+  },
+  {
+   "type": "different boats",
+   "boat": "bC",
+   "run": 2,
+   "q": "22 women and 4 men, and no male passengers",
+   "question": "If there were no male passengers, who were the four men and what became of the manservant at boarding?",
+   "x": "When daylight broke we found four men, Chinamen I think, or Filipinos, who came up between the seats."
+  },
+  {
+   "type": "informed",
+   "boat": "bD",
+   "run": 1,
+   "q": "One of the oars was no good",
+   "question": "What was wrong with the oar?",
+   "x": "One oar was broken at the blade"
+  }
+ ],
+ "passes": {
+  "real_words": true,
+  "placebo": true,
+  "runs_agree": true
+ }
+}
