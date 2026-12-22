@@ -32,6 +32,7 @@ more of them than made-up ones.
 - `liars-explain-less/`: the lead from the runs above, tested on the show trials of 1937 and 1938 and the Katyn hearings of
   1952. [Results](liars-explain-less/RESULTS.md): it failed. **Read this one first for the main conclusion.**
 - `bench/`: one test bench for every event (`bench/bench.py`), used from `bloody-sunday/` on.
+  What the AI readers received was checked afterwards in the log: [bench/AUDIT.md](bench/AUDIT.md).
 - `simulated/`: an earlier design using invented events. Stopped after 8 of 16 events were written; it has no results.
 
 Sources: [Titanic Inquiry Project](https://www.titanicinquiry.org/downloads.php); [Report of the Bloody Sunday
