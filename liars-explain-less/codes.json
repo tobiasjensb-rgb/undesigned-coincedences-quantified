@@ -1,0 +1,242 @@
+{
+ "R1a": [
+  "V19",
+  "Lt. Col. Stewart",
+  "being taken as a prisoner to see the opened graves in the forest",
+  "h01.txt"
+ ],
+ "R1b": [
+  "V08",
+  "Col. Van Vliet",
+  "being taken as a prisoner to see the opened graves in the forest",
+  "hall.txt"
+ ],
+ "R2a": [
+  "V24",
+  "Dr. Tramsen",
+  "the visit of the group of foreign doctors to the opened graves",
+  "h05.txt"
+ ],
+ "R2b": [
+  "V17",
+  "Dr. Naville",
+  "the visit of the group of foreign doctors to the opened graves",
+  "h05.txt"
+ ],
+ "R3a": [
+  "V23",
+  "Dr. Orsos",
+  "the visit of the group of foreign doctors to the opened graves",
+  "h05.txt"
+ ],
+ "R3b": [
+  "V22",
+  "Dr. Palmieri",
+  "the visit of the group of foreign doctors to the opened graves",
+  "h05.txt"
+ ],
+ "R4a": [
+  "V07",
+  "Mr. Goetel",
+  "the first flight of a Polish group to the graves in the forest",
+  "h04.txt"
+ ],
+ "R4b": [
+  "V11",
+  "Mr. Kawecki",
+  "the first flight of a Polish group to the graves in the forest",
+  "h05.txt"
+ ],
+ "R5a": [
+  "V25",
+  "Col. Bedenk",
+  "the country house in the forest where the regimental staff lived, and the graves",
+  "h05.txt"
+ ],
+ "R5b": [
+  "V27",
+  "Col. Ahrens",
+  "the country house in the forest where the regimental staff lived, and the graves",
+  "h05.txt"
+ ],
+ "R6a": [
+  "V34",
+  "Lt. von Eichborn",
+  "the country house in the forest where the regimental staff lived, and the graves",
+  "h05.txt"
+ ],
+ "R6b": [
+  "V16",
+  "Gen. Oberhaeuser",
+  "the country house in the forest where the regimental staff lived, and the graves",
+  "h05.txt"
+ ],
+ "R7a": [
+  "V38",
+  "Mr. Mlynarski",
+  "life in the prisoner camp and how the prisoners were taken away in groups",
+  "h03.txt"
+ ],
+ "R7b": [
+  "V09",
+  "Mr. Czapski",
+  "life in the prisoner camp and how the prisoners were taken away in groups",
+  "h05.txt"
+ ],
+ "R8a": [
+  "V14",
+  "Mr. Furtek",
+  "life in the prisoner camp and how the prisoners were taken away in groups",
+  "h04.txt"
+ ],
+ "R8b": [
+  "V01",
+  "Witness B",
+  "life in the prisoner camp and how the prisoners were taken away in groups",
+  "h04.txt"
+ ],
+ "R9a": [
+  "V28",
+  "Mr. Pfeiffer",
+  "guarding and digging up the graves in the forest",
+  "h05.txt"
+ ],
+ "R9b": [
+  "V37",
+  "Mr. Vogelpoth",
+  "guarding and digging up the graves in the forest",
+  "h05.txt"
+ ],
+ "R10a": [
+  "V35",
+  "Col. Grobicki",
+  "life in the prisoner camp and how the prisoners were taken away in groups",
+  "hall.txt"
+ ],
+ "R10b": [
+  "V02",
+  "Mr. Felsztyn",
+  "life in the prisoner camp and how the prisoners were taken away in groups",
+  "h04.txt"
+ ],
+ "F1a": [
+  "V32",
+  "Pyatakov",
+  "the flight abroad to see the exiled leader",
+  "m37.txt"
+ ],
+ "F1b": [
+  "V18",
+  "Bukhartsev",
+  "the flight abroad to see the exiled leader",
+  "m37.txt"
+ ],
+ "F2a": [
+  "V03",
+  "Radek",
+  "the letters carried between him and the exiled leader",
+  "m37.txt"
+ ],
+ "F2b": [
+  "V05",
+  "Romm",
+  "the letters carried to and from the exiled leader",
+  "m37.txt"
+ ],
+ "F3a": [
+  "V10",
+  "Shestov",
+  "the staged car accident and other attacks in the mining district",
+  "m37.txt"
+ ],
+ "F3b": [
+  "V15",
+  "Arnold",
+  "the staged car accident and other attacks in the mining district",
+  "m37.txt"
+ ],
+ "F4a": [
+  "V04",
+  "Drobnis",
+  "sabotage at the chemical works and the mine explosion",
+  "m37.txt"
+ ],
+ "F4b": [
+  "V06",
+  "Norkin",
+  "sabotage at the chemical works",
+  "m37.txt"
+ ],
+ "F5a": [
+  "V26",
+  "Knyazev",
+  "train wrecks arranged for a foreign secret service",
+  "m37.txt"
+ ],
+ "F5b": [
+  "V20",
+  "Turok",
+  "train wrecks arranged for a foreign secret service",
+  "m37.txt"
+ ],
+ "F6a": [
+  "V21",
+  "Hrasche",
+  "secret papers for a foreign agent, and accidents at the chemical works",
+  "m37.txt"
+ ],
+ "F6b": [
+  "V31",
+  "Pushin",
+  "secret papers for a foreign agent, and accidents at the chemical works",
+  "m37.txt"
+ ],
+ "F7a": [
+  "V39",
+  "Bulanov",
+  "poisoning the new minister in his office",
+  "m38.txt"
+ ],
+ "F7b": [
+  "V12",
+  "Yagoda",
+  "the killing of his chief and others by doctors and by poison",
+  "m38.txt"
+ ],
+ "F8a": [
+  "V13",
+  "Kazakov",
+  "the medical treatment that killed the head of the secret police",
+  "m38.txt"
+ ],
+ "F8b": [
+  "V33",
+  "Levin",
+  "the medical treatment that killed the head of the secret police",
+  "m38.txt"
+ ],
+ "F9a": [
+  "V40",
+  "Kryuchkov",
+  "the deaths of the old writer and his son",
+  "m38.txt"
+ ],
+ "F9b": [
+  "V30",
+  "Pletnev",
+  "the death of the old writer",
+  "m38.txt"
+ ],
+ "F10a": [
+  "V36",
+  "Bessonov",
+  "arranging a secret meeting abroad with the exiled leader",
+  "m38.txt"
+ ],
+ "F10b": [
+  "V29",
+  "Krestinsky",
+  "the secret meeting abroad with the exiled leader",
+  "m38.txt"
+ ]
+}
