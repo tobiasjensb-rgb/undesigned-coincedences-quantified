@@ -1,0 +1,13 @@
+{"brief": "The liner Corinth was hit without warning by a torpedo on a calm, clear afternoon, in sight of land. She leaned over at once and sank in about twenty minutes. Many of her boats could not be launched properly. Small vessels picked people up some hours later.",
+ "1": {"place": "on the bridge", "a": ["Turner", "the captain"], "b": ["Johnson", "a quartermaster at the wheel"], "other": "10"},
+ "2": {"place": "at the lookout posts, then at the boats", "a": ["Quinn", "a lookout man"], "b": ["Morton", "a lookout man"], "other": "12"},
+ "3": {"place": "at the boats on the low side", "a": ["ARJones", "a ship's officer"], "b": ["Leith", "a wireless operator"], "other": "5"},
+ "4": {"place": "at the boats on the high side", "a": ["Bestwick", "a junior ship's officer"], "b": ["Baker", "a passenger, a man"], "other": "9"},
+ "5": {"place": "at the boats on the high side", "a": ["Cairns", "a first-class passenger, a man"], "b": ["Jenkins", "a first-class passenger, a man"], "other": "8"},
+ "6": {"place": "at the boats on the high side", "a": ["Lasseter", "a first-class passenger, a woman"], "b": ["Timmis", "a first-class passenger, a man"], "other": "3"},
+ "7": {"place": "at the boats near the stern on the low side", "a": ["Tootal", "a first-class passenger, a man"], "b": ["Marichal", "a second-class passenger, a man"], "other": "4"},
+ "8": {"place": "at the boats on the low side", "a": ["Thomas", "a first-class passenger, a man"], "b": ["LeighRoyd", "a passenger, a woman"], "other": "2"},
+ "9": {"place": "at the boats on the low side", "a": ["Freeman", "a second-class passenger, a man"], "b": ["JFVJones", "the chief steward"], "other": "1"},
+ "10": {"place": "at the boats on the low side", "a": ["Clark", "a passenger, a clergyman"], "b": ["Wild", "a second-class passenger, a woman"], "other": "6"},
+ "11": {"place": "in and above the engine room", "a": ["Little", "an engineer"], "b": ["Cockburn", "a senior engineer"], "other": "7"},
+ "12": {"place": "at the boats near the stern", "a": ["Robertson", "the ship's carpenter"], "b": ["ONeil", "a lamp trimmer"], "other": "11"}}
