@@ -121,7 +121,7 @@ def score():
         both = []
         for j in (1, 2):
             verdict = load(f"judge{j}")[s]
-            real, flags = 0, []
+            counted, flags = set(), []
             for n, link in enumerate(shown[s], 1):
                 v = verdict[str(n)]
                 ok = counts(v)
@@ -130,10 +130,11 @@ def score():
                     placebo.append(ok)
                     continue
                 passed.append(ok)
-                if ok and not v["same_as"]:
-                    real += 1
+                link_id = v["same_as"] or n
+                if ok and link_id not in counted:
+                    counted.add(link_id)
                     kept.append({"type": kind, "boat": boat, "judge": j, **link, **{m: v[m] for m in MARKS}, "rival": v["rival"]})
-            both.append((real, flags))
+            both.append((len(counted), flags))
         agree += [x == y for x, y in zip(both[0][1], both[1][1])]
         table.setdefault(kind, {})[boat] = {"judges": [b[0] for b in both], "contradictions": len(found[s]["contradictions"])}
     result["scores"] = table

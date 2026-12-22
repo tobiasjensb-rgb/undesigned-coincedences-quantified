@@ -1,0 +1,922 @@
+{
+ "calibration": {
+  "judge 1": {
+   "set aside: John 2:1-11 / Mark 7:1-9": [
+    false,
+    [
+     1,
+     1,
+     2,
+     1
+    ]
+   ],
+   "accepted: Romans 15:22-32 / Acts 24:10-21": [
+    true,
+    [
+     1,
+     2,
+     2,
+     2
+    ]
+   ],
+   "accepted: John 13:1-15 / Luke 22:14-30": [
+    true,
+    [
+     2,
+     2,
+     2,
+     1
+    ]
+   ],
+   "set aside: 1 Corinthians 11:20-29 / Luke 22:14-23": [
+    false,
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "accepted: John 6:1-10; John 1:43-45 / Luke 9:10-17": [
+    true,
+    [
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "set aside: John 6:1-13 / Mark 6:34-44": [
+    false,
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "accepted: John 21:12-17 / Mark 14:26-31": [
+    true,
+    [
+     2,
+     2,
+     2,
+     1
+    ]
+   ],
+   "accepted: 2 Timothy 3:10-17 / Acts 16:1-5": [
+    true,
+    [
+     1,
+     2,
+     2,
+     1
+    ]
+   ],
+   "set aside: Philippians 3:1-8 / Acts 26:1-11": [
+    false,
+    [
+     0,
+     1,
+     1,
+     0
+    ]
+   ],
+   "set aside: John 6:1-13 / 2 Kings 4:42-44": [
+    false,
+    [
+     0,
+     1,
+     1,
+     0
+    ]
+   ]
+  },
+  "judge 2": {
+   "set aside: John 2:1-11 / Mark 7:1-9": [
+    false,
+    [
+     1,
+     1,
+     2,
+     1
+    ]
+   ],
+   "accepted: Romans 15:22-32 / Acts 24:10-21": [
+    false,
+    [
+     1,
+     2,
+     2,
+     1
+    ]
+   ],
+   "accepted: John 13:1-15 / Luke 22:14-30": [
+    true,
+    [
+     1,
+     2,
+     2,
+     2
+    ]
+   ],
+   "set aside: 1 Corinthians 11:20-29 / Luke 22:14-23": [
+    false,
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "accepted: John 6:1-10; John 1:43-45 / Luke 9:10-17": [
+    true,
+    [
+     1,
+     2,
+     2,
+     2
+    ]
+   ],
+   "set aside: John 6:1-13 / Mark 6:34-44": [
+    false,
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "accepted: John 21:12-17 / Mark 14:26-31": [
+    true,
+    [
+     2,
+     2,
+     2,
+     1
+    ]
+   ],
+   "accepted: 2 Timothy 3:10-17 / Acts 16:1-5": [
+    true,
+    [
+     1,
+     2,
+     2,
+     1
+    ]
+   ],
+   "set aside: Philippians 3:1-8 / Acts 26:1-11": [
+    false,
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   "set aside: John 6:1-13 / 2 Kings 4:42-44": [
+    false,
+    [
+     0,
+     1,
+     1,
+     0
+    ]
+   ]
+  }
+ },
+ "scores": {
+  "different boats": {
+   "b8": {
+    "judges": [
+     2,
+     1
+    ],
+    "contradictions": 0
+   },
+   "bD": {
+    "judges": [
+     0,
+     1
+    ],
+    "contradictions": 0
+   },
+   "bC": {
+    "judges": [
+     0,
+     0
+    ],
+    "contradictions": 0
+   },
+   "b7": {
+    "judges": [
+     0,
+     0
+    ],
+    "contradictions": 0
+   }
+  },
+  "separate": {
+   "bC": {
+    "judges": [
+     1,
+     1
+    ],
+    "contradictions": 0
+   },
+   "bD": {
+    "judges": [
+     1,
+     0
+    ],
+    "contradictions": 0
+   },
+   "b8": {
+    "judges": [
+     0,
+     0
+    ],
+    "contradictions": 2
+   },
+   "b7": {
+    "judges": [
+     0,
+     0
+    ],
+    "contradictions": 1
+   }
+  },
+  "informed": {
+   "b7": {
+    "judges": [
+     0,
+     0
+    ],
+    "contradictions": 0
+   },
+   "b8": {
+    "judges": [
+     0,
+     1
+    ],
+    "contradictions": 0
+   },
+   "bC": {
+    "judges": [
+     0,
+     0
+    ],
+    "contradictions": 0
+   },
+   "bD": {
+    "judges": [
+     1,
+     0
+    ],
+    "contradictions": 0
+   }
+  },
+  "same boat": {
+   "b7": {
+    "judges": [
+     0,
+     0
+    ],
+    "contradictions": 0
+   },
+   "b8": {
+    "judges": [
+     2,
+     1
+    ],
+    "contradictions": 2
+   },
+   "bD": {
+    "judges": [
+     3,
+     2
+    ],
+    "contradictions": 0
+   },
+   "bC": {
+    "judges": [
+     0,
+     1
+    ],
+    "contradictions": 1
+   }
+  },
+  "planted": {
+   "bD": {
+    "judges": [
+     4,
+     5
+    ],
+    "contradictions": 0
+   },
+   "b7": {
+    "judges": [
+     4,
+     4
+    ],
+    "contradictions": 0
+   },
+   "b8": {
+    "judges": [
+     2,
+     2
+    ],
+    "contradictions": 0
+   },
+   "bC": {
+    "judges": [
+     2,
+     2
+    ],
+    "contradictions": 0
+   }
+  }
+ },
+ "mean": {
+  "different boats": 0.5,
+  "separate": 0.375,
+  "informed": 0.25,
+  "same boat": 1.125,
+  "planted": 3.125
+ },
+ "contradictions": {
+  "different boats": 0,
+  "separate": 0.75,
+  "informed": 0,
+  "same boat": 0.75,
+  "planted": 0
+ },
+ "rate_candidates": 0.195,
+ "rate_placebos": 0,
+ "n": [
+  200,
+  50
+ ],
+ "judges_agree": 0.944,
+ "kept": [
+  {
+   "type": "different boats",
+   "boat": "b8",
+   "judge": 1,
+   "a": "there was a man coming with two or three lamps in his hand",
+   "b": "The lamp trimmer was helping there.",
+   "source": "v1",
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "lamps and a lamp trimmer are normal on any ship"
+  },
+  {
+   "type": "different boats",
+   "boat": "b8",
+   "judge": 1,
+   "a": "saw the hatch tarpaulin lifting up as if there was air coming up there",
+   "b": "The forecastle head was just going under water.",
+   "source": "v1",
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "any ship flooding at the bow would show both"
+  },
+  {
+   "type": "different boats",
+   "boat": "b8",
+   "judge": 2,
+   "a": "there was a man coming with two or three lamps in his hand",
+   "b": "The lamp trimmer was helping there.",
+   "source": "v1",
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "lamps are routine at boat loading; the man need not be the trimmer"
+  },
+  {
+   "type": "separate",
+   "boat": "bC",
+   "judge": 1,
+   "a": "a few men who had got in were made to get out again",
+   "b": "we found four men lying in the bottom of the boat between the thwarts",
+   "source": "v2",
+   "gap": 2,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "stowaways are a stock detail; ejected men may be unrelated"
+  },
+  {
+   "type": "separate",
+   "boat": "bC",
+   "judge": 2,
+   "a": "a few men who had got in were made to get out again",
+   "b": "we found four men lying in the bottom of the boat between the thwarts",
+   "source": "v2",
+   "gap": 2,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "chance; stowaways may be unrelated to the men turned out"
+  },
+  {
+   "type": "separate",
+   "boat": "bD",
+   "judge": 1,
+   "a": "One oar was broken at the blade",
+   "b": "I had three oars going",
+   "source": "v2",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "chance; damaged gear is common in wreck stories"
+  },
+  {
+   "type": "same boat",
+   "boat": "b8",
+   "judge": 1,
+   "a": "I thought they were only sending us away for an hour or so",
+   "b": "When you come back you will need a pass",
+   "source": "v2",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "general belief on deck that the ship would not sink"
+  },
+  {
+   "type": "same boat",
+   "boat": "b8",
+   "judge": 1,
+   "a": "there was a man coming with two or three lamps in his hand, so I went back",
+   "b": "The lamp on the boat was worth nothing",
+   "source": "v2",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "bad or missing boat lamps were common; chance"
+  },
+  {
+   "type": "same boat",
+   "boat": "b8",
+   "judge": 2,
+   "a": "I thought they were only sending us away for an hour or so",
+   "b": "When you come back you will need a pass",
+   "source": "v2",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "general belief that the ship was safe"
+  },
+  {
+   "type": "informed",
+   "boat": "b8",
+   "judge": 2,
+   "a": "an elderly gentleman who had handed his wife in and was told to follow because we were short of men.",
+   "b": "he kept saying he had been ordered to come, as though somebody would ask",
+   "source": "v1",
+   "gap": 2,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "author expanded the ordered husband into a character trait"
+  },
+  {
+   "type": "different boats",
+   "boat": "bD",
+   "judge": 2,
+   "a": "He had a full boat and gave us 10, which made 35.",
+   "b": "five people were put into our boat from another one",
+   "source": "v1",
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "separate transfers between different boats; numbers disagree"
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "judge": 1,
+   "a": "A French lady held one of the little boys inside her coat",
+   "b": "they had no English, and only one lady could get a word out of them",
+   "source": "v2",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author expanding the French lady and the boys into a language detail"
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "judge": 1,
+   "a": "One oar was broken at the blade",
+   "b": "She was frozen down to her chocks, and we prised her loose with one of her own oars, there being nothing else to hand.",
+   "source": "v1",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "oar broken some other way; or a cause invented for A's broken oar"
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "judge": 1,
+   "a": "the canvas caught on something and we had to push off with our hands",
+   "b": "had left a loose end of wire guy hanging down the ship's side",
+   "source": "v2",
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "canvas caught on rivets or plating; or a cause invented for A's snag"
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "judge": 1,
+   "a": "A man put two little boys in and stepped back without saying anything.",
+   "b": "There were two small boys with nobody belonging to them",
+   "source": "v1",
+   "gap": 2,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "well-known or copied story of the two boys, expanded"
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "judge": 2,
+   "a": "A French lady held one of the little boys inside her coat",
+   "b": "they had no English, and only one lady could get a word out of them",
+   "source": "v2",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author planting matching clues about the boys"
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "judge": 2,
+   "a": "One oar was broken at the blade",
+   "b": "She was frozen down to her chocks, and we prised her loose with one of her own oars, there being nothing else to hand.",
+   "source": "v1",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "oar broken some other way; or a planted clue"
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "judge": 2,
+   "a": "the canvas caught on something and we had to push off with our hands",
+   "b": "had left a loose end of wire guy hanging down the ship's side",
+   "source": "v2",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "caught on rivets or other fitting; or a planted clue"
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "judge": 2,
+   "a": "A man put two little boys in and stepped back without saying anything.",
+   "b": "There were two small boys with nobody belonging to them",
+   "source": "v1",
+   "gap": 2,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "well-known story of two boys retold"
+  },
+  {
+   "type": "planted",
+   "boat": "bD",
+   "judge": 2,
+   "a": "one of the stays would not lock until a fireman hit it with the heel of his boot",
+   "b": "did not like the way she was sitting",
+   "source": "v1",
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "she sat badly because of the water, not the stay"
+  },
+  {
+   "type": "same boat",
+   "boat": "bD",
+   "judge": 1,
+   "a": "there was nobody to lower the after fall until Mr. Orde went aboard again and did it himself.",
+   "b": "the foremost fall went down and the after one seemed to hang",
+   "source": "v1",
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "falls often ran unevenly by chance"
+  },
+  {
+   "type": "same boat",
+   "boat": "bD",
+   "judge": 1,
+   "a": "as we had not enough men to pull",
+   "b": "Mr. Dane took one seaman out of ours",
+   "source": "v1",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "shortage of men is common; chance fit"
+  },
+  {
+   "type": "same boat",
+   "boat": "bD",
+   "judge": 1,
+   "a": "We were some of the last",
+   "b": "He towed us to a collapsible that was awash",
+   "source": "v2",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "a late boat naturally arrives late"
+  },
+  {
+   "type": "same boat",
+   "boat": "bD",
+   "judge": 2,
+   "a": "there was nobody to lower the after fall until Mr. Orde went aboard again and did it himself.",
+   "b": "the foremost fall went down and the after one seemed to hang",
+   "source": "v1",
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author reused the uneven lowering as an effect"
+  },
+  {
+   "type": "same boat",
+   "boat": "bD",
+   "judge": 2,
+   "a": "We were some of the last",
+   "b": "He towed us to a collapsible that was awash",
+   "source": "v2",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "slow tow alone could make them late"
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "judge": 1,
+   "a": "We had a lamp that would not burn.",
+   "b": "The oil can had tipped over in there on the way down, and everything that came out of it smelt of paraffin",
+   "source": "v1",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author planted a cause for the dead lamp"
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "judge": 1,
+   "a": "a gentleman in evening shoes",
+   "b": "had only just gone down when the ship struck. He was still dressed",
+   "source": "v1",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author planted a reason for evening shoes"
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "judge": 1,
+   "a": "I had biscuits from the locker but nobody wanted them.",
+   "b": "everything that came out of it smelt of paraffin",
+   "source": "v1",
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author planted a reason; or people simply not hungry"
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "judge": 1,
+   "a": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were",
+   "b": "A steward at the door had been telling everyone that we should all be back on board for breakfast.",
+   "source": "v1",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "crew reassurance is a well-known motif"
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "judge": 2,
+   "a": "We had a lamp that would not burn.",
+   "b": "The oil can had tipped over in there on the way down, and everything that came out of it smelt of paraffin",
+   "source": "v1",
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author invented a cause for the dead lamp"
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "judge": 2,
+   "a": "a gentleman in evening shoes",
+   "b": "had only just gone down when the ship struck. He was still dressed",
+   "source": "v1",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author gave the well-dressed gentleman a backstory"
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "judge": 2,
+   "a": "I had biscuits from the locker but nobody wanted them.",
+   "b": "everything that came out of it smelt of paraffin",
+   "source": "v1",
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "deliberately planted puzzle and answer, or chance"
+  },
+  {
+   "type": "planted",
+   "boat": "b7",
+   "judge": 2,
+   "a": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were",
+   "b": "A steward at the door had been telling everyone that we should all be back on board for breakfast.",
+   "source": "v1",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "false reassurance is a stock theme"
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "judge": 1,
+   "a": "asked me if she might go back for her spectacles and I told her no",
+   "b": "I wrote out Mrs. Carrick's cable to her son for her, as she could not see the form",
+   "source": "v2",
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "deliberate planted detail, or ordinary poor sight or tears"
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "judge": 1,
+   "a": "A child had no shoes",
+   "b": "She had lifted the child straight out of her berth, still asleep, and the mother was following with the baby.",
+   "source": "v1",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author invents a backstory for the shoeless child"
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "judge": 2,
+   "a": "asked me if she might go back for her spectacles and I told her no",
+   "b": "I wrote out Mrs. Carrick's cable to her son for her, as she could not see the form",
+   "source": "v2",
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "planted clue, or chance as many older ladies need spectacles"
+  },
+  {
+   "type": "planted",
+   "boat": "b8",
+   "judge": 2,
+   "a": "A child had no shoes",
+   "b": "She had lifted the child straight out of her berth, still asleep, and the mother was following with the baby.",
+   "source": "v1",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author invents a reason for the bare feet, or a different child"
+  },
+  {
+   "type": "informed",
+   "boat": "bD",
+   "judge": 1,
+   "a": "some of our people were passed across to even the load, or so I understood",
+   "b": "wanted to put his people into others so he could go back and look",
+   "source": "v2",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author has a known transfer misunderstood by one teller"
+  },
+  {
+   "type": "same boat",
+   "boat": "bC",
+   "judge": 2,
+   "a": "because it was the only stationary light",
+   "b": "There was another boat with a light.",
+   "source": "v1",
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "lights on other boats were commonly seen"
+  },
+  {
+   "type": "planted",
+   "boat": "bC",
+   "judge": 1,
+   "a": "The canvas did not stand properly on one side",
+   "b": "He struck the iron stay that held up the side before he fell among the people in the stern",
+   "source": "v1",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author invents a cause for the faulty side, or collapsibles were just poorly rigged"
+  },
+  {
+   "type": "planted",
+   "boat": "bC",
+   "judge": 1,
+   "a": "baling with a tin she found, and later with her shoe",
+   "b": "baling until the tin slipped out of her fingers and went over the side",
+   "source": "v2",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author invents a reason for the change from tin to shoe"
+  },
+  {
+   "type": "planted",
+   "boat": "bC",
+   "judge": 2,
+   "a": "The canvas did not stand properly on one side",
+   "b": "He struck the iron stay that held up the side before he fell among the people in the stern",
+   "source": "v1",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "canvas sides were often faulty, or a planted clue"
+  },
+  {
+   "type": "planted",
+   "boat": "bC",
+   "judge": 2,
+   "a": "baling with a tin she found, and later with her shoe",
+   "b": "baling until the tin slipped out of her fingers and went over the side",
+   "source": "v2",
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author invents a reason for the switch from tin to shoe"
+  }
+ ]
+}

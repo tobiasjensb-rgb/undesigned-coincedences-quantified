@@ -1,0 +1,763 @@
+{
+ "X02": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "chance; stowaways may be unrelated to the men turned out"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "stock scene of men entering when no women answer"
+  },
+  "5": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  }
+ },
+ "X04": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "uneven lowering was common; cold is a commonplace"
+  },
+  "3": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  },
+  "4": {
+   "same_as": 2,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "uneven lowering was common; cold is a commonplace"
+  },
+  "5": {
+   "same_as": 2,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "uneven lowering was common; cold is a commonplace"
+  },
+  "6": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "7": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same debate about going back, a stock scene"
+  },
+  "8": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  },
+  "9": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  }
+ },
+ "X05": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both texts already explain the empty seats by reluctance"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "crew job chosen from common stock; watch is unspecified"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "one author expanding 'some married men' into a scene"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "general lack of alarm, true of any such event"
+  },
+  "6": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "8": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "both texts already contain lamp and handkerchief; shared story"
+  },
+  "9": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "10": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  },
+  "11": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "12": {
+   "same_as": 2,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both texts already explain the empty seats by reluctance"
+  },
+  "13": {
+   "same_as": 8,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "both texts already contain lamp and handkerchief; shared story"
+  },
+  "14": {
+   "same_as": 1,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  },
+  "15": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  },
+  "16": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "one author expanding the remark about spare room"
+  }
+ },
+ "X07": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "common report of an unreachable light"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "unskilled stewards at oars are a commonplace"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "general belief that the ship was safe"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "casual behaviour of crew, not tied to expected return"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "6": {
+   "same_as": 3,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "general belief that the ship was safe"
+  },
+  "7": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both mention the same well-known light"
+  },
+  "8": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "poor boat lamps were a common complaint"
+  },
+  "9": {
+   "same_as": 8,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "poor boat lamps were a common complaint"
+  },
+  "10": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  }
+ },
+ "X10": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "separate transfers between different boats; numbers disagree"
+  },
+  "3": {
+   "same_as": 2,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "separate transfers between different boats; numbers disagree"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "tying boats together was a widely known incident"
+  }
+ },
+ "X12": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author planting matching clues about the boys"
+  },
+  "2": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "4": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "oar broken some other way; or a planted clue"
+  },
+  "6": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "reuse of davits was generally known"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "one author expanding on the reported transfer"
+  },
+  "8": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "caught on rivets or other fitting; or a planted clue"
+  },
+  "9": {
+   "same_as": 5,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "oar broken some other way; or a planted clue"
+  },
+  "10": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "11": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report that most boats had gone"
+  },
+  "12": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "well-known story of two boys retold"
+  },
+  "13": {
+   "same_as": 5,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "oar broken some other way; or a planted clue"
+  },
+  "14": {
+   "same_as": 8,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "caught on rivets or other fitting; or a planted clue"
+  },
+  "15": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "cold and wet feet are commonplace; A already mentions water"
+  },
+  "16": {
+   "same_as": 12,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "well-known story of two boys retold"
+  },
+  "17": {
+   "same_as": 1,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author planting matching clues about the boys"
+  },
+  "18": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  },
+  "19": {
+   "same_as": 7,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "one author expanding on the reported transfer"
+  },
+  "20": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "21": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "she sat badly because of the water, not the stay"
+  },
+  "22": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "23": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report fitting the boat to the davits"
+  },
+  "24": {
+   "same_as": 8,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "caught on rivets or other fitting; or a planted clue"
+  }
+ },
+ "X17": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "3": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the second gentleman passenger"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "lights on other boats were commonly seen"
+  },
+  "5": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both mention the same light"
+  },
+  "6": {
+   "same_as": 1,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details"
+  },
+  "8": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report entering without being asked"
+  },
+  "9": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "two unrelated green lights; chance likeness"
+  },
+  "10": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report rowing for the same light"
+  },
+  "11": {
+   "same_as": 5,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both mention the same light"
+  },
+  "12": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "passenger class is general background"
+  },
+  "13": {
+   "same_as": 8,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report entering without being asked"
+  },
+  "14": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "different lights at different times"
+  },
+  "15": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both simply report the same fact"
+  }
+ }
+}

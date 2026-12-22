@@ -1,0 +1,112 @@
+{
+ "N01": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "shared general knowledge of Jewish purification customs"
+  }
+ },
+ "N02": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "Acts' author knew of the collection from the letters or common tradition"
+  }
+ },
+ "N03": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "foot-washing scene composed to dramatise the known saying about serving"
+  }
+ },
+ "N04": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "shared liturgical wording or direct copying"
+  }
+ },
+ "N05": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "chance; Philip is simply a frequent speaker in this author's work"
+  }
+ },
+ "N06": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same fact repeated from shared tradition or copying"
+  }
+ },
+ "N07": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author knew the boast tradition and wrote a deliberate restoration scene"
+  }
+ },
+ "N08": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "letter writer inferred a Jewish upbringing from the known story of Timothy's mother"
+  }
+ },
+ "N09": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "same well-known biographical fact, repeated or borrowed"
+  }
+ },
+ "N10": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "later story modelled on the earlier one; barley was common poor bread"
+  }
+ }
+}

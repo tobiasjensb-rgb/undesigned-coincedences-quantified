@@ -1,0 +1,725 @@
+{
+ "X03": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "chance; damaged gear is common in wreck stories"
+  },
+  "2": {
+   "same_as": 0,
+   "different": false,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "same transfer retold with a different motive"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "no real connection"
+  },
+  "4": {
+   "same_as": 2,
+   "different": false,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "same transfer; hedge is ordinary caution"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "cold and wet are usual; A explains it itself"
+  },
+  "6": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "no real connection"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "generic scene setting"
+  },
+  "8": {
+   "same_as": 2,
+   "different": false,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "same transfer retold with a different motive"
+  },
+  "9": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same reuse of davits retold"
+  },
+  "10": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "leaks and plugs are stock lifeboat details"
+  },
+  "11": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same cordon repeated"
+  },
+  "12": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "shared officer name repeated"
+  },
+  "13": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "no real connection"
+  },
+  "14": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; different officer named"
+  }
+ },
+ "X08": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "no real connection"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "unskilled steward elaborated into a comic detail"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "shared theme of too few rowers"
+  },
+  "4": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same refusal to return repeated"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "jerky lowering is common to all such boats"
+  },
+  "6": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "no real connection"
+  },
+  "7": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 2,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same spectacles exchange retold from other side"
+  },
+  "8": {
+   "same_as": 5,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "jerky lowering is common to all such boats"
+  },
+  "9": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "same sinking lights; true of any account"
+  },
+  "10": {
+   "same_as": 5,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "jerky lowering is common to all such boats"
+  },
+  "11": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "borrowed order expanded into a character touch"
+  },
+  "12": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "no real connection"
+  },
+  "13": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 2,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same child and muffler retold"
+  },
+  "14": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "general reluctance to leave; B gives own reason"
+  },
+  "15": {
+   "same_as": 11,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "borrowed order expanded into a character touch"
+  }
+ },
+ "X09": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same rush and clearing, seen at a later moment"
+  },
+  "2": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same falling man repeated"
+  },
+  "3": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same rush repeated"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "no real connection"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "follows simply from someone being in charge"
+  },
+  "6": {
+   "same_as": 3,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same rush and clearing repeated"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection"
+  },
+  "8": {
+   "same_as": 3,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same clearing of men repeated"
+  },
+  "9": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "missing gear and haste are both commonplace"
+  },
+  "10": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "wet boat is generic or a summary of the other"
+  },
+  "11": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same haste; true of any late boat"
+  },
+  "12": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same rescued man repeated"
+  },
+  "13": {
+   "same_as": 3,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same clearing of men repeated"
+  },
+  "14": {
+   "same_as": 3,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same clearing of men repeated"
+  },
+  "15": {
+   "same_as": 3,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same clearing of men repeated"
+  },
+  "16": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "survivors were routinely questioned"
+  }
+ },
+ "X13": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "no real connection"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "officer at last boat is naturally last seen"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "falls often ran unevenly by chance"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "shortage of men is common; chance fit"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "shared theme of too few rowers"
+  },
+  "6": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "same transfer from a crowded boat"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "no real connection"
+  },
+  "8": {
+   "same_as": 3,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "falls often ran unevenly by chance"
+  },
+  "9": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "officer stayed on a sinking ship; natural assumption"
+  },
+  "10": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "a late boat naturally arrives late"
+  },
+  "11": {
+   "same_as": 4,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "shortage of men is common; chance fit"
+  }
+ },
+ "X14": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "darkness is ordinary at night"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "no real connection"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author planted a cause for the dead lamp"
+  },
+  "4": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "same loading of men retold"
+  },
+  "5": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "same officer calling, retold"
+  },
+  "6": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author planted a reason for evening shoes"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection"
+  },
+  "8": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "no real connection"
+  },
+  "9": {
+   "same_as": 6,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author planted a reason for evening shoes"
+  },
+  "10": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author planted a reason; or people simply not hungry"
+  },
+  "11": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "wives refusing to leave husbands is a stock motif"
+  },
+  "12": {
+   "same_as": 6,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author planted a reason for evening shoes"
+  },
+  "13": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "passengers half dressed in any such event"
+  },
+  "14": {
+   "same_as": 1,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "darkness is ordinary at night"
+  },
+  "15": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "half-empty boat and no takers is a stock motif"
+  },
+  "16": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "crew reassurance is a well-known motif"
+  },
+  "17": {
+   "same_as": 15,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "half-empty boat and no takers is a stock motif"
+  },
+  "18": {
+   "same_as": 16,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "crew reassurance is a well-known motif"
+  },
+  "19": {
+   "same_as": 3,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author planted a cause for the dead lamp"
+  },
+  "20": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "general disbelief in danger"
+  },
+  "21": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same reluctance to return repeated"
+  },
+  "22": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "same shortage of willing passengers retold"
+  }
+ },
+ "X20": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "no real connection; the accounts concern different boats"
+  }
+ }
+}

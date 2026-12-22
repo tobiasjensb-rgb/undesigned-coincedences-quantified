@@ -1,0 +1,763 @@
+{
+ "X02": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "stowaways are a stock detail; ejected men may be unrelated"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "stock 'no more women, so men got in' scene, or passenger's self-justification"
+  },
+  "5": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  }
+ },
+ "X04": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "uneven lowering is common in any lifeboat launch"
+  },
+  "3": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "4": {
+   "same_as": 2,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "uneven lowering is common in any lifeboat launch"
+  },
+  "5": {
+   "same_as": 2,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "uneven lowering is common in any lifeboat launch"
+  },
+  "6": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "7": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "stock debate about going back, found in many boats"
+  },
+  "8": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "9": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  }
+ },
+ "X05": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "A already explains the empty seats; one account expanded from the other"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "chance; many crew had just come off watch"
+  },
+  "4": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B personalises a general remark in A"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "general disbelief in danger, common to the event"
+  },
+  "6": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "8": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "A itself says the lamp failed; B elaborates it"
+  },
+  "9": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "10": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "11": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "12": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "A already gives this explanation itself; retelling"
+  },
+  "13": {
+   "same_as": 8,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "each text itself has both the dead lamp and the handkerchief"
+  },
+  "14": {
+   "same_as": 1,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "15": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "16": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B explains it openly; expansion of A's empty places and married men"
+  }
+ },
+ "X07": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "both simply report the same distant, unreachable light"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "unskilled stewards at the oars are a commonplace; B names stewards itself"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "general belief on deck that the ship would not sink"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "ordinary smoking; only a loose idea of calm"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "6": {
+   "same_as": 3,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "both texts already report the order to return"
+  },
+  "7": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "8": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "bad or missing boat lamps were common; chance"
+  },
+  "9": {
+   "same_as": 8,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "bad or missing boat lamps were common; chance"
+  },
+  "10": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  }
+ },
+ "X10": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "2": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "separate transfers in different boats, or a reworked shared story"
+  },
+  "3": {
+   "same_as": 2,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "separate transfers in different boats, or a reworked shared story"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "tying boats together was general practice"
+  }
+ },
+ "X12": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author expanding the French lady and the boys into a language detail"
+  },
+  "2": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "4": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "oar broken some other way; or a cause invented for A's broken oar"
+  },
+  "6": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "shared fact that an earlier boat had used the davits"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "author supplying the real reason for A's hedged remark"
+  },
+  "8": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "canvas caught on rivets or plating; or a cause invented for A's snag"
+  },
+  "9": {
+   "same_as": 5,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "oar broken some other way; or a cause invented for A's broken oar"
+  },
+  "10": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "11": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "general sequence of the sinking, true of any late boat"
+  },
+  "12": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "well-known or copied story of the two boys, expanded"
+  },
+  "13": {
+   "same_as": 5,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "oar broken some other way; or a cause invented for A's broken oar"
+  },
+  "14": {
+   "same_as": 8,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "canvas caught on rivets or plating; or a cause invented for A's snag"
+  },
+  "15": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "cold wet feet in any lifeboat; A explains it itself"
+  },
+  "16": {
+   "same_as": 12,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "well-known or copied story of the two boys, expanded"
+  },
+  "17": {
+   "same_as": 1,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "author expanding the French lady and the boys into a language detail"
+  },
+  "18": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "19": {
+   "same_as": 7,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "author supplying the real reason for A's hedged remark"
+  },
+  "20": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "21": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "the bad trim came from water aboard, not the stay"
+  },
+  "22": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "23": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "24": {
+   "same_as": 8,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "canvas caught on rivets or plating; or a cause invented for A's snag"
+  }
+ },
+ "X17": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 2,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "3": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "many boats carried lights; general knowledge"
+  },
+  "5": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same distant light widely reported from the ship and boats"
+  },
+  "6": {
+   "same_as": 1,
+   "different": false,
+   "gap": 0,
+   "specific": 2,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "no real connection; unrelated details paired by chance"
+  },
+  "8": {
+   "same_as": 0,
+   "different": false,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "passenger's agreed public story, echoed by the crewman"
+  },
+  "9": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "coincidence of colour; two different lights"
+  },
+  "10": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  },
+  "11": {
+   "same_as": 5,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same distant light widely reported from the ship and boats"
+  },
+  "12": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "general fact that steerage passengers were in late boats"
+  },
+  "13": {
+   "same_as": 8,
+   "different": false,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "passenger's agreed public story, echoed by the crewman"
+  },
+  "14": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "different objects; an early lifeboat versus a distant light"
+  },
+  "15": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "both report the same fact; copying or common knowledge would do it"
+  }
+ }
+}
