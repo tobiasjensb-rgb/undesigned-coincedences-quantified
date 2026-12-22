@@ -42,14 +42,15 @@ the hypothesis therefore did not produce the pattern. This is a repeat on the sa
   (71% to 97%). Unconnected pairs do not clash more than real ones: 38% (22% to 55%); with Haiku 37%.
 - **Too neat holds.** Copied pairs answer more of each other's loose ends than real pairs 98% of the time (95% to 100%).
   The careful forger does so 99% of the time, although 8 of 12 such pairs passed on clash share.
-- **Real witnesses do not fit together better than separate inventions.** They answer fewer of each other's loose ends:
-  a real pair scores higher only 37% of the time (19% to 57%). On the Titanic it was 71% in version 3. This is the core
-  claim of the argument from undesigned coincidences, and it did not carry over.
+- **Real witnesses do not explain each other better than separate inventions do.** They answer fewer of each other's
+  loose ends: a real pair scores higher only 37% of the time (19% to 57%). On the last ten Titanic boats the same measure
+  gave 69% (47% to 86%), read by readers who were not blind. Real pairs do beat real people from different places, 75%
+  of the time (63% to 90%).
 
 ## Reading
 
 Across both events the measures detect whether one author knew the other's story. They do not detect truth: people who
-each invent their own account can look like real witnesses, and so can the reverse.
+each invent their own account can look just like real witnesses.
 
 ## Limits
 
@@ -61,4 +62,6 @@ each invent their own account can look like real witnesses, and so can the rever
   the careful forger's loose ends were computed after scoring.
 - Opus called all 24 real statements real and all 24 separate inventions invented, and named 19 of the 24 witnesses. The
   event is less famous but not unknown to it.
+- Loose ends answered is a rough count of coincidences. Single links were not scored here for being specific, indirect
+  and hard to borrow, as in versions 2 and 3.
 - All false accounts are by AI. Whether people who agree on a lie are also too neat is untested.
