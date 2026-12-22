@@ -1,0 +1,21 @@
+{
+ "files": 1,
+ "loose_files": 2,
+ "prompts": {
+  "statements": "statements by people who say they saw or took part in something serious together with others",
+  "pair": "In every pair both speakers claim to have seen or taken part in the same events.",
+  "look": "Look at who did what and where, who was present, objects and messages, positions and movements, the number and order of things, what was said, and what happened before and afterwards.",
+  "matter": "of the same events"
+ },
+ "compare": [
+  [
+   "answered",
+   [
+    "real"
+   ],
+   [
+    "lies"
+   ]
+  ]
+ ]
+}

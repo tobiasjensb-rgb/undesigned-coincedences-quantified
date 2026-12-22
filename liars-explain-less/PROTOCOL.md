@@ -60,3 +60,9 @@ Report of Court Proceedings in the Case of the Anti-Soviet Trotskyite Centre (Mo
 Anti-Soviet "Bloc of Rights and Trotskyites" (Moscow 1938); The Katyn Forest Massacre: Hearings, 82nd Congress (Washington
 1951-1952), parts 1 to 5. All from the Internet Archive. A set of false Soviet witnesses on Katyn (Burdenko commission, 1944) was
 looked at first and left out: only three pairs were long enough.
+
+## Amendment, before any reading
+
+Yagoda's statement came out at 50 words: the stretch picked for him held little of his own. As on Bloody Sunday, statements
+under 120 words are not used, so pair F7 is dropped. Keeping it would have favoured the prediction. That leaves 9 pairs
+of lies and 10 real pairs. All other statements have 255 to 330 words.
