@@ -1,0 +1,113 @@
+{
+"D01": {"contradictions": [
+  {"a": "The boats were showing their lights to one another.", "b": "We had no light on our boat.", "grade": 2},
+  {"a": "We got about a mile off but came no nearer the light.", "b": "we rowed off about half a mile", "grade": 1},
+  {"a": "who swung himself out and came down", "b": "one of the officers caught me by the shoulder and gave me a push", "grade": 1}
+ ],
+ "agreements": [
+  {"a": "until we saw the Merrow about daybreak", "b": "after we reached the Merrow"}
+ ]},
+"D02": {"contradictions": [],
+ "agreements": [
+  {"a": "From that one we were taken into the Merrow.", "b": "He was living when they swung him up into the Merrow."}
+ ]},
+"D04": {"contradictions": [
+  {"a": "After the ship had gone I wanted to go back.", "b": "When the ship was gone he wanted to pull back.", "grade": 2}
+ ],
+ "agreements": [
+  {"a": "One sat down on a deck chair beside her husband", "b": "I saw one settle herself in a deck chair next to her man"},
+  {"a": "a stewardess held her round the waist most of the night", "b": "a stewardess had both arms round her"},
+  {"a": "The ropes were new and smoked round the bollards.", "b": "The falls ran so hot and new that they smoked."},
+  {"a": "Coming alongside I counted our people up the ladder", "b": "At her side he stood in the boat and counted us up the ladder."},
+  {"a": "I burned our remaining flare", "b": "He lit a flare when we saw the Merrow's light"}
+ ]},
+"D09": {"contradictions": [
+  {"a": "and I did not feel anything at all", "b": "I was in my bunk and the impact woke me.", "grade": 2},
+  {"a": "I took charge of the boat after I got in.", "b": "A quartermaster had charge.", "grade": 1}
+ ],
+ "agreements": [
+  {"a": "when we saw the lights of the Merrow", "b": "I did not see the babies until we got on the Merrow"}
+ ]},
+"D10": {"contradictions": [],
+ "agreements": [
+  {"a": "He told me to row for the light, land the passengers and return to the ship.", "b": "told us to pull for it, land the ladies there and come back to the ship"},
+  {"a": "and I had the captain's orders", "b": "we said it was the captain's order"},
+  {"a": "and we turned right back and made for her", "b": "and we turned round and pulled back to her"}
+ ]},
+"D13": {"contradictions": [
+  {"a": "We stuck on the way down against some fitting on the hull", "b": "That knock against the hull was the rubbing strake catching on a plate edge", "grade": 1}
+ ],
+ "agreements": [
+  {"a": "One old gentleman gave his wife his watch and then his gloves", "b": "She kept turning a gold watch over in them and holding it to her ear."},
+  {"a": "a woman stuffed her stocking in the hole", "b": "The woman who put her stocking in the hole was a stewardess"},
+  {"a": "The Merrow had hot coffee with brandy in it waiting at the gangway.", "b": "At the Merrow we got coffee"},
+  {"a": "We had only oars for some of the rowlocks", "b": "there being not enough pins shipped for all of them"}
+ ]},
+"D17": {"contradictions": [],
+ "agreements": [
+  {"a": "I saw the Merrow's rockets first", "b": "we saw the Merrow's rockets"},
+  {"a": "I was sent to fetch the lamps up for the boats.", "b": "I was sent to get the oil lamps up to the boats."}
+ ]},
+"D18": {"contradictions": [],
+ "agreements": [
+  {"a": "The after part came level for about five minutes, then tipped over and went.", "b": "I saw the ship's stern up, and the white of the funnel, and down she went."},
+  {"a": "went to the Merrow under sail", "b": "The Merrow stopped in the one place and we rowed to her."}
+ ]},
+"D34": {"contradictions": [],
+ "agreements": [
+  {"a": "taking the skin off my palms", "b": "arrived with his palms raw"},
+  {"a": "I had on evening shoes and a thin overcoat.", "b": "He had thin shoes on, shining ones"},
+  {"a": "A woman who did not know me put the end of her rug over my knees.", "b": "my wife gave him part of the rug."},
+  {"a": "He made us change places carefully, one at a time, and crouching.", "b": "He made us shift our places one by one, on our hands and knees."},
+  {"a": "At daybreak my hands had to be prised from the oar.", "b": "In the morning they could hardly get his fingers from the oar"}
+ ]},
+"D37": {"contradictions": [],
+ "agreements": [
+  {"a": "One had a sewing machine case with her and would not leave it", "b": "A woman behind me had a sewing machine in its case."},
+  {"a": "a stout woman in a man's overcoat took the oar off him", "b": "A broad woman wearing a man's coat took it from him"},
+  {"a": "At daylight we saw ice all round, pinkish.", "b": "Towards morning there was ice on every side, coloured rose"},
+  {"a": "they let down a canvas sling for the women.", "b": "in a sort of canvas seat that spun round"}
+ ]},
+"D39": {"contradictions": [
+  {"a": "The tiller was missing from its beckets", "b": "A lady in a long motoring veil took the tiller", "grade": 2},
+  {"a": "the officer let the husband come because there was room just then and no woman waiting.", "b": "Nobody seemed to be in command.", "grade": 1}
+ ],
+ "agreements": [
+  {"a": "My hands froze to the loom.", "b": "I rowed with my burned hands and they stuck to the loom."}
+ ]},
+"D41": {"contradictions": [],
+ "agreements": [
+  {"a": "I looked for those doors after we were down and never saw one open.", "b": "They were all shut fast and no one answered him."},
+  {"a": "Another had a small dog inside her fur", "b": "Another had brought her little dog buttoned inside her furs"},
+  {"a": "We burned paper, letters and such, twisted up", "b": "we twisted them into spills and lit them one from another."},
+  {"a": "A man held the last of it till it scorched his fingers.", "b": "The last burnt his fingers and he swore"},
+  {"a": "One of the firemen had come straight up from below in a singlet.", "b": "A fireman sat in the bottom in nothing but his vest"},
+  {"a": "Some of the davits were stiff with new paint.", "b": "cursing the fresh paint"}
+ ]},
+"D48": {"contradictions": [
+  {"a": "with the lights burning on it until it was under.", "b": "The lights went out suddenly", "grade": 1}
+ ],
+ "agreements": [
+  {"a": "A lantern was passed in to us.", "b": "There was a lantern with no oil in it"},
+  {"a": "Then he towed us to the Merrow.", "b": "Later the officer came under sail and towed us."}
+ ]},
+"D49": {"contradictions": [
+  {"a": "I put them all on, and that was lucky for me.", "b": "I went up in my shirt and jumper and nothing else", "grade": 2}
+ ],
+ "agreements": [
+  {"a": "an officer who had a revolver in his hand", "b": "the officer pulled out his revolver"},
+  {"a": "someone threw a shawl over his head", "b": "with a shawl still round his head"},
+  {"a": "There was no lamp.", "b": "I had looked for the lamp in the locker and under the thwarts and there was none."},
+  {"a": "a woman made them keep on singing", "b": "The singing was the idea of a woman from the third class who had a big voice."},
+  {"a": "We had a lady who stood up in the stern", "b": "The lady in the stern called the time."}
+ ]},
+"D51": {"contradictions": [
+  {"a": "showing a green flare", "b": "the officer burned a flare, a red one", "grade": 1}
+ ],
+ "agreements": [
+  {"a": "a man sitting at a table in his hat", "b": "a man was sitting at a card table with his hat on"},
+  {"a": "Her stern stood up and stayed so for what seemed a long time", "b": "after standing on end a good while"},
+  {"a": "and a fireman who was dead by morning.", "b": "a fireman who had been in the water too long."},
+  {"a": "The steam was blowing off so loud", "b": "the din of steam was so dreadful"}
+ ]}
+}

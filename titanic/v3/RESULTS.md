@@ -3,6 +3,10 @@
 Rules in PROTOCOL.md, full numbers in results.json, `python3 run.py score` recomputes them. 24 real statements were
 checked sentence by sentence against the transcript by a second reader; two errors were found and fixed before testing.
 
+**Correction, 22 December 2026:** the readers cannot be called blind. Version 4 found that the system starting them copies
+in the project owner's messages, which say that real and made-up accounts are compared. What these readers saw was not
+recorded.
+
 | Check | Same boat | Different boats | Separate | Second author read the first | Planted |
 |---|---|---|---|---|---|
 | Counted links per pair | 0.54 | 0.13 | 0.08 | 0 | 4.0 |

@@ -263,9 +263,20 @@ def score(new_set=True):
                        for label, one, other in (("different boats > same boat", ("different boats",), ("same boat",)),
                                                  ("separate > same boat", ("separate",), ("same boat",)),
                                                  ("same boat > copied", ("same boat",), COPIED))}}
-    haiku = [counts("first", part, (1,), DATA / "haiku") for part in range(3)]
-    result["first"]["haiku"] = {name: {k: round(mean(t[k, b] for b in v3.BOATS), 3) for k in KINDS}
-                                for name, t in zip(("contradictions", "grade 1", "agreements"), haiku)}
+    # The smaller model does not recognise the witnesses; it is scored with the same frozen limits.
+    lo, hi = chosen["clash share"]["clash share"]
+    for which in tables:
+        kinds = KINDS + ([EXTRA[which]] if which == "new" else [])
+        clear, minor, same = (counts(which, part, (1,), DATA / "haiku") for part in range(3))
+        table = {"contradictions": clear, "both grades": {k: clear[k] + minor[k] for k in clear}, "agreements": same}
+        table["clash share"] = {k: n / (n + same[k]) if n + same[k] else 0.0 for k, n in table["both grades"].items()}
+        inside = {k: lo < v < hi for k, v in table["clash share"].items()}
+        result[which]["haiku"] = {
+            "means": {m: {k: round(mean(t[k, b] for b in BOATS[which]), 3) for k in kinds} for m, t in table.items()},
+            "clash share": {"balanced_accuracy": spread(lambda bs: balanced(inside, bs), BOATS[which]),
+                            "called_real": {k: f"{sum(inside[k, b] for b in BOATS[which])}/{len(BOATS[which])}"
+                                            for k in kinds},
+                            "empty pairs": sum(table["both grades"][k] + same[k] == 0 for k in inside)}}
 
     edits, texts = json.loads((DATA / "alterations.json").read_text()), accounts()
     caught = {1: 0, 2: 0}

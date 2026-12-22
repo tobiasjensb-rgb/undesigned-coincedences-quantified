@@ -41,3 +41,6 @@ coincidences, averaged over the two runs.
 
 Whether readers recognise the disaster is reported but does not decide success. Scores by type are reported as
 description only.
+
+**Correction, 22 December 2026:** the readers and judges were not told the type of pair, but they probably did receive the
+project owner's messages. See amendment 2 in `v4/PROTOCOL.md`.

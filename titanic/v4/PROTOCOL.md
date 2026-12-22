@@ -75,3 +75,6 @@ What follows from this:
 - Versions 1 to 3 used the same kind of agents. What those readers were handed was not recorded, so their blindness
   cannot be claimed either. The messages of that time said that real and made-up accounts were being compared, but
   gave no expected direction for contradictions.
+
+After scoring, the smaller model (Haiku) was added as a second reader of the new set, because the clash share was the only
+rule to pass and Opus recognises the real witnesses. It uses the frozen limits and is reported as added later.

@@ -1,0 +1,137 @@
+{
+"D03": {"contradictions": [
+{"a": "The passengers were all alive.", "b": "he died in the boat", "grade": 2},
+{"a": "I just lay there all night.", "b": "and we went with him into the wreckage.", "grade": 2},
+{"a": "pulled toward her.", "b": "We went to the Merrow under sail.", "grade": 1},
+{"a": "I had a little pocket lamp, lighted.", "b": "but no lantern.", "grade": 1}
+], "agreements": [
+{"a": "We had biscuits and water.", "b": "There were biscuits and kegs of water"},
+{"a": "The boat was chockablock.", "b": "The boat was packed."}
+]},
+"D07": {"contradictions": [
+{"a": "I was playing patience in the smoking room", "b": "I was in bed and the stopping of the engines woke me", "grade": 2},
+{"a": "I could still make out her shape by the stars she covered", "b": "I could only tell where she was by the sound.", "grade": 2}
+], "agreements": [
+{"a": "When the ship's lights went out all together", "b": "Her lights went out all together"},
+{"a": "The sailor in charge of us", "b": "There was a seaman in charge"}
+]},
+"D14": {"contradictions": [
+{"a": "the officer gave me the charge of it", "b": "Our boat was in the charge of a petty officer", "grade": 1},
+{"a": "tied it with someone's scarf", "b": "a lady tied it on him with her motor veil", "grade": 1}
+], "agreements": [
+{"a": "I hailed up twice and got nothing", "b": "No one came."},
+{"a": "the way she was leaning over us", "b": "The ship was hanging out above us with her lights on"},
+{"a": "a small dog inside her fur", "b": "The little dog was passed about for warmth."},
+{"a": "I set them to rowing, doubled up on the oars", "b": "I was given an oar next to a woman with rings on every finger."},
+{"a": "We burned paper, letters and such", "b": "Then he asked for paper."},
+{"a": "I put a boy in the first chair they let down", "b": "the sailor had him go first"},
+{"a": "The women wound him in a steamer rug", "b": "I had one rug left and gave it up"}
+]},
+"D23": {"contradictions": [], "agreements": [
+{"a": "We got up on it but could never right it.", "b": "She was upside down and we stood on the bottom of her."}
+]},
+"D25": {"contradictions": [
+{"a": "I called to them to lower handsomely.", "b": "We were lowered unevenly", "grade": 1}
+], "agreements": []},
+"D27": {"contradictions": [], "agreements": [
+{"a": "she had done boating on lakes", "b": "saying she had rowed on lakes"},
+{"a": "There was no lamp.", "b": "We had no lamp."},
+{"a": "an officer who had a revolver in his hand", "b": "An officer had his pistol out"},
+{"a": "A lad of about fifteen was hiding under a seat among the women's skirts", "b": "There was a boy got in under a thwart among the skirts"},
+{"a": "I struck matches to look at the faces", "b": "He went about with matches looking into faces"},
+{"a": "a woman made them keep on singing, hymns first and then anything", "b": "one woman started hymns and would not let anyone leave off"},
+{"a": "We pulled towards it and found wreckage, deck chairs and a great quantity of cork", "b": "got among chairs and lumps of cork"},
+{"a": "I put my cap over a child's ears.", "b": "A child near me had a man's cap pulled down over its ears."},
+{"a": "Her people were lining the rail in dressing gowns, not speaking.", "b": "Her passengers stood along the rail in their night things and gazed down without a word."}
+]},
+"D29": {"contradictions": [
+{"a": "I took the tiller.", "b": "The quartermaster steered.", "grade": 1}
+], "agreements": [
+{"a": "I had to fill them on the deck with a can", "b": "he did some on the deck with a can"},
+{"a": "mostly women and some children from the lower decks", "b": "It was crowded with women from below"},
+{"a": "A man jumped in as we were going down and landed across a woman's legs", "b": "One fellow jumped from the rail when we were already on the way down and fell across a woman"},
+{"a": "I steered for a light I took to be a ship.", "b": "There was a light low down that he made for"},
+{"a": "A little girl asked me over and over whether her father would come on the next boat.", "b": "There was a small girl who would not stop about her father."},
+{"a": "the water cask had a loose bung and was nearly dry", "b": "We had a tin of biscuit and very little water"},
+{"a": "we bailed with a man's bowler hat", "b": "An old man lent his hat to bail with."},
+{"a": "I saw the Merrow's rockets first", "b": "We saw rockets and knew it was the Merrow."},
+{"a": "My feet were so numb I couldn't feel the bottom boards.", "b": "My feet had been in it for hours and I had no feeling below the knees."},
+{"a": "stood up too quick and nearly went over", "b": "The quartermaster jumped up and nearly had us over."}
+]},
+"D32": {"contradictions": [
+{"a": "The Corinth turned right on end and went straight down.", "b": "I did not see the ship go down, as the lights were out and we were too far off.", "grade": 2},
+{"a": "we took our oars in and lay quiet", "b": "told us to keep on pulling", "grade": 2},
+{"a": "I told the men to pull toward the wreck", "b": "The quartermaster was in charge and was at the tiller all the time.", "grade": 1}
+], "agreements": [
+{"a": "There was one white light on the horizon, which did not move.", "b": "It did not seem to be moving"},
+{"a": "and we pulled toward her.", "b": "and then we pulled for her."},
+{"a": "The women wanted to row to keep warm.", "b": "Some of the women pulled, in the bow and in the stern."},
+{"a": "I would rather not speak about the cries.", "b": "I heard cries, very faint."}
+]},
+"D35": {"contradictions": [], "agreements": [
+{"a": "Lowering was jerky.", "b": "Our boat went down in jerks"},
+{"a": "a great noise of things breaking loose inside her", "b": "a great noise of things sliding inside her"},
+{"a": "Some wanted to go back.", "b": "Some of us said we should go back."},
+{"a": "they let down a canvas sling for the women", "b": "they hoisted me in a canvas sling"}
+]},
+"D38": {"contradictions": [], "agreements": [
+{"a": "I saw a man sitting at a table in his hat, not doing anything.", "b": "A man was sitting quite still inside one."},
+{"a": "Water was pouring from a discharge pipe", "b": "a great gush of water from the side"},
+{"a": "We covered him with the sail.", "b": "I saw the shape under the canvas."},
+{"a": "The steam was blowing off so loud", "b": "The noise on deck from the funnels was dreadful"},
+{"a": "we made fast to one of them", "b": "we were tied to another boat"}
+]},
+"D47": {"contradictions": [
+{"a": "there was a cook and a steward", "b": "the captain ordered the crew out of our boat, every man of them", "grade": 2},
+{"a": "The officer found a bunch of rockets", "b": "The officer had put in a tin of green lights, like rockets", "grade": 1}
+], "agreements": [
+{"a": "There was a steerage man with his wife and children", "b": "A man from the steerage faced me."},
+{"a": "She got to a certain angle and exploded", "b": "I heard an explosion and watched the ship go down."},
+{"a": "He fired some off", "b": "and sent them off at intervals"}
+]},
+"D52": {"contradictions": [
+{"a": "a passenger hauled me over by the collar", "b": "dragged in the sailor by his collar", "grade": 1},
+{"a": "We had water in her to our shins all night", "b": "we stood in water to the knees.", "grade": 1},
+{"a": "one of the proper boats saw us and came alongside", "b": "it was a long while before they came", "grade": 1}
+], "agreements": [
+{"a": "the post sorters dragging wet bags up the stairs", "b": "the postal men were hauling sacks up, soaked through"},
+{"a": "we had to skid it down on oars", "b": "We slid it down on a couple of oars"},
+{"a": "floated her off while we were still cutting the lashings", "b": "We were still cutting at it when the deck went under."},
+{"a": "A man near me talked sensibly for some hours about his allotment", "b": "There was a passenger who went on about his garden"},
+{"a": "I couldn't climb.", "b": "the sailor could not lift his arms and had to be hauled."}
+]},
+"D56": {"contradictions": [], "agreements": [
+{"a": "the officer let the husband come because there was room just then and no woman waiting", "b": "saw no other woman waiting"},
+{"a": "The tiller was missing from its beckets, and I steered with an oar over the stern.", "b": "put an oar out over the stern"},
+{"a": "We went down smoothly", "b": "We went down very evenly."},
+{"a": "The water was so still that I could not judge", "b": "the water was perfectly smooth"},
+{"a": "the lights of the ship showed double", "b": "there seemed to be a second ship underneath"},
+{"a": "her husband sat with her feet inside his waistcoat", "b": "I opened my waistcoat and held them against my shirt"},
+{"a": "was sick repeatedly and apologised each time", "b": "begged our pardon every time"},
+{"a": "an old woman could only suck hers", "b": "An old lady with no teeth that I could see held one in her mouth"},
+{"a": "one of the women said each was a soul going", "b": "A woman said they were souls"},
+{"a": "our people wanted to stand and wave", "b": "several people stood up to wave"},
+{"a": "There was a floe between us", "b": "A great field of ice lay between"},
+{"a": "a canvas bag for hoisting the children", "b": "a sack on a line for the little ones"}
+]},
+"D59": {"contradictions": [], "agreements": [
+{"a": "passing the Morse lamp's messages to a light", "b": "working the lamp at that light"},
+{"a": "a crowd of men were standing back very quietly", "b": "the men stood back and made no fuss"},
+{"a": "One old gentleman gave his wife his watch and then his gloves", "b": "There was an old gent who took off his gloves and handed them to his wife"},
+{"a": "We stuck on the way down against some fitting on the hull", "b": "we fetched up on some projection and hung there"},
+{"a": "Somebody had left the plug out.", "b": "The plug was out."},
+{"a": "a woman stuffed her stocking in the hole", "b": "A woman pulled off her stocking, rammed it in"},
+{"a": "and one of those broke", "b": "an oar snapped"},
+{"a": "He passed it to the women first", "b": "gave the women first go"},
+{"a": "A woman behind me said, \"There,\"", "b": "A woman said one word, \"There,\""},
+{"a": "a child woke up and asked for an egg", "b": "a little one woke and wanted an egg"},
+{"a": "hot coffee with brandy in it", "b": "coffee with something strong in it"}
+]},
+"D60": {"contradictions": [
+{"a": "there was no order of \"Women first\" near our boat", "b": "They called for the women and children first", "grade": 2},
+{"a": "There was some confusion", "b": "there was no panic", "grade": 1}
+], "agreements": [
+{"a": "a woman with her baby was transferred to us from another boat", "b": "we took some people into our boat from another boat"},
+{"a": "He helped me, or rather indicated, and I fell into the boat.", "b": "one of the officers caught me by the shoulder and gave me a push"}
+]}
+}
