@@ -300,33 +300,38 @@ def interval(value):
     return {"value": round(value(BOATS), 3), "low": round(draws[125], 3), "high": round(draws[4874], 3)}
 
 
-def placed():
+def placed(folder):
     """{boat: how many of its two witnesses a reader put in the right boat from memory}"""
-    given = load("recognise")
-    names = {n: c for n, c in codes().items() if n[0] == "R"}
-    return {b: sum(re.sub(r"^(no\.?|boat|collapsible)\s*", "", given[names[f"R{i}_{b}"]]["boat"].strip(), flags=re.I) == b
+    given = {k: v for path in sorted(folder.glob("recognise_*.json")) for k, v in json.loads(path.read_text()).items()}
+    code = codes()
+    return {b: sum(re.sub(r"^(no\.?|boat|collapsible)\s*", "", str(given[code[f"R{i}_{b}"]]["boat"]).strip(), flags=re.I) == b
                    for i in (1, 2)) for b in BOATS}
 
 
-def score():
-    kinds, result = sets(), {}
-
+def matching(folder):
     key, picks, basis = json.loads((DATA / "match_key.json").read_text()), {}, {}
     for group, k in key.items():
-        given = json.loads((DATA / f"match_{group[0]}.json").read_text())[group]
+        given = json.loads((folder / f"match_{group[0]}.json").read_text())[group]
         for i, (boat, right) in enumerate(zip(k["boats"], k["right"]), 1):
             ok = given[str(i)]["pick"].strip().lower() == right
             picks.setdefault(k["kind"], {}).setdefault(boat, []).append(ok)
             basis.setdefault(k["kind"], {}).setdefault(given[str(i)]["basis"], []).append(ok)
-    result["matching"] = {kind: {
+    out = {kind: {
         "accuracy": interval(lambda boats: mean(x for b in boats for x in v[b])),
         "without_B": mean(x for b in BOATS if b != "B" for x in v[b]),
         "by_boat": {b: f"{sum(v[b])}/{len(v[b])}" for b in BOATS},
         "by_basis": {k: f"{sum(x)}/{len(x)}" for k, x in basis[kind].items()}} for kind, v in picks.items()}
-    memory = placed()
-    result["matching"]["real"]["by_boats_placed_from_memory"] = {
+    memory = placed(folder)
+    out["witnesses_placed_from_memory"] = f"{sum(memory.values())}/24"
+    out["real"]["by_witnesses_placed"] = {
         n: f"{sum(map(sum, group))}/{sum(map(len, group))}" for n in (0, 1, 2)
         if (group := [picks["real"][b] for b in BOATS if memory[b] == n])}
+    return out
+
+
+def score():
+    kinds = sets()
+    result = {"matching": {"opus": matching(DATA), "haiku": matching(DATA / "haiku")}}
 
     shown, worth = json.loads((DATA / "candidates.json").read_text()), bits()
     raw, weighted = {}, {}

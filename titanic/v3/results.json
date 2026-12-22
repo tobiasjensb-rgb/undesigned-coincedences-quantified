@@ -1,0 +1,946 @@
+{
+ "matching": {
+  "opus": {
+   "real": {
+    "accuracy": {
+     "value": 1,
+     "low": 1,
+     "high": 1
+    },
+    "without_B": 1,
+    "by_boat": {
+     "1": "6/6",
+     "2": "6/6",
+     "4": "6/6",
+     "5": "6/6",
+     "6": "6/6",
+     "9": "6/6",
+     "10": "6/6",
+     "11": "6/6",
+     "13": "6/6",
+     "14": "6/6",
+     "16": "6/6",
+     "B": "6/6"
+    },
+    "by_basis": {
+     "same": "60/60",
+     "fits": "12/12"
+    },
+    "by_witnesses_placed": {
+     "2": "72/72"
+    }
+   },
+   "separate": {
+    "accuracy": {
+     "value": 0.25,
+     "low": 0.083,
+     "high": 0.458
+    },
+    "without_B": 0.2727272727272727,
+    "by_boat": {
+     "1": "1/2",
+     "2": "0/2",
+     "4": "2/2",
+     "5": "1/2",
+     "6": "0/2",
+     "9": "1/2",
+     "10": "0/2",
+     "11": "1/2",
+     "13": "0/2",
+     "14": "0/2",
+     "16": "0/2",
+     "B": "0/2"
+    },
+    "by_basis": {
+     "same": "4/18",
+     "fits": "2/6"
+    }
+   },
+   "witnesses_placed_from_memory": "24/24"
+  },
+  "haiku": {
+   "real": {
+    "accuracy": {
+     "value": 0.917,
+     "low": 0.833,
+     "high": 0.986
+    },
+    "without_B": 0.9090909090909091,
+    "by_boat": {
+     "1": "5/6",
+     "2": "5/6",
+     "4": "6/6",
+     "5": "6/6",
+     "6": "6/6",
+     "9": "4/6",
+     "10": "6/6",
+     "11": "6/6",
+     "13": "6/6",
+     "14": "6/6",
+     "16": "4/6",
+     "B": "6/6"
+    },
+    "by_basis": {
+     "same": "57/62",
+     "fits": "8/9",
+     "guess": "1/1"
+    },
+    "by_witnesses_placed": {
+     "0": "66/72"
+    }
+   },
+   "separate": {
+    "accuracy": {
+     "value": 0.292,
+     "low": 0.083,
+     "high": 0.5
+    },
+    "without_B": 0.3181818181818182,
+    "by_boat": {
+     "1": "0/2",
+     "2": "2/2",
+     "4": "1/2",
+     "5": "0/2",
+     "6": "0/2",
+     "9": "0/2",
+     "10": "0/2",
+     "11": "0/2",
+     "13": "1/2",
+     "14": "2/2",
+     "16": "1/2",
+     "B": "0/2"
+    },
+    "by_basis": {
+     "same": "5/18",
+     "fits": "2/6"
+    }
+   },
+   "witnesses_placed_from_memory": "0/24"
+  }
+ },
+ "links": {
+  "mean": {
+   "same boat": 0.542,
+   "different boats": 0.125,
+   "separate": 0.083,
+   "informed": 0,
+   "planted": 4.0
+  },
+  "by_boat": {
+   "same boat": [
+    0,
+    1.5,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "different boats": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "separate": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "informed": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "planted": [
+    4.5,
+    5,
+    3,
+    5,
+    3.5,
+    3.5,
+    4,
+    2,
+    5,
+    3,
+    5,
+    4.5
+   ]
+  },
+  "same_boat_higher": {
+   "different boats": {
+    "value": 0.691,
+    "low": 0.507,
+    "high": 0.865
+   },
+   "separate": {
+    "value": 0.712,
+    "low": 0.514,
+    "high": 0.875
+   },
+   "informed": {
+    "value": 0.75,
+    "low": 0.625,
+    "high": 0.875
+   },
+   "planted": {
+    "value": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   }
+  }
+ },
+ "bits": {
+  "mean": {
+   "same boat": 1.074,
+   "different boats": 0.27,
+   "separate": 0.159,
+   "informed": 0,
+   "planted": 12.219
+  },
+  "by_boat": {
+   "same boat": [
+    0,
+    3.6,
+    0,
+    0.63,
+    2.42,
+    0,
+    2.5,
+    0,
+    0,
+    0,
+    0.73,
+    3.0
+   ],
+   "different boats": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2.01,
+    0,
+    0,
+    0,
+    1.23
+   ],
+   "separate": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1.91,
+    0,
+    0
+   ],
+   "informed": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "planted": [
+    16.93,
+    14.35,
+    12.81,
+    12.62,
+    11.73,
+    9.96,
+    8.92,
+    7.32,
+    15.36,
+    9.49,
+    16.33,
+    10.83
+   ]
+  },
+  "same_boat_higher": {
+   "different boats": {
+    "value": 0.681,
+    "low": 0.5,
+    "high": 0.851
+   },
+   "separate": {
+    "value": 0.715,
+    "low": 0.521,
+    "high": 0.875
+   },
+   "informed": {
+    "value": 0.75,
+    "low": 0.625,
+    "high": 0.875
+   },
+   "planted": {
+    "value": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   }
+  }
+ },
+ "answered": {
+  "mean": {
+   "same boat": 0.234,
+   "different boats": 0.068,
+   "separate": 0.047,
+   "informed": 0.406,
+   "planted": 0.49
+  },
+  "by_boat": {
+   "same boat": [
+    0,
+    0.5,
+    0.19,
+    0.19,
+    0.31,
+    0.12,
+    0.25,
+    0.19,
+    0.12,
+    0.25,
+    0.44,
+    0.25
+   ],
+   "different boats": [
+    0.06,
+    0.06,
+    0,
+    0.06,
+    0.06,
+    0,
+    0.25,
+    0.19,
+    0,
+    0.06,
+    0,
+    0.06
+   ],
+   "separate": [
+    0.25,
+    0.06,
+    0,
+    0,
+    0,
+    0.06,
+    0.12,
+    0,
+    0,
+    0.06,
+    0,
+    0
+   ],
+   "informed": [
+    0.38,
+    0.38,
+    0.56,
+    0.38,
+    0.31,
+    0.31,
+    0.38,
+    0.38,
+    0.44,
+    0.38,
+    0.5,
+    0.5
+   ],
+   "planted": [
+    0.31,
+    0.69,
+    0.25,
+    0.56,
+    0.31,
+    0.56,
+    0.5,
+    0.44,
+    0.69,
+    0.62,
+    0.5,
+    0.44
+   ]
+  },
+  "same_boat_lower": {
+   "different boats": {
+    "value": 0.139,
+    "low": 0.0,
+    "high": 0.312
+   },
+   "separate": {
+    "value": 0.111,
+    "low": 0.0,
+    "high": 0.333
+   },
+   "informed": {
+    "value": 0.865,
+    "low": 0.681,
+    "high": 1.0
+   },
+   "planted": {
+    "value": 0.906,
+    "low": 0.802,
+    "high": 0.99
+   }
+  }
+ },
+ "judging": {
+  "placebo_rate": 0.013157894736842105,
+  "candidate_rate": 0.32059800664451826,
+  "candidates": 301,
+  "placebos": 76,
+  "judges_agree": 0.9368770764119602
+ },
+ "contradictions": {
+  "same boat": 0.8333333333333334,
+  "different boats": 0,
+  "separate": 0.16666666666666666,
+  "informed": 0,
+  "planted": 0
+ },
+ "broken_links": {
+  "broken": "1/7",
+  "original": "5/7"
+ },
+ "links_kept": [
+  {
+   "type": "planted",
+   "boat": "13",
+   "bits": 3.2,
+   "a": "My loaves got soaked and floated about our legs.",
+   "b": "Something soft kept bumping my shins in the dark.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "10",
+   "bits": 1.8,
+   "a": "My wet trousers froze to the thwart",
+   "b": "He was on his knees in the water a good while, feeling about for the parts of the rudder.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "16",
+   "bits": 2.9,
+   "a": "We burned a straw hat and a newspaper to show where we were.",
+   "b": "I stuffed a newspaper down my waistcoat against the cold, and it was a great help until it was wanted.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "4",
+   "bits": 3.4,
+   "a": "A man in the bow said we would be swamped.",
+   "b": "a man in the bow who had been in a ship's boat once before, off some coast in the East, when people in the water had turned her over",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "16",
+   "bits": 4.2,
+   "a": "We lost an oar because the man who had it went to sleep",
+   "b": "We had a baker rowing who had been at his ovens since the night before.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "9",
+   "bits": 2.4,
+   "a": "There was a rush of men at one time.",
+   "b": "somebody ran along my deck calling out that there was a boat going away half empty just above. A great many men went up the stairs past me.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "2",
+   "bits": 2.4,
+   "a": "She hung a good two feet off the rail",
+   "b": "I remember that a pencil I had left on the desk had rolled off on to the floor by itself",
+   "judges": 2
+  },
+  {
+   "type": "same boat",
+   "boat": "5",
+   "bits": 0.6,
+   "a": "there were so many people around me I could not get near it",
+   "b": "The next moment he was sitting beside her in the bottom of the boat.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "10",
+   "bits": 1.9,
+   "a": "we had been lying quite near an iceberg all that time without knowing it",
+   "b": "Every now and then there came a breath of air from one quarter, much colder than the rest, as if somebody had opened the door of the meat store. The lady beside me asked to change places on account of it. We did not know what to make of it.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "9",
+   "bits": 4.7,
+   "a": "I never saw a dirtier ship or a better one",
+   "b": "The Merrow had just coaled and there was black on everything.",
+   "judges": 1
+  },
+  {
+   "type": "planted",
+   "boat": "6",
+   "bits": 4.7,
+   "a": "The boy asked whether the ship would be mended.",
+   "b": "the ship's carpenter had glued the funnel on again for him by dinner time",
+   "judges": 2
+  },
+  {
+   "type": "same boat",
+   "boat": "2",
+   "bits": 1.2,
+   "a": "there was a cook and a steward. There was a steerage man with his wife and children, all one family. The rest were women and children.",
+   "b": "Only one man understood my orders",
+   "judges": 1
+  },
+  {
+   "type": "planted",
+   "boat": "9",
+   "bits": 2.1,
+   "a": "Ladies gave them shawls.",
+   "b": "A fireman put a lady's shawl round me",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "13",
+   "bits": 2.7,
+   "a": "I tied it up with a napkin, as I still had one in my pocket.",
+   "b": "The girl in front of me had a white cloth round her head.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "13",
+   "bits": 2.4,
+   "a": "the sides would not pull up and one of the iron stays was bent",
+   "b": "she had got away from them and landed on her edge",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "2",
+   "bits": 3.1,
+   "a": "One lost her shoe between and wanted me to fetch it.",
+   "b": "The lady next to me sat on one foot all night and would not say why until I noticed her stocking.",
+   "judges": 2
+  },
+  {
+   "type": "separate",
+   "boat": "14",
+   "bits": 1.9,
+   "a": "When we got down there the door was shut and nobody was at it.",
+   "b": "Then an officer came along and told all the stewards there to go up to the boats.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "5",
+   "bits": 3.7,
+   "a": "she was too sick to take it back",
+   "b": "One young woman had not left her bunk since we sailed and had kept nothing down.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "10",
+   "bits": 1.5,
+   "a": "somebody called up that there was nobody in her who knew how to unship the blocks",
+   "b": "There was a sailor with us then, but the officer sent him off to find a lamp, and he had not come back when they began to lower.",
+   "judges": 2
+  },
+  {
+   "type": "different boats",
+   "boat": "B",
+   "bits": 2.5,
+   "a": "Is there any passenger who has a knife?",
+   "b": "Part of the way down we began to tip, on account of a painter, and somebody cut that line.",
+   "judges": 1
+  },
+  {
+   "type": "planted",
+   "boat": "6",
+   "bits": 2.4,
+   "a": "We had a lamp, but no oil in it.",
+   "b": "the lamp room was forward and under water, and that the oil had come up on the top of it",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "2",
+   "bits": 2.7,
+   "a": "A stout woman with a foreign way of speaking",
+   "b": "whose people, as far as I could make out, worked barges on some river",
+   "judges": 1
+  },
+  {
+   "type": "planted",
+   "boat": "10",
+   "bits": 3.7,
+   "a": "the cook began a hymn",
+   "b": "He was a Welshman, an elderly man",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "1",
+   "bits": 2.2,
+   "a": "There was no lamp in our boat.",
+   "b": "A seaman climbed in and took the lantern out of her",
+   "judges": 1
+  },
+  {
+   "type": "planted",
+   "boat": "B",
+   "bits": 1.6,
+   "a": "The officer called out for any more women, and there were none near who would come.",
+   "b": "The ladies had mostly gone indoors, because nobody could bear the noise of the steam, and the deck was nearly bare at that spot.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "2",
+   "bits": 4.2,
+   "a": "A stout woman with a foreign way of speaking did more bailing than any of the men",
+   "b": "Across from me was a stout woman whose people, as far as I could make out, worked barges on some river, and she had been born on one.",
+   "judges": 1
+  },
+  {
+   "type": "planted",
+   "boat": "2",
+   "bits": 2.7,
+   "a": "We bailed with a gentleman's hard hat and a biscuit tin.",
+   "b": "by the time we were full there was only paper in it",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "13",
+   "bits": 2.4,
+   "a": "The canvas was torn and the water came in slowly.",
+   "b": "She was dragged across a ringbolt after that.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "6",
+   "bits": 2.3,
+   "a": "A big man tried to get in with them, and the officer put a hand on his chest and he went away without a word.",
+   "b": "A tall, stout young man had carried his mother up from below in his arms, as she was lame.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "14",
+   "bits": 3.2,
+   "a": "A lad of the crew had filled the bows with somebody's hatboxes, and I put them overboard.",
+   "b": "I said any of them.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "9",
+   "bits": 3.1,
+   "a": "a heavy man who took all of us to get over the side",
+   "b": "He had a lifebelt on over two overcoats, and the wool had drunk up the water like a sponge.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "5",
+   "bits": 2.1,
+   "a": "We covered his face with a towel.",
+   "b": "I gave him one of my towels for his neck.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "5",
+   "bits": 1.7,
+   "a": "said he was comfortable and only wanted to sleep. We rubbed his arms and scolded him, but he died before it was light.",
+   "b": "He gave up the oar after a time and I did not think much of it then",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "B",
+   "bits": 3.4,
+   "a": "A lady had brought a hot-water bottle",
+   "b": "A lady near me had been in bed with a chill since we left port, and her stewardess had sent her up with everything warm that could be found.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "1",
+   "bits": 3.7,
+   "a": "A lady had an electric torch, but it gave out after a while.",
+   "b": "She came up again later without the case, and the torch was still alight.",
+   "judges": 2
+  },
+  {
+   "type": "same boat",
+   "boat": "16",
+   "bits": 0.7,
+   "a": "After we got clear a fireman was found in the boat. I do not know how he came there.",
+   "b": "When she was full the officer called for men to man her. Several got in",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "B",
+   "bits": 1.5,
+   "a": "I proposed that we go back, but I did not press it",
+   "b": "a man said that the steamer would see to all that, and I heard my own words in it",
+   "judges": 1
+  },
+  {
+   "type": "planted",
+   "boat": "1",
+   "bits": 3.7,
+   "a": "An old gentleman kept asking me whether the noise was cheering.",
+   "b": "He had left his ear trumpet in his cabin, and one had to speak right against his head.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "13",
+   "bits": 4.7,
+   "a": "a rope's end came down on top of us and struck a girl on the head",
+   "b": "We were hardly unhooked when they were hauling away, and somebody let an end run.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "5",
+   "bits": 3.4,
+   "a": "One had a baby tied up in a tablecloth.",
+   "b": "I broke open the linen locker by the dining room and gave out whatever was dry",
+   "judges": 2
+  },
+  {
+   "type": "same boat",
+   "boat": "B",
+   "bits": 3.0,
+   "a": "A man loosening a boat from the deck above called out, \"Is there any passenger who has a knife?\"",
+   "b": "There was a collapsible boat up there by the forward funnel. I helped some sailors push it over on to the boat deck.",
+   "judges": 2
+  },
+  {
+   "type": "same boat",
+   "boat": "10",
+   "bits": 2.5,
+   "a": "I was told afterwards there were some Japanese in our boat. I never saw them.",
+   "b": "took our seamen away. After that some women in the forward end told me there were men down in the bottom of the boat.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "2",
+   "bits": 2.7,
+   "a": "He was in his shirt and he could not speak.",
+   "b": "I found out on the Merrow that he was one of the pastry cooks, a foreigner, and had come straight up from the ovens. He had hardly a word of English",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "B",
+   "bits": 2.7,
+   "a": "We tilted so much at one point",
+   "b": "There was a cook on one of the ropes and a proper seaman on the other",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "16",
+   "bits": 2.1,
+   "a": "who had hidden there before we loaded",
+   "b": "There was a scullery boy on the stairs, crying. The cooks had told him that he was signed on as a man and must take his chance with the men. I said he was not very big and ought to be able to find himself a corner somewhere.",
+   "judges": 1
+  },
+  {
+   "type": "planted",
+   "boat": "B",
+   "bits": 2.4,
+   "a": "could not make the pin work that released us",
+   "b": "It was thick on everything, even the ironwork",
+   "judges": 2
+  },
+  {
+   "type": "same boat",
+   "boat": "6",
+   "bits": 2.4,
+   "a": "There was a boy with a broken arm. I do not know how he got in the boat at all.",
+   "b": "After we got away a stowaway appeared, from underneath.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "16",
+   "bits": 2.9,
+   "a": "We burned a straw hat and a newspaper to show where we were.",
+   "b": "He had bought his straw hat ready and had it tied on with string over a muffler.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "16",
+   "bits": 2.9,
+   "a": "As we came level with one of the lower decks a man jumped from the rail.",
+   "b": "called up to the rail of the lower deck the whole time that we were being lowered. She called the same word over and over. After we had passed that deck she did not call any more.",
+   "judges": 2
+  },
+  {
+   "type": "different boats",
+   "boat": "11",
+   "bits": 2.0,
+   "a": "I believe a quartermaster was in command.",
+   "b": "I do not know who it was.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "14",
+   "bits": 3.9,
+   "a": "A lady held the sheet for me and did it very well.",
+   "b": "She and her brothers raced a small yacht every summer",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "1",
+   "bits": 3.7,
+   "a": "My hand had stiffened on the tiller, and a sailor had to open my fingers.",
+   "b": "I saw that the man steering had nothing on his hands and passed him my gloves, but he sent them on to a fireman.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "16",
+   "bits": 4.7,
+   "a": "it turned out to be a feather bed",
+   "b": "There was an old woman with a great bundle for a granddaughter who was to be married",
+   "judges": 1
+  },
+  {
+   "type": "planted",
+   "boat": "4",
+   "bits": 4.7,
+   "a": "A husband was standing at the rail passing down a rug, then a bag, then a pair of gloves",
+   "b": "She had a pair of gloves in the boat that were a man's and much too large.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "14",
+   "bits": 2.4,
+   "a": "the door was shut and nobody was at it",
+   "b": "There was water on the stairs at the forward end, and a petty officer had us shut everything on that landing that would shut, and screw it up tight.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "5",
+   "bits": 1.7,
+   "a": "he died before it was light",
+   "b": "He told me that he had been up to his waist below, shutting things off, and had come straight on deck. His clothes were stiff when I touched his sleeve.",
+   "judges": 2
+  },
+  {
+   "type": "same boat",
+   "boat": "2",
+   "bits": 3.0,
+   "a": "The officer found a bunch of rockets, which had been put in by mistake for a box of biscuits.",
+   "b": "I had told a man to put a box of green lights in her, for anybody that would happen to find them.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "4",
+   "bits": 4.7,
+   "a": "In one the bed was turned down and a dressing gown was laid out on it.",
+   "b": "one gentleman who always stayed late at cards, and I had put his things out and left his light on for him",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "11",
+   "bits": 3.1,
+   "a": "a lady was put in who thought that her little girl was in front of her with the nurse",
+   "b": "an officer at the top was sending them out by two doors, so many this way and so many that, to share them among the boats",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "1",
+   "bits": 4.7,
+   "a": "I found it under a coil of rope",
+   "b": "Another man threw in a coil of rope to clear the deck.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "11",
+   "bits": 4.2,
+   "a": "she held it on her lap and did not put it round her",
+   "b": "In the night the lady asked me whether a blanket would keep its warmth if it was folded up small.",
+   "judges": 2
+  },
+  {
+   "type": "planted",
+   "boat": "6",
+   "bits": 4.7,
+   "a": "There was a bride, or so I was told, with her hair down",
+   "b": "There was a girl opposite who had only been married that week. Her husband had sent her up as she was, and gone back to the cabin for her clothes.",
+   "judges": 1
+  }
+ ]
+}

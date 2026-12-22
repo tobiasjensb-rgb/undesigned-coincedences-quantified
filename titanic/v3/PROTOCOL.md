@@ -53,3 +53,8 @@ where at most one was placed.
 The Opus reader placed all 24 real witnesses in the right boat from memory, so the matching result (72 of 72) says
 nothing about coincidences. Two follow-ups, planned with that result known: the same matching and recognition tasks for
 Haiku, a smaller model that may remember less, and a script that matches on shared uncommon words and has no memory.
+
+## Added after the "too neat" result was known
+
+Opus recognised the real witnesses, so it may have answered their questions from memory too. Haiku, which placed none of
+them, repeats the answers step on the same loose ends. The same pass mark applies.
