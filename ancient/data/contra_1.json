@@ -1,0 +1,1137 @@
+{
+ "P19": {
+  "contradictions": [
+   {
+    "a": "the feelings of the father bursting forth occasionally during the office of superintending the public execution",
+    "b": "nor allowed the least glance of pity to soften and smooth his aspect of rigor and austerity",
+    "grade": 2
+   },
+   {
+    "a": "the consul's sons attracted the eyes of all the spectators from the rest of the criminals",
+    "b": "then departed, committing the rest to the judgment of his colleague",
+    "grade": 2
+   },
+   {
+    "a": "attracted the eyes of all the spectators",
+    "b": "too tragical a scene for others to look at",
+    "grade": 1
+   },
+   {
+    "a": "Young men of the highest quality stood tied to a stake",
+    "b": "bound their hands behind them",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "strip them naked, beat them with rods, and strike off their heads",
+    "b": "scourged their bodies with their rods"
+   },
+   {
+    "a": "strike off their heads",
+    "b": "cut off their heads with an axe"
+   },
+   {
+    "a": "the lictors, being despatched to inflict punishment",
+    "b": "he turned himself to the lictors, and cried, \"What remains is your duty.\""
+   },
+   {
+    "a": "him who should have been removed as a spectator, fortune assigned as the person to exact the punishment",
+    "b": "sternly watched his children suffer"
+   }
+  ]
+ },
+ "P47": {
+  "contradictions": [
+   {
+    "a": "poured it over his head",
+    "b": "anointed Jesus’ feet and wiped his feet with her hair",
+    "grade": 2
+   },
+   {
+    "a": "in the house of Simon the leper",
+    "b": "where Lazarus was, who had been dead, whom he raised from the dead. So they made him a supper there. Martha served",
+    "grade": 1
+   },
+   {
+    "a": "there were some who were indignant among themselves",
+    "b": "Then Judas Iscariot, Simon’s son, one of his disciples, who would betray him, said",
+    "grade": 1
+   },
+   {
+    "a": "She has anointed my body beforehand for the burying",
+    "b": "She has kept this for the day of my burial",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "While he was at Bethany",
+    "b": "Jesus came to Bethany"
+   },
+   {
+    "a": "ointment of pure nard—very costly",
+    "b": "ointment of pure nard, very precious"
+   },
+   {
+    "a": "sold for more than three hundred denarii and given to the poor",
+    "b": "sold for three hundred denarii and given to the poor"
+   },
+   {
+    "a": "Leave her alone",
+    "b": "Leave her alone"
+   },
+   {
+    "a": "For you always have the poor with you",
+    "b": "For you always have the poor with you, but you don’t always have me"
+   },
+   {
+    "a": "beforehand for the burying",
+    "b": "for the day of my burial"
+   }
+  ]
+ },
+ "P46": {
+  "contradictions": [
+   {
+    "a": "A great number were carried off at hap-hazard",
+    "b": "They say there were but thirty taken",
+    "grade": 1
+   },
+   {
+    "a": "purposely prepares games in honour of Neptunus Equestris",
+    "b": "he gave it out as if he had found an altar of a certain god hid under ground",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "games in honour of Neptunus Equestris; he calls them Consualia",
+    "b": "the god they called Consus, either the god of counsel (for they still call a consultation consilium and their chief magistrates consules, namely, counselors), or else the equestrian Neptune"
+   },
+   {
+    "a": "orders the spectacle to be proclaimed among their neighbours",
+    "b": "Romulus, by proclamation, appointed a day for a splendid sacrifice, and for public games and shows"
+   },
+   {
+    "a": "upon a signal given the Roman youth ran different ways to carry off the virgins by force",
+    "b": "when the sign was given, drawing their swords and falling on with a great shout, they ravished away the daughters of the Sabines"
+   }
+  ]
+ },
+ "P44": {
+  "contradictions": [
+   {
+    "a": "he had made seven passages from his house, of which some were concealed",
+    "b": "all undiscernible from without",
+    "grade": 2
+   },
+   {
+    "a": "endeavoured to escape through a back door",
+    "b": "he attempted to make his escape through these mines",
+    "grade": 1
+   },
+   {
+    "a": "on being told that some of the king's soldiers were in the porch",
+    "b": "As soon, therefore, as he heard what Titus had ordered",
+    "grade": 1
+   },
+   {
+    "a": "he drank off the contents of the cup",
+    "b": "he commanded his servant to set his knee against his back, and not to cease twisting and pulling it, till he had completely strangled him",
+    "grade": 1
+   },
+   {
+    "a": "he called for poison, which he had long kept in readiness",
+    "b": "he drank bull's blood",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "he had made seven passages from his house",
+    "b": "ordered seven underground passages to be dug from his house"
+   },
+   {
+    "a": "placed little confidence in the faith of kings. Besides, he had experienced the fickle temper of Prusias",
+    "b": "a distrust of the easiness and cowardice of Prusias"
+   },
+   {
+    "a": "every avenue round to be blocked up by the guards",
+    "b": "finding them beset with the king's guards"
+   },
+   {
+    "a": "poison, which he had long kept in readiness",
+    "b": "he had poison in readiness"
+   },
+   {
+    "a": "Let us release the Romans from their long anxiety, since they think it too long to wait for the death of an old man",
+    "b": "the Romans of their continual dread and care, who think it long and tedious to await the death of a hated old man"
+   },
+   {
+    "a": "Flamininus will gain no very great or memorable victory",
+    "b": "Titus will not bear away a glorious victory"
+   },
+   {
+    "a": "Their fathers gave warning to Pyrrhus, their armed foe, then heading an army against them in Italy, to beware of poison",
+    "b": "those ancestors who sent to caution Pyrrhus, an enemy, and a conqueror too, against the poison prepared for him by traitors"
+   }
+  ]
+ },
+ "P32": {
+  "contradictions": [
+   {
+    "a": "turn your resentment against us; we are the cause of war",
+    "b": "have we injured or offended you, as to deserve such sufferings, past and present?",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "with hair dishevelled",
+    "b": "their hair loose about their ears"
+   },
+   {
+    "a": "imploring their fathers on the one side, their husbands on the other",
+    "b": "calling, now upon the Sabines, now upon the Romans"
+   },
+   {
+    "a": "as fathers-in-law and sons-in-law they would not contaminate each other",
+    "b": "those to whom we have made you fathers-in-law and grandsires"
+   },
+   {
+    "a": "The circumstance affects both the multitude and the leaders",
+    "b": "The sight of the women carried sorrow and commiseration upon both sides into the hearts of all"
+   },
+   {
+    "a": "the leaders come forward in order to concert a treaty",
+    "b": "a truce was made, and the chief officers came to a parley"
+   }
+  ]
+ },
+ "P11": {
+  "contradictions": [
+   {
+    "a": "Eight more quinqueremes joined together in pairs",
+    "b": "the engine that Marcellus brought upon the bridge of ships, which was called Sambuca",
+    "grade": 1
+   },
+   {
+    "a": "even if it fell back in an erect position it took in a great quantity of water",
+    "b": "they plunged them to the bottom of the sea",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "he placed upon their sterns, raising up their prows",
+    "b": "when they had drawn them up by the prow, and set them on end upon the poop"
+   },
+   {
+    "a": "throwing upon them an iron grapple",
+    "b": "lifted up into the air by an iron hand or beak like a crane's beak"
+   },
+   {
+    "a": "a tolleno which projected from the wall, and overhung them",
+    "b": "huge poles thrust out from the walls over the ships"
+   },
+   {
+    "a": "he discharged stones of immense weight",
+    "b": "there was discharged a piece of a rock of ten talents' weight"
+   }
+  ]
+ },
+ "P48": {
+  "contradictions": [
+   {
+    "a": "they were very amazed among themselves, and marveled; for they hadn’t understood about the loaves, but their hearts were hardened",
+    "b": "worshiped him, saying, “You are truly the Son of God!”",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "he made his disciples get into the boat and go ahead to the other side",
+    "b": "Jesus made the disciples get into the boat and go ahead of him to the other side"
+   },
+   {
+    "a": "he went up the mountain to pray",
+    "b": "he went up into the mountain by himself to pray"
+   },
+   {
+    "a": "the wind was contrary to them",
+    "b": "the wind was contrary"
+   },
+   {
+    "a": "about the fourth watch of the night he came to them, walking on the sea",
+    "b": "In the fourth watch of the night, Jesus came to them, walking on the sea"
+   },
+   {
+    "a": "supposed that it was a ghost, and cried out",
+    "b": "“It’s a ghost!” and they cried out for fear"
+   },
+   {
+    "a": "“Cheer up! It is I! Don’t be afraid.”",
+    "b": "“Cheer up! It is I! Don’t be afraid.”"
+   },
+   {
+    "a": "He got into the boat with them; and the wind ceased",
+    "b": "When they got up into the boat, the wind ceased"
+   },
+   {
+    "a": "they came to land at Gennesaret",
+    "b": "they came to the land of Gennesaret"
+   }
+  ]
+ },
+ "P36": {
+  "contradictions": [
+   {
+    "a": "before the rooster crows twice, you will deny me three times",
+    "b": "the rooster won’t crow until you have denied me three times",
+    "grade": 2
+   },
+   {
+    "a": "It is one of the twelve, he who dips with me in the dish",
+    "b": "It is he to whom I will give this piece of bread when I have dipped it",
+    "grade": 1
+   },
+   {
+    "a": "to ask him one by one, “Surely not I?”",
+    "b": "The disciples looked at one another, perplexed about whom he spoke",
+    "grade": 1
+   },
+   {
+    "a": "they went out to the Mount of Olives. Jesus said to them, “All of you will be made to stumble because of me tonight",
+    "b": "When he had gone out, Jesus said, “Now the Son of Man has been glorified",
+    "grade": 1
+   },
+   {
+    "a": "Although all will be offended, yet I will not",
+    "b": "Lord, why can’t I follow you now? I will lay down my life for you",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "Most certainly I tell you, one of you will betray me",
+    "b": "Most certainly I tell you that one of you will betray me"
+   },
+   {
+    "a": "he who dips with me in the dish",
+    "b": "when I have dipped it"
+   },
+   {
+    "a": "you will deny me three times",
+    "b": "until you have denied me three times"
+   },
+   {
+    "a": "before the rooster crows",
+    "b": "the rooster won’t crow"
+   },
+   {
+    "a": "If I must die with you, I will not deny you",
+    "b": "I will lay down my life for you"
+   }
+  ]
+ },
+ "P30": {
+  "contradictions": [
+   {
+    "a": "They arrived before them and came together to him. Jesus came out, saw a great multitude",
+    "b": "Jesus therefore, lifting up his eyes and seeing that a great multitude was coming to him",
+    "grade": 2
+   },
+   {
+    "a": "When it was late in the day, his disciples came to him and said, “This place is deserted, and it is late in the day. Send them away",
+    "b": "said to Philip, “Where are we to buy bread, that these may eat?”",
+    "grade": 1
+   },
+   {
+    "a": "Shall we go and buy two hundred denarii worth of bread and give them something to eat?",
+    "b": "Two hundred denarii worth of bread is not sufficient for them",
+    "grade": 1
+   },
+   {
+    "a": "“How many loaves do you have? Go see.” When they knew, they said, “Five, and two fish.”",
+    "b": "There is a boy here who has five barley loaves and two fish",
+    "grade": 1
+   },
+   {
+    "a": "twelve baskets full of broken pieces and also of the fish",
+    "b": "twelve baskets with broken pieces from the five barley loaves",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "two hundred denarii worth of bread",
+    "b": "Two hundred denarii worth of bread"
+   },
+   {
+    "a": "Five, and two fish",
+    "b": "five barley loaves and two fish"
+   },
+   {
+    "a": "sit down in groups on the green grass",
+    "b": "Now there was much grass in that place"
+   },
+   {
+    "a": "he gave to his disciples to set before them",
+    "b": "he distributed to the disciples, and the disciples to those who were sitting down"
+   },
+   {
+    "a": "They all ate and were filled",
+    "b": "When they were filled"
+   },
+   {
+    "a": "They took up twelve baskets full of broken pieces",
+    "b": "filled twelve baskets with broken pieces"
+   },
+   {
+    "a": "Those who ate the loaves were five thousand men",
+    "b": "the men sat down, in number about five thousand"
+   }
+  ]
+ },
+ "P07": {
+  "contradictions": [
+   {
+    "a": "‘My house will be called a house of prayer for all the nations’? But you have made it a den of robbers!",
+    "b": "Take these things out of here! Don’t make my Father’s house a marketplace!",
+    "grade": 1
+   },
+   {
+    "a": "overthrew the money changers’ tables and the seats of those who sold the doves",
+    "b": "To those who sold the doves, he said, “Take these things out of here!",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "overthrew the money changers’ tables",
+    "b": "he poured out the changers’ money and overthrew their tables"
+   },
+   {
+    "a": "those who sold the doves",
+    "b": "those who sold the doves"
+   },
+   {
+    "a": "began to throw out those who sold and those who bought in the temple",
+    "b": "drove all out of the temple"
+   }
+  ]
+ },
+ "P08": {
+  "contradictions": [
+   {
+    "a": "Entering into the tomb, they saw a young man sitting on the right side",
+    "b": "rolled away the stone from the door and sat on it",
+    "grade": 2
+   },
+   {
+    "a": "They said nothing to anyone; for they were afraid",
+    "b": "ran to bring his disciples word",
+    "grade": 2
+   },
+   {
+    "a": "Looking up, they saw that the stone was rolled back",
+    "b": "there was a great earthquake, for an angel of the Lord descended from the sky and came and rolled away the stone",
+    "grade": 1
+   },
+   {
+    "a": "a young man sitting on the right side, dressed in a white robe",
+    "b": "His appearance was like lightning, and his clothing white as snow",
+    "grade": 1
+   },
+   {
+    "a": "Mary Magdalene, and Mary the mother of James, and Salome",
+    "b": "Mary Magdalene and the other Mary came",
+    "grade": 1
+   },
+   {
+    "a": "bought spices, that they might come and anoint him",
+    "b": "came to see the tomb",
+    "grade": 1
+   },
+   {
+    "a": "they came to the tomb when the sun had risen",
+    "b": "as it began to dawn on the first day of the week",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "dressed in a white robe",
+    "b": "his clothing white as snow"
+   },
+   {
+    "a": "You seek Jesus, the Nazarene, who has been crucified",
+    "b": "I know that you seek Jesus, who has been crucified"
+   },
+   {
+    "a": "He has risen! He is not here. See the place where they laid him!",
+    "b": "He is not here, for he has risen, just like he said. Come, see the place where the Lord was lying"
+   },
+   {
+    "a": "go, tell his disciples and Peter, ‘He goes before you into Galilee. There you will see him",
+    "b": "he goes before you into Galilee; there you will see him"
+   },
+   {
+    "a": "the stone was rolled back",
+    "b": "rolled away the stone from the door"
+   },
+   {
+    "a": "fled from the tomb, for trembling and astonishment had come on them",
+    "b": "They departed quickly from the tomb with fear"
+   }
+  ]
+ },
+ "P26": {
+  "contradictions": [
+   {
+    "a": "They brought the young donkey to Jesus and threw their garments on it, and Jesus sat on it",
+    "b": "Jesus, having found a young donkey, sat on it",
+    "grade": 1
+   },
+   {
+    "a": "Many spread their garments on the way, and others were cutting down branches from the trees and spreading them on the road",
+    "b": "they took the branches of the palm trees and went out to meet him",
+    "grade": 1
+   },
+   {
+    "a": "Those who went in front and those who followed cried out",
+    "b": "went out to meet him, and cried out",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "Jesus sat on it",
+    "b": "a young donkey, sat on it"
+   },
+   {
+    "a": "Hosanna! Blessed is he who comes in the name of the Lord!",
+    "b": "Hosanna! Blessed is he who comes in the name of the Lord"
+   },
+   {
+    "a": "branches from the trees",
+    "b": "the branches of the palm trees"
+   }
+  ]
+ },
+ "P12": {
+  "contradictions": [
+   {
+    "a": "Before the rooster crows twice, you will deny me three times",
+    "b": "Before the rooster crows, you will deny me three times",
+    "grade": 2
+   },
+   {
+    "a": "The maid saw him and began again to tell those who stood by",
+    "b": "someone else saw him and said to those who were there",
+    "grade": 2
+   },
+   {
+    "a": "He went out on the porch, and the rooster crowed",
+    "b": "“I don’t know the man!” Immediately the rooster crowed",
+    "grade": 1
+   },
+   {
+    "a": "Jesus said, “I am.",
+    "b": "Jesus said to him, “You have said so.",
+    "grade": 1
+   },
+   {
+    "a": "I will destroy this temple that is made with hands, and in three days I will build another made without hands",
+    "b": "I am able to destroy the temple of God, and to build it in three days",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "Peter had followed him from a distance",
+    "b": "Peter followed him from a distance"
+   },
+   {
+    "a": "He was sitting with the officers",
+    "b": "sat with the officers"
+   },
+   {
+    "a": "I will destroy this temple that is made with hands, and in three days",
+    "b": "destroy the temple of God, and to build it in three days"
+   },
+   {
+    "a": "Have you no answer? What is it which these testify against you?",
+    "b": "Have you no answer? What is this that these testify against you?"
+   },
+   {
+    "a": "You will see the Son of Man sitting at the right hand of Power, and coming with the clouds of the sky",
+    "b": "you will see the Son of Man sitting at the right hand of Power, and coming on the clouds of the sky"
+   },
+   {
+    "a": "The high priest tore his clothes",
+    "b": "the high priest tore his clothing"
+   },
+   {
+    "a": "Some began to spit on him, and to cover his face, and to beat him with fists, and to tell him, “Prophesy!”",
+    "b": "they spat in his face and beat him with their fists, and some slapped him, saying, “Prophesy to us, you Christ!"
+   },
+   {
+    "a": "one of the maids of the high priest came",
+    "b": "a maid came to him"
+   },
+   {
+    "a": "He went out on the porch",
+    "b": "he had gone out onto the porch"
+   },
+   {
+    "a": "your speech shows it",
+    "b": "your speech makes you known"
+   },
+   {
+    "a": "he began to curse and to swear",
+    "b": "he began to curse and to swear"
+   },
+   {
+    "a": "Peter remembered the words that Jesus said to him",
+    "b": "Peter remembered the word which Jesus had said to him"
+   },
+   {
+    "a": "he wept",
+    "b": "wept bitterly"
+   }
+  ]
+ },
+ "P14": {
+  "contradictions": [
+   {
+    "a": "the bearers supposed that the infants could be drowned in water however still",
+    "b": "commanded a servant to take and cast away; this man",
+    "grade": 2
+   },
+   {
+    "a": "they expose the boys in the nearest land-flood",
+    "b": "dropping the children near the bank, went away",
+    "grade": 2
+   },
+   {
+    "a": "the Tiber having overflowed its banks in stagnant pools, did not admit of any access to the regular bed of the river",
+    "b": "seeing the waters much swollen and coming violently down, was afraid to go nearer",
+    "grade": 1
+   },
+   {
+    "a": "when the water, subsiding, had left the floating trough, in which the children had been exposed, on dry ground",
+    "b": "the flood at last bore up the trough, and, gently wafting it, landed them on a smooth piece of ground",
+    "grade": 1
+   },
+   {
+    "a": "It is said his name was Faustulus; and that they were carried by him to his homestead",
+    "b": "this man some call Faustulus",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "declares Mars to be the father of her illegitimate offspring",
+    "b": "what the mother of the children said, that their father was the god Mars"
+   },
+   {
+    "a": "the floating trough, in which the children had been exposed",
+    "b": "He put the children, however, in a small trough"
+   },
+   {
+    "a": "where now stands the ficus Ruminalis (they say that it was called Romularis)",
+    "b": "Near this place grew a wild fig-tree, which they called Ruminalis, either from Romulus"
+   },
+   {
+    "a": "the Tiber having overflowed its banks",
+    "b": "The river overflowing"
+   },
+   {
+    "a": "she held down her dugs to them",
+    "b": "a she- wolf nursed them"
+   },
+   {
+    "a": "they were carried by him to his homestead to be nursed",
+    "b": "others say Faustulus was the man who brought them up"
+   }
+  ]
+ },
+ "P39": {
+  "contradictions": [
+   {
+    "a": "when they saw both the consuls wounded, and Marcellus transfixed with a lance and falling lifeless from his horse, then they too, and but a very few survived, betook themselves to flight, together with Crispinus the consul",
+    "b": "till Crispinus, struck with two darts, turned his horse to fly away; and Marcellus's side was run through",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "gave a signal to the Numidians to rise",
+    "b": "Upon signs received from him, the men that were placed in ambush"
+   },
+   {
+    "a": "they all sprang up from every side",
+    "b": "all starting up in an instant, and encompassing him from all sides"
+   },
+   {
+    "a": "a retreat, commenced by the Tuscans",
+    "b": "the Etruscans fled in the very beginning of the fight"
+   },
+   {
+    "a": "The Fregellans, however, did not give over fighting, though deserted by the Tuscans",
+    "b": "the Fregellans formed themselves into a ring, bravely defending the consuls"
+   },
+   {
+    "a": "Marcellus transfixed with a lance",
+    "b": "Marcellus's side was run through with a lance"
+   },
+   {
+    "a": "Crispinus the consul, who had received two javelin wounds",
+    "b": "Crispinus, struck with two darts"
+   },
+   {
+    "a": "young Marcellus, who was himself also wounded",
+    "b": "young Marcellus, who also was wounded"
+   },
+   {
+    "a": "but a very few survived",
+    "b": "the few that remained alive"
+   }
+  ]
+ },
+ "P05": {
+  "contradictions": [
+   {
+    "a": "Fabius, concluding that the guard was withdrawn, both from the time which had elapsed and from the silence which prevailed",
+    "b": "Fabius received the signal from the Bruttian",
+    "grade": 1
+   },
+   {
+    "a": "The rest were put to the sword on all hands, armed and unarmed indiscriminately, Carthaginians and Tarentines without distinction",
+    "b": "he commanded his men to kill the Bruttians before all others",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "the person who had contrived the plot for betraying the city, had informed him that the Bruttian cohort kept guard",
+    "b": "having carefully observed the place where the Bruttian commander, according to agreement, was to admit the Romans, gave an account of the whole matter to Fabius"
+   },
+   {
+    "a": "the Bruttians aiding and receiving the Romans",
+    "b": "the Bruttian commander, according to agreement, was to admit the Romans"
+   },
+   {
+    "a": "ordered the ladders to be carried to that part of the wall",
+    "b": "scaled the walls"
+   },
+   {
+    "a": "without meeting a single armed man",
+    "b": "entered the town unopposed"
+   },
+   {
+    "a": "the troops in every quarter, which were fighting at the citadel and at the harbour",
+    "b": "a general assault to be made on the other side of the town, both by land and sea"
+   }
+  ]
+ },
+ "P41": {
+  "contradictions": [
+   {
+    "a": "they did nothing through anger or cupidity",
+    "b": "The rest of the Sabines, enraged hereat",
+    "grade": 2
+   },
+   {
+    "a": "their shields were thrown upon her instead of the golden presents",
+    "b": "he himself first took his bracelet of his arm, and threw that, together with his buckler, at her",
+    "grade": 2
+   },
+   {
+    "a": "Tatius bribes his maiden daughter with gold, to admit armed soldiers into the citadel",
+    "b": "coveting the golden bracelets she saw them wear, betrayed the fort into the Sabines' hands, and asked, in reward of her treachery",
+    "grade": 1
+   },
+   {
+    "a": "she expressly demanded their shields",
+    "b": "coveting the golden bracelets she saw them wear",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "Sp. Tarpeius commanded the Roman citadel",
+    "b": "Tarpeius their captain"
+   },
+   {
+    "a": "the Sabines commonly wore on their left arm golden bracelets",
+    "b": "the golden bracelets she saw them wear"
+   },
+   {
+    "a": "she bargained with them for what they had on their left hands",
+    "b": "asked, in reward of her treachery, the things they wore on their left arms"
+   },
+   {
+    "a": "Those who were admitted crushed her to death by heaping their arms upon her",
+    "b": "being borne down and quite buried with the multitude of gold and their shields, died under the weight and pressure of them"
+   },
+   {
+    "a": "no faith should, under any circumstances, be kept with a traitor",
+    "b": "he loved the treason, but hated the traitor"
+   }
+  ]
+ },
+ "P18": {
+  "contradictions": [
+   {
+    "a": "the younger, about twelve years old, died five days before the triumph, and the elder fourteen years of age, three days after it",
+    "b": "One of these died at fourteen years of age, five days before his father's triumph; the other at twelve, three days after",
+    "grade": 2
+   },
+   {
+    "a": "had they not objected to his attaining the present honour, or had they answered with thankful acclamations",
+    "b": "others, songs of triumph, and the praise of Aemilius's deeds",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "having given away two others on adoption",
+    "b": "Scipio and Fabius, as is already related, were adopted into other families"
+   },
+   {
+    "a": "he had retained at home",
+    "b": "he brought up in his own house"
+   },
+   {
+    "a": "died five days before the triumph",
+    "b": "five days before his father's triumph"
+   },
+   {
+    "a": "three days after it",
+    "b": "three days after"
+   },
+   {
+    "a": "glittering in gold and purple",
+    "b": "dressed in a robe of purple, interwoven with gold"
+   },
+   {
+    "a": "making a very majestic appearance, both from the dignity of his person",
+    "b": "a man well worthy to be looked at, even without these ensigns of power"
+   },
+   {
+    "a": "then the cavalry, troop by troop, and the cohorts of infantry, each in its order",
+    "b": "divided into their bands and companies, followed the chariot of their commander"
+   }
+  ]
+ },
+ "P28": {
+  "contradictions": [
+   {
+    "a": "thought they were the Aetolians, who, on seeing the fight, were coming to their aid",
+    "b": "flew to the main body, and put all things into disorder there",
+    "grade": 2
+   },
+   {
+    "a": "after killing the greater part of them",
+    "b": "The enemy, perceiving them thus tumbling, as it were, upon them from the precipices, flew to the main body",
+    "grade": 1
+   },
+   {
+    "a": "These he had surprised, quite unprepared, and mostly asleep",
+    "b": "fell upon them with a great noise of trumpets and shouting",
+    "grade": 1
+   },
+   {
+    "a": "they must either have abandoned the attempt and retreated, or have lost very great numbers, had not Marcus Porcius come",
+    "b": "nor did any part of his army stand the shock of the Romans",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "the summit of Callidromus, whence he had dislodged the Aetolians",
+    "b": "those who kept the tops of the rocks were six hundred choice Aetolians"
+   },
+   {
+    "a": "These he had surprised, quite unprepared",
+    "b": "despising the smallness of their number and carelessness"
+   }
+  ]
+ },
+ "P24": {
+  "contradictions": [],
+  "agreements": [
+   {
+    "a": "with him a multitude with swords and clubs",
+    "b": "with him a great multitude with swords and clubs"
+   },
+   {
+    "a": "Whomever I will kiss, that is he. Seize him",
+    "b": "Whoever I kiss, he is the one. Seize him"
+   },
+   {
+    "a": "kissed him",
+    "b": "kissed him"
+   },
+   {
+    "a": "struck the servant of the high priest, and cut off his ear",
+    "b": "struck the servant of the high priest, and cut off his ear"
+   },
+   {
+    "a": "Have you come out, as against a robber, with swords and clubs to seize me?",
+    "b": "Have you come out as against a robber with swords and clubs to seize me?"
+   },
+   {
+    "a": "I was daily with you in the temple teaching, and you didn’t arrest me",
+    "b": "I sat daily in the temple teaching, and you didn’t arrest me"
+   },
+   {
+    "a": "this is so that the Scriptures might be fulfilled",
+    "b": "all this has happened that the Scriptures of the prophets might be fulfilled"
+   },
+   {
+    "a": "They all left him, and fled",
+    "b": "Then all the disciples left him and fled"
+   }
+  ]
+ },
+ "P29": {
+  "contradictions": [
+   {
+    "a": "He boldly went in to Pilate",
+    "b": "being a disciple of Jesus, but secretly for fear of the Jews",
+    "grade": 1
+   },
+   {
+    "a": "taking him down, wound him in the linen cloth and laid him in a tomb",
+    "b": "So they took Jesus’ body, and bound it in linen cloths with the spices",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "Joseph of Arimathaea",
+    "b": "Joseph of Arimathaea"
+   },
+   {
+    "a": "went in to Pilate, and asked for Jesus’ body",
+    "b": "asked of Pilate that he might take away Jesus’ body"
+   },
+   {
+    "a": "he granted the body to Joseph",
+    "b": "Pilate gave him permission"
+   },
+   {
+    "a": "because it was the Preparation Day",
+    "b": "because of the Jews’ Preparation Day"
+   },
+   {
+    "a": "wound him in the linen cloth",
+    "b": "bound it in linen cloths"
+   }
+  ]
+ },
+ "P20": {
+  "contradictions": [
+   {
+    "a": "The multitude, crying aloud, began to ask him to do as he always did for them",
+    "b": "When therefore they were gathered together, Pilate said to them, “Whom do you want me to release to you?",
+    "grade": 1
+   },
+   {
+    "a": "Do you want me to release to you the King of the Jews?",
+    "b": "Whom do you want me to release to you? Barabbas, or Jesus who is called Christ?",
+    "grade": 1
+   },
+   {
+    "a": "Pilate, wishing to please the multitude, released Barabbas to them",
+    "b": "when Pilate saw that nothing was being gained, but rather that a disturbance was starting",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "“Are you the King of the Jews?” He answered, “So you say.”",
+    "b": "“Are you the King of the Jews?” Jesus said to him, “So you say.”"
+   },
+   {
+    "a": "See how many things they testify against you!",
+    "b": "Don’t you hear how many things they testify against you?"
+   },
+   {
+    "a": "Jesus made no further answer, so that Pilate marveled",
+    "b": "He gave him no answer, not even one word, so that the governor marveled greatly"
+   },
+   {
+    "a": "at the feast he used to release to them one prisoner, whomever they asked of him",
+    "b": "at the feast the governor was accustomed to release to the multitude one prisoner whom they desired"
+   },
+   {
+    "a": "There was one called Barabbas",
+    "b": "a notable prisoner called Barabbas"
+   },
+   {
+    "a": "he perceived that for envy the chief priests had delivered him up",
+    "b": "he knew that because of envy they had delivered him up"
+   },
+   {
+    "a": "the chief priests stirred up the multitude, that he should release Barabbas to them instead",
+    "b": "the chief priests and the elders persuaded the multitudes to ask for Barabbas"
+   },
+   {
+    "a": "Why, what evil has he done?",
+    "b": "Why? What evil has he done?"
+   },
+   {
+    "a": "they cried out exceedingly",
+    "b": "they cried out exceedingly"
+   },
+   {
+    "a": "handed over Jesus, when he had flogged him, to be crucified",
+    "b": "Jesus he flogged and delivered to be crucified"
+   }
+  ]
+ },
+ "P03": {
+  "contradictions": [
+   {
+    "a": "deceiving her keepers, swam over the river, amidst the darts of the enemy",
+    "b": "seeing no guard, nor any one coming or going over, they were encouraged to swim over",
+    "grade": 2
+   },
+   {
+    "a": "he sent deputies to Rome to demand the hostage Claelia",
+    "b": "apprehending them, he sent them back to Porsenna",
+    "grade": 2
+   },
+   {
+    "a": "to demand the hostage Claelia; that he did not regard the others",
+    "b": "demanding who was the author and adviser of the act, and understanding Cloelia to be the person",
+    "grade": 2
+   },
+   {
+    "a": "promised to give her, as a present, half of the hostages",
+    "b": "commanding one of his horses to be brought, sumptuously adorned, made her a present of it",
+    "grade": 1
+   },
+   {
+    "a": "swam over the river",
+    "b": "one of them, by name Cloelia, passing over on horseback",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "at the head of a troop of virgins",
+    "b": "persuaded the rest to swim after"
+   },
+   {
+    "a": "the Romans restored their pledge of peace",
+    "b": "he sent them back to Porsenna"
+   },
+   {
+    "a": "being changed into admiration of her courage",
+    "b": "he looked on her with a cheerful and benignant countenance"
+   },
+   {
+    "a": "a lady sitting on horseback was placed at the top of the Via Sacra",
+    "b": "a figure, however, on horseback stands in the Via Sacra"
+   }
+  ]
+ },
+ "P35": {
+  "contradictions": [
+   {
+    "a": "One ran, and filling a sponge full of vinegar, put it on a reed and gave it to him to drink, saying, “Let him be.",
+    "b": "The rest said, “Let him be.",
+    "grade": 2
+   },
+   {
+    "a": "They offered him wine mixed with myrrh to drink",
+    "b": "they gave him sour wine to drink mixed with gall",
+    "grade": 2
+   },
+   {
+    "a": "he didn’t take it",
+    "b": "When he had tasted it, he would not drink",
+    "grade": 1
+   },
+   {
+    "a": "The superscription of his accusation was written over him: “THE KING OF THE JEWS.”",
+    "b": "the accusation against him written, “THIS IS JESUS, THE KING OF THE JEWS.”",
+    "grade": 1
+   },
+   {
+    "a": "Eloi, Eloi, lama sabachthani?",
+    "b": "Eli, Eli, lima sabachthani?",
+    "grade": 1
+   },
+   {
+    "a": "saw that he cried out like this and breathed his last",
+    "b": "when they saw the earthquake and the things that were done, were terrified",
+    "grade": 1
+   }
+  ],
+  "agreements": [
+   {
+    "a": "Simon of Cyrene",
+    "b": "a man of Cyrene, Simon by name"
+   },
+   {
+    "a": "the place called Golgotha, which is, being interpreted, “The place of a skull.”",
+    "b": "a place called “Golgotha”, that is to say, “The place of a skull,”"
+   },
+   {
+    "a": "casting lots on them",
+    "b": "casting lots"
+   },
+   {
+    "a": "With him they crucified two robbers, one on his right hand, and one on his left",
+    "b": "two robbers crucified with him, one on his right hand and one on the left"
+   },
+   {
+    "a": "wagging their heads and saying",
+    "b": "wagging their heads and saying"
+   },
+   {
+    "a": "You who destroy the temple and build it in three days, save yourself",
+    "b": "You who destroy the temple and build it in three days, save yourself"
+   },
+   {
+    "a": "He saved others. He can’t save himself",
+    "b": "He saved others, but he can’t save himself"
+   },
+   {
+    "a": "Those who were crucified with him also insulted him",
+    "b": "The robbers also who were crucified with him cast on him the same reproach"
+   },
+   {
+    "a": "When the sixth hour had come, there was darkness over the whole land until the ninth hour",
+    "b": "from the sixth hour there was darkness over all the land until the ninth hour"
+   },
+   {
+    "a": "My God, my God, why have you forsaken me?",
+    "b": "My God, my God, why have you forsaken me?"
+   },
+   {
+    "a": "Behold, he is calling Elijah",
+    "b": "This man is calling Elijah"
+   },
+   {
+    "a": "filling a sponge full of vinegar, put it on a reed and gave it to him to drink",
+    "b": "took a sponge, filled it with vinegar, put it on a reed, and gave him a drink"
+   },
+   {
+    "a": "The veil of the temple was torn in two from the top to the bottom",
+    "b": "the veil of the temple was torn in two from the top to the bottom"
+   },
+   {
+    "a": "Truly this man was the Son of God!",
+    "b": "Truly this was the Son of God!"
+   }
+  ]
+ }
+}

@@ -1,0 +1,716 @@
+{
+"P16": {
+"1": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "one story retold with the disloyalty stated more or less strongly"
+},
+"2": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same episode copied from a shared written account"
+},
+"3": {
+"same_as": 2,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same heap-of-slain episode from a shared account"
+},
+"4": {
+"same_as": 0,
+"different": true,
+"gap": 0,
+"specific": 0,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "general unrest in a wavering town; stock closing remark on loyalty"
+}
+},
+"P04": {
+"1": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "B doubles the animal to match the quoted prophecy"
+}
+},
+"P42": {
+"1": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "shared tradition that clears Paulus and blames Varro"
+},
+"2": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 2,
+"hard_to_borrow": 1,
+"rival": "both know the common history that the colleague survived"
+},
+"3": {
+"same_as": 2,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 2,
+"hard_to_borrow": 1,
+"rival": "both know the common history that the colleague survived"
+},
+"4": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same death-wish scene, put into a speech by one author"
+},
+"5": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same refusal; one author composes a speech giving the motive"
+}
+},
+"P21": {
+"1": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "one tradition growing from a young man to two angels"
+},
+"2": {
+"same_as": 0,
+"different": true,
+"gap": 2,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "later teller repairs or replaces the awkward silent ending"
+},
+"3": {
+"same_as": 0,
+"different": true,
+"gap": 2,
+"specific": 1,
+"indirect": 2,
+"hard_to_borrow": 1,
+"rival": "leftover plural from a source with several women, or idiomatic 'we'"
+}
+},
+"P15": {
+"1": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same tradition repeated"
+}
+},
+"P43": {
+"1": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "B expands a terse traditional answer into a dialogue"
+},
+"2": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 0,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "the title runs through the whole trial story in both"
+},
+"3": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "B abridges a well-known Barabbas story"
+}
+},
+"P40": {
+"1": {
+"same_as": 0,
+"different": true,
+"gap": 0,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "wound added to explain his later lameness or statue; missiles are usual in battle"
+},
+"2": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "B summarises the fuller legend and skips the helpers' withdrawal"
+}
+},
+"P23": {
+"1": {
+"same_as": 0,
+"different": true,
+"gap": 0,
+"specific": 0,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "no real link; both simply use his family name"
+},
+"2": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "same reproach about ravaging his country, reworked as rhetoric"
+}
+},
+"P38": {
+"1": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "later tradition gives a name to an unnamed figure"
+},
+"2": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 2,
+"hard_to_borrow": 1,
+"rival": "B's saying serves a fulfilment theme; A's disciples escape simply by fleeing"
+},
+"3": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 0,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same arresting party described differently"
+}
+},
+"P33": {
+"1": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "B adds an exchange to make the betrayer's identity plain"
+}
+},
+"P13": {
+"1": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "B embellishes to explain why that tomb was used"
+},
+"2": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 0,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "B shortens the same scene"
+},
+"3": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "B abbreviates a name found in its source"
+}
+},
+"P17": {
+"1": {
+"same_as": 0,
+"different": true,
+"gap": 0,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "punishment follows naturally from the failed watch, which B itself reports"
+},
+"2": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same detail from a shared source"
+},
+"3": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "B's comment sums up a source in which the attackers collapse"
+}
+},
+"P22": {
+"1": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 0,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "popularity shielding a teacher is a general theme; A itself has both facts"
+},
+"2": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 0,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "stock hostility of the authorities, reworded"
+}
+},
+"P06": {
+"1": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 2,
+"indirect": 2,
+"hard_to_borrow": 0,
+"rival": "a reteller supplies a disguise to explain how he got near the king"
+},
+"2": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same threat in the legend, with or without the number"
+},
+"3": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "same mistaken killing, one version giving the reason for the error"
+},
+"4": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same central act of the legend"
+},
+"5": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "the king's admiration is a fixed part of the legend, dramatised differently"
+}
+},
+"P37": {
+"1": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 0,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "B shortens the distribution of the food"
+}
+},
+"P02": {
+"1": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 2,
+"hard_to_borrow": 1,
+"rival": "both draw on the foundation legend with its shepherd foster-family"
+},
+"2": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "variant versions of who killed Remus"
+},
+"3": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same legendary leap over the wall"
+},
+"4": {
+"same_as": 1,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 2,
+"hard_to_borrow": 1,
+"rival": "both draw on the foundation legend with its shepherd foster-family"
+}
+},
+"P31": {
+"1": {
+"same_as": 0,
+"different": true,
+"gap": 2,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 1,
+"rival": "B abridges a story in which Jesus stays behind to pray"
+},
+"2": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same miracle story retold"
+},
+"3": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 0,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same moment, worded less definitely in B"
+}
+},
+"P45": {
+"1": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 2,
+"hard_to_borrow": 0,
+"rival": "variants of one legend, B giving a more political reading"
+},
+"2": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "same rumour of murder by the senators in a shared tradition"
+},
+"3": {
+"same_as": 0,
+"different": true,
+"gap": 0,
+"specific": 0,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "no real link; B just gives the witness better credentials"
+},
+"4": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same storm in the shared legend"
+},
+"5": {
+"same_as": 0,
+"different": true,
+"gap": 0,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "common belief that Romulus was the son of Mars"
+}
+},
+"P25": {
+"1": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 2,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "both report the same variant from an earlier historian"
+},
+"2": {
+"same_as": 0,
+"different": true,
+"gap": 2,
+"specific": 2,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "B abridges the source and drops the omen that gives the motive"
+}
+},
+"P34": {
+"1": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 0,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same night march at different stages"
+},
+"2": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 2,
+"indirect": 2,
+"hard_to_borrow": 1,
+"rival": "both abridge one detailed campaign history"
+},
+"3": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "same herd; plundered cattle are usual for an army"
+}
+},
+"P27": {
+"1": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "B adds a helper to explain how Peter got in"
+},
+"2": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 2,
+"hard_to_borrow": 1,
+"rival": "B invents the other disciple's introduction; the maid saw Peter with the group"
+},
+"3": {
+"same_as": 0,
+"different": true,
+"gap": 2,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 1,
+"rival": "B assumes readers know the usual trial story and leaves it out"
+},
+"4": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same denial story, with the prophecy told elsewhere in B"
+}
+},
+"P10": {
+"1": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 0,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same act and saying; A also says 'my body'"
+},
+"2": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "B makes the vague objectors specific"
+},
+"3": {
+"same_as": 0,
+"different": true,
+"gap": 0,
+"specific": 0,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "B's stock phrase for Jesus' insight when abridging"
+}
+},
+"P09": {
+"1": {
+"same_as": 0,
+"different": true,
+"gap": 0,
+"specific": 0,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "normal remarks on a festival crowd"
+},
+"2": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same proclamation from a shared source"
+},
+"3": {
+"same_as": 0,
+"different": true,
+"gap": 0,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "ordinary terms of liberation after a defeated king's rule"
+},
+"4": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "different reasons given for the same repeated proclamation"
+},
+"5": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same loss of interest in the games from a shared source"
+}
+},
+"P01": {
+"1": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same speech from a shared source"
+},
+"2": {
+"same_as": 0,
+"different": false,
+"gap": 1,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "B glosses a Roman term for its readers"
+},
+"3": {
+"same_as": 1,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same father comparison reworded"
+},
+"4": {
+"same_as": 0,
+"different": false,
+"gap": 0,
+"specific": 1,
+"indirect": 0,
+"hard_to_borrow": 0,
+"rival": "same thanks for the rescue reworded as rhetoric"
+},
+"5": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 1,
+"indirect": 1,
+"hard_to_borrow": 0,
+"rival": "same submission scene, one giving the words and the other the gesture"
+},
+"6": {
+"same_as": 0,
+"different": true,
+"gap": 1,
+"specific": 2,
+"indirect": 2,
+"hard_to_borrow": 1,
+"rival": "both know the common history of the shared command, told earlier in each work"
+}
+}
+}

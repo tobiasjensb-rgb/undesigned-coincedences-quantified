@@ -24,6 +24,10 @@ Pairs from different incidents answer 1% to 4% of each other's loose ends.
 - **The measure does see a shared event.** Pairs about one incident answer more loose ends than pairs about different
   incidents: 93% of the time for accepted witnesses (81% to 100%), 91% for false ones (73% to 100%).
 
+- **Single links** (added later with the rules of `titanic/v2`; 86 answered loose ends judged): 0.25 counted links per
+  false pair, 0.17 per accepted soldiers' pair, 0.25 per accepted civilians' pair, none between different incidents.
+  Too few to tell the groups apart.
+
 ## Seen afterwards, so not a test
 
 The false pairs fall into two groups that behave differently:

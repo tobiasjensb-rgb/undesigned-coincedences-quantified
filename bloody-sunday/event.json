@@ -8,13 +8,91 @@
   "matter": "of the same afternoon"
  },
  "compare": [
-  ["answered", ["false"], ["accepted soldiers", "accepted civilians"]],
-  ["answered", ["false"], ["accepted soldiers"]],
-  ["answered", ["false"], ["accepted civilians"]],
-  ["answered", ["false"], ["false, other incident"]],
-  ["answered", ["accepted soldiers", "accepted civilians"], ["accepted soldiers, other incident", "accepted civilians, other incident"]],
-  ["clash share", ["accepted soldiers", "accepted civilians"], ["false"]],
-  ["clash share", ["accepted soldiers"], ["false"]],
-  ["clash share", ["accepted civilians"], ["false"]]
+  [
+   "answered",
+   [
+    "false"
+   ],
+   [
+    "accepted soldiers",
+    "accepted civilians"
+   ]
+  ],
+  [
+   "answered",
+   [
+    "false"
+   ],
+   [
+    "accepted soldiers"
+   ]
+  ],
+  [
+   "answered",
+   [
+    "false"
+   ],
+   [
+    "accepted civilians"
+   ]
+  ],
+  [
+   "answered",
+   [
+    "false"
+   ],
+   [
+    "false, other incident"
+   ]
+  ],
+  [
+   "answered",
+   [
+    "accepted soldiers",
+    "accepted civilians"
+   ],
+   [
+    "accepted soldiers, other incident",
+    "accepted civilians, other incident"
+   ]
+  ],
+  [
+   "clash share",
+   [
+    "accepted soldiers",
+    "accepted civilians"
+   ],
+   [
+    "false"
+   ]
+  ],
+  [
+   "clash share",
+   [
+    "accepted soldiers"
+   ],
+   [
+    "false"
+   ]
+  ],
+  [
+   "clash share",
+   [
+    "accepted civilians"
+   ],
+   [
+    "false"
+   ]
+  ],
+  [
+   "links",
+   [
+    "accepted soldiers",
+    "accepted civilians"
+   ],
+   [
+    "false"
+   ]
+  ]
  ]
 }

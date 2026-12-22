@@ -1,0 +1,106 @@
+{
+ "opus": {
+  "means": {
+   "answered": {
+    "history": 0.315,
+    "legend": 0.27,
+    "copied": 0.201,
+    "gospel": 0.189
+   },
+   "contradictions": {
+    "history": 2.583,
+    "legend": 3.333,
+    "copied": 2.333,
+    "gospel": 4.417
+   },
+   "agreements": {
+    "history": 5.583,
+    "legend": 4.583,
+    "copied": 9.417,
+    "gospel": 4.75
+   },
+   "clear contradictions": {
+    "history": 0.583,
+    "legend": 0.833,
+    "copied": 0.583,
+    "gospel": 1.167
+   },
+   "clash share": {
+    "history": 0.312,
+    "legend": 0.418,
+    "copied": 0.16,
+    "gospel": 0.479
+   },
+   "links": {
+    "history": 0.167,
+    "legend": 0.083,
+    "copied": 0.083,
+    "gospel": 0.25
+   }
+  },
+  "higher": {
+   "links: history > legend": [
+    0.542,
+    0.417,
+    0.667
+   ],
+   "answered: history > legend": [
+    0.646,
+    0.417,
+    0.865
+   ],
+   "agreements: copied > gospel": [
+    0.92,
+    0.767,
+    1
+   ],
+   "clash share: gospel > copied": [
+    0.931,
+    0.785,
+    1
+   ],
+   "links: gospel > legend": [
+    0.583,
+    0.458,
+    0.75
+   ],
+   "answered: gospel > legend": [
+    0.295,
+    0.111,
+    0.524
+   ],
+   "links: gospel > history": [
+    0.542,
+    0.375,
+    0.708
+   ],
+   "links: gospel > copied": [
+    0.583,
+    0.458,
+    0.708
+   ],
+   "answered: copied > gospel": [
+    0.448,
+    0.198,
+    0.694
+   ],
+   "agreements: history > legend": [
+    0.677,
+    0.438,
+    0.875
+   ],
+   "clash share: legend > history": [
+    0.729,
+    0.503,
+    0.924
+   ]
+  }
+ },
+ "pairs": {
+  "copied": 12,
+  "gospel": 12,
+  "history": 12,
+  "legend": 12
+ },
+ "loose ends per statement": 7.0
+}
