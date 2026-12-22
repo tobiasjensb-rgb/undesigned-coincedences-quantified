@@ -61,3 +61,18 @@ As in `titanic/v5`: neutral folder names, and an agent without a task is asked b
 - The report quotes what matters to its argument, so accounts it rejects may be quoted for the parts that conflict.
 - A false account can be true in most details. The label concerns the shooting it describes.
 - The AI may know the report.
+
+## Amendment 1 (2026-12-22, after choosing the pairs, before any statement was prepared or read)
+
+The report was searched by cipher and by its own verdicts, and the pairs were fixed in `pairs.json` with paragraph
+numbers: 8 false, 7 accepted soldiers and police, 8 accepted civilians. Four rules changed while doing so:
+
+- **Reported speech counts.** The report often gives a witness's evidence as "he said that ..." instead of quoting it.
+  Quotes alone would lose most accepted soldiers, so a statement may use both, for every type. The report's own remarks
+  are left out.
+- **Police officers count with the accepted soldiers.** Two pairs are police or a police officer and an army expert who
+  found the same bombs. They are officials questioned in the same way.
+- **Mixed pairs are dropped**, because each person is used once and the civilians were needed for their own pairs.
+- **Two grades of false.** In 5 pairs the report calls the accounts knowingly untrue or invented. In 3 (F6 to F8) it says
+  the thing described did not happen but that the soldiers may have been mistaken. All 8 count for the marks. The 5 are
+  also reported on their own.

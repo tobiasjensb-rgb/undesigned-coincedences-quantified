@@ -1,0 +1,32 @@
+{
+ "note": "Paragraph ranges of the Saville report from which each statement is prepared. 'lied': the report calls the account knowingly untrue or invented; 'rejected': it says the thing described did not happen but allows that the soldier may have been mistaken.",
+ "false": {
+  "F1": {"incident": "firing in the courtyard with the garages", "a": ["Lance Corporal F", "97.13-24"], "b": ["Private G", "97.4-12"], "strength": "lied", "basis": "112.13, 112.58"},
+  "F2": {"incident": "firing in the courtyard with the garages", "a": ["Corporal E", "97.50-57"], "b": ["Private H", "97.27-27 97.31-32 97.35-37 97.41-41"], "strength": "lied", "basis": "100.7, 105.14, 112.58"},
+  "F3": {"incident": "people at the barricade in the road", "a": ["Lance Corporal J", "81.37-46"], "b": ["Corporal P", "73.1-9 85.3-3"], "strength": "lied", "basis": "3.102, 85.18, 89.34"},
+  "F4": {"incident": "firing in the car park of the flats", "a": ["Private Q", "51.139-145"], "b": ["Lance Corporal V", "51.80-80 51.84-88"], "strength": "lied", "basis": "3.95, 3.98"},
+  "F5": {"incident": "firing in the car park of the flats", "a": ["Private R", "51.165-177"], "b": ["Private S", "51.45-47 51.49-49 51.54-62"], "strength": "lied", "basis": "3.99, 51.48"},
+  "F6": {"incident": "firing at a window of the flats from the walkway", "a": ["Lance Corporal D", "123.6-15"], "b": ["Private C", "123.31-37"], "strength": "rejected", "basis": "123.57, 123.270-272"},
+  "F7": {"incident": "firing from the derelict building", "a": ["Corporal A", "18.84-89 18.97-99"], "b": ["Private B", "18.112-119"], "strength": "rejected", "basis": "3.86"},
+  "F8": {"incident": "two men crawling away from the barricade", "a": ["Private L", "84.44-44 84.49-55"], "b": ["Private M", "84.79-79 84.82-87"], "strength": "rejected", "basis": "3.105, 89.54, 89.62"}
+ },
+ "accepted_soldiers": {
+  "S1": {"incident": "gunmen near the barrier in the side street", "a": ["Sergeant AA", "151.102-105"], "b": ["Private AB", "151.127-130"], "basis": "3.116"},
+  "S2": {"incident": "finding bombs on the body in the car", "a": ["Inspector Dickson", "134.46-48"], "b": ["Detective Sergeant McTeggart", "134.69-72"], "basis": "134.63, 134.79"},
+  "S3": {"incident": "finding bombs on the body in the car", "a": ["Captain 127", "135.3-11"], "b": ["Woman Constable Hamilton", "134.30-34"], "basis": "134.28, 134.35, 138.20"},
+  "S4": {"incident": "a paratrooper firing past the corner of the flats, seen from the walls", "a": ["Lieutenant 227", "119.58-72"], "b": ["Gunner 134", "119.98-102"], "basis": "119.77, 119.112"},
+  "S5": {"incident": "the car with the dead youth stopped at the barrier", "a": ["Corporal 150", "130.8-10 133.1-5"], "b": ["Private 135", "130.5-6"], "basis": "130.6, 130.36"},
+  "S6": {"incident": "acid bottles thrown from the flats", "a": ["Sergeant O", "51.217-217 51.287-290"], "b": ["Private T", "51.266-282 37.17-18"], "basis": "51.382"},
+  "S7": {"incident": "shots at the post in the old garage", "a": ["Sergeant 038", "151.12-12"], "b": ["Gunner Y", "151.13-13"], "basis": "151.4, 151.31"}
+ },
+ "accepted_civilians": {
+  "C1": {"incident": "the youth shot in the car park", "a": ["Fr Daly", "55.23-25 55.36-38 58.2-3"], "b": ["Patrick McCrudden", "55.47-48"], "basis": "55.38, 55.48, 55.60"},
+  "C2": {"incident": "the man shot while protesting in the car park", "a": ["Michael Bridge", "55.160-164"], "b": ["Sam Gillespie", "55.165-166 55.172-172"], "basis": "55.185-186"},
+  "C3": {"incident": "the woman shot in the car park", "a": ["Peter Gallagher", "55.112-113"], "b": ["Leo Deehan", "55.100-102"], "basis": "55.102, 55.113"},
+  "C4": {"incident": "a second youth shot in the car park", "a": ["Michael Bradley", "55.228-231"], "b": ["Derrik Tucker Senior", "55.240-241"], "basis": "55.233, 55.239"},
+  "C5": {"incident": "the father at the barricade", "a": ["Alexander Nash", "86.484-492"], "b": ["Kevin McGonagle", "86.516-518"], "basis": "86.412, 86.476"},
+  "C6": {"incident": "the wounded man shot on the ground in the courtyard", "a": ["Malachy Coyle", "104.290-290 104.366-368 109.4-4"], "b": ["William O'Reilly", "104.310-315"], "basis": "104.320, 104.340, 104.345"},
+  "C7": {"incident": "youths shot at the barricade", "a": ["Matthew Connolly", "86.295-298"], "b": ["Michael McCusker", "86.337-338"], "basis": "86.311-313, 86.150, 86.191"},
+  "C8": {"incident": "the man with the white cloth shot at the end of the flats", "a": ["Geraldine McBride", "118.273-277"], "b": ["Paul McLaughlin", "118.271-272"], "basis": "118.279"}
+ }
+}
