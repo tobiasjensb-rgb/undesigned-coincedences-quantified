@@ -1,0 +1,112 @@
+{
+ "N01": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "shared knowledge of Jewish washing customs; A states the purpose itself"
+  }
+ },
+ "N02": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "same fact reported twice: Paul bringing aid to Jerusalem"
+  }
+ },
+ "N03": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "independent themes of humble service in Jesus's teaching"
+  }
+ },
+ "N04": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "shared liturgical formula or direct borrowing"
+  }
+ },
+ "N05": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "chance: Philip singled out for unrelated reasons"
+  }
+ },
+ "N06": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same detail repeated from a common tradition"
+  }
+ },
+ "N07": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "one author building a restoration scene on the earlier boast"
+  }
+ },
+ "N08": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "later writer drawing on known tradition of Timothy's Jewish mother"
+  }
+ },
+ "N09": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "same biographical claim repeated or well known"
+  }
+ },
+ "N10": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "literary modeling of the feeding on the Elisha story"
+  }
+ }
+}

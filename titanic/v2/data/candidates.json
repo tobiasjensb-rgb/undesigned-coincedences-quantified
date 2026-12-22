@@ -1,0 +1,1295 @@
+{
+ "inexact": 0,
+ "sets": {
+  "X01": [
+   {
+    "a": "The captain told me to row for the light",
+    "b": "Two dead bodies were left with a life belt over their faces.",
+    "source": "placebo"
+   },
+   {
+    "a": "I could not get near the light.",
+    "b": "We also pulled for a time toward a white light 4 or 5 miles off. It seemed to disappear all at once.",
+    "source": "v1"
+   },
+   {
+    "a": "there was a man coming with two or three lamps in his hand",
+    "b": "The lamp trimmer was helping there.",
+    "source": "v1"
+   },
+   {
+    "a": "The captain told me to row for the light",
+    "b": "We also pulled for a time toward a white light 4 or 5 miles off.",
+    "source": "v1"
+   },
+   {
+    "a": "I heard something, just the same as a ship going through a lot of loose ice.",
+    "b": "I heard a noise like a rattling of chain",
+    "source": "v1"
+   },
+   {
+    "a": "saw the hatch tarpaulin lifting up as if there was air coming up there",
+    "b": "The forecastle head was just going under water.",
+    "source": "v1"
+   },
+   {
+    "a": "I could not get near the light",
+    "b": "It seemed to disappear all at once.",
+    "source": "v1"
+   },
+   {
+    "a": "Then it started to get daybreak and we lost the light",
+    "b": "He took 13 men and 1 woman off her.",
+    "source": "placebo"
+   },
+   {
+    "a": "An officer sent me for a lamp",
+    "b": "A lantern was passed in. I tried to light it but could not.",
+    "source": "v1"
+   },
+   {
+    "a": "Then it started to get daybreak and we lost the light",
+    "b": "It seemed to disappear all at once",
+    "source": "v1"
+   }
+  ],
+  "X02": [
+   {
+    "a": "some pushing",
+    "b": "I was awakened by the shock and went up to the bridge in my overcoat and slippers.",
+    "source": "placebo"
+   },
+   {
+    "a": "a few men who had got in were made to get out again",
+    "b": "we found four men lying in the bottom of the boat between the thwarts",
+    "source": "v2"
+   },
+   {
+    "a": "some pushing",
+    "b": "we pushed off with our hands and with the oars",
+    "source": "v1"
+   },
+   {
+    "a": "when no more could be found near, men were let in",
+    "b": "No one ordered me to do so.",
+    "source": "v1"
+   },
+   {
+    "a": "The ship had a list",
+    "b": "The ship was leaning over to port",
+    "source": "v1"
+   }
+  ],
+  "X03": [
+   {
+    "a": "One oar was broken at the blade",
+    "b": "I had three oars going",
+    "source": "v2"
+   },
+   {
+    "a": "some of our people were passed across to even the load, or so I understood",
+    "b": "so that he could go back light",
+    "source": "v2"
+   },
+   {
+    "a": "Mr. Lusk was there.",
+    "b": "The water was already on the deck below, and I could see it green round the electric lamps, which were still burning.",
+    "source": "placebo"
+   },
+   {
+    "a": "or so I understood",
+    "b": "Mr. Pike, who was in her, told us to tie up. He put some of our people in with his and some in another so that he could go back light.",
+    "source": "v1"
+   },
+   {
+    "a": "I could not feel my feet on the ladder",
+    "b": "We were left with about four inches of water in the bottom",
+    "source": "v1"
+   },
+   {
+    "a": "One oar was broken at the blade",
+    "b": "We fell in with another boat and Mr.",
+    "source": "placebo"
+   },
+   {
+    "a": "most of the boats were gone and the deck sloped badly toward the bow",
+    "b": "I had been at the wheel until ten o'clock and was in my bunk when she struck. I was sent up to help with the boats and worked on the port side all the time",
+    "source": "v1"
+   },
+   {
+    "a": "some of our people were passed across to even the load, or so I understood",
+    "b": "He put some of our people in with his and some in another so that he could go back light.",
+    "source": "v1"
+   },
+   {
+    "a": "We fitted it into the davits where another boat had gone",
+    "b": "We could not start on her until the boat before her had gone and the falls were wound up again.",
+    "source": "v1"
+   },
+   {
+    "a": "there was some water in the bottom, very cold, over my shoes",
+    "b": "get in and see to the plug",
+    "source": "v1"
+   },
+   {
+    "a": "The crew stood round with arms linked so that only women and children got through.",
+    "b": "Mr. Voss had some of the men stand in a ring with their arms linked",
+    "source": "v1"
+   },
+   {
+    "a": "Mr. Lusk was there.",
+    "b": "worked on the port side all the time, first with Mr. Voss and then with Mr. Lusk",
+    "source": "v1"
+   },
+   {
+    "a": "Mr. Lusk was there",
+    "b": "He put some of our people in with his and some in another so that he could go back light.",
+    "source": "placebo"
+   },
+   {
+    "a": "Mr. Lusk was there",
+    "b": "Mr. Voss had some of the men stand in a ring with their arms linked, and only women and children were let through.",
+    "source": "v1"
+   }
+  ],
+  "X04": [
+   {
+    "a": "A woman screamed both times",
+    "b": "A lady in a grey hat had the tiller for most of the night.",
+    "source": "placebo"
+   },
+   {
+    "a": "the falls were stiff and my fingers would not close properly on them",
+    "b": "Our boat went down unevenly",
+    "source": "v2"
+   },
+   {
+    "a": "We saw her lights go out",
+    "b": "We saw the rows of portholes slanting down into the sea, and then the lights went out.",
+    "source": "v1"
+   },
+   {
+    "a": "It was cold enough that the falls were stiff and my fingers would not close properly on them.",
+    "b": "Our boat went down unevenly.",
+    "source": "v1"
+   },
+   {
+    "a": "It was cold enough that the falls were stiff",
+    "b": "My end dropped first and a woman beside me screamed",
+    "source": "v1"
+   },
+   {
+    "a": "I thought we had dropped a blade.",
+    "b": "Our boat went down unevenly. My end dropped first",
+    "source": "v1"
+   },
+   {
+    "a": "I said we had too few who could row and they would swamp us.",
+    "b": "Some of us asked to go back and others would not have it",
+    "source": "v1"
+   },
+   {
+    "a": "A woman screamed both times",
+    "b": "My end dropped first and a woman beside me screamed, but Jarvis shouted up and they levelled it.",
+    "source": "v1"
+   },
+   {
+    "a": "We saw her lights go out",
+    "b": "There was no lamp that we could find, and Jarvis burned some letters from his pocket so that the other boats might see us.",
+    "source": "placebo"
+   }
+  ],
+  "X05": [
+   {
+    "a": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were.",
+    "b": "An officer, Mr. Frame I was told, came to the door more than once and asked for ladies. Nobody moved",
+    "source": "v1"
+   },
+   {
+    "a": "Mr. Frame had it swung out and was asking for people, but they would not come.",
+    "b": "There were empty seats",
+    "source": "v1"
+   },
+   {
+    "a": "I had come off my watch and was not long turned in when we hit",
+    "b": "who told him he had been a lookout",
+    "source": "v2"
+   },
+   {
+    "a": "some married men",
+    "b": "When the officer had no more ladies coming he said, \"Go along, both of you,\" and so we went together.",
+    "source": "v1"
+   },
+   {
+    "a": "In some of them people were still sitting about",
+    "b": "A gentleman near us said we should all be back in bed in an hour and would look foolish.",
+    "source": "v1"
+   },
+   {
+    "a": "One lady had brought a little dog under her coat",
+    "b": "There was a small dog in the boat",
+    "source": "v1"
+   },
+   {
+    "a": "there was room for a good many more",
+    "b": "My husband took an oar beside one of the crew, a man called Hobbs, who told him he had been a lookout.",
+    "source": "placebo"
+   },
+   {
+    "a": "we burned a lady's handkerchief to be seen",
+    "b": "The men tried a good many matches on the lantern and gave it up.",
+    "source": "v1"
+   },
+   {
+    "a": "In some of them people were still sitting about",
+    "b": "After it was dark we heard the people.",
+    "source": "placebo"
+   },
+   {
+    "a": "We had a lamp that would not burn",
+    "b": "The men tried a good many matches on the lantern and gave it up.",
+    "source": "v1"
+   },
+   {
+    "a": "We were under forty and there was room for a good many more",
+    "b": "There was a small dog in the boat, and a Mrs.",
+    "source": "placebo"
+   },
+   {
+    "a": "there was room for a good many more",
+    "b": "An officer, Mr. Frame I was told, came to the door more than once and asked for ladies. Nobody moved.",
+    "source": "v1"
+   },
+   {
+    "a": "We had a lamp that would not burn.",
+    "b": "I gave up my handkerchief to be burned as a signal",
+    "source": "v1"
+   },
+   {
+    "a": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were.",
+    "b": "came to the door more than once and asked for ladies. Nobody moved",
+    "source": "v1"
+   },
+   {
+    "a": "One lady had brought a little dog under her coat and another woman complained of it.",
+    "b": "a Mrs. Carew was unpleasant about it",
+    "source": "v1"
+   },
+   {
+    "a": "We were under forty and there was room for a good many more",
+    "b": "When the officer had no more ladies coming he said, \"Go along, both of you,\"",
+    "source": "v1"
+   }
+  ],
+  "X06": [
+   {
+    "a": "they transferred some passengers to us, I think four ladies and a baby and one gentleman, as I wanted an extra gentleman for oar pulling.",
+    "b": "five people were put into our boat from another one",
+    "source": "v1"
+   },
+   {
+    "a": "Mr. Frame lowered one end and my mate on lookout lowered the other.",
+    "b": "He was great friends with the man at the other end of the boat.",
+    "source": "v1"
+   },
+   {
+    "a": "I was ordered to pull away from the ship for safety for the time being",
+    "b": "the women were nervous about the suction",
+    "source": "v1"
+   },
+   {
+    "a": "Mr. Frame lowered one end and my mate on lookout lowered the other.",
+    "b": "We waited perhaps three-quarters of an hour and saw the Corinth sink.",
+    "source": "placebo"
+   }
+  ],
+  "X07": [
+   {
+    "a": "I could not get near the light.",
+    "b": "I saw it distinctly, a boat of some kind, about ten miles off.",
+    "source": "v1"
+   },
+   {
+    "a": "one sailor besides myself, and two stewards",
+    "b": "I never had an oar in my hand before",
+    "source": "v2"
+   },
+   {
+    "a": "I thought they were only sending us away for an hour or so",
+    "b": "When you come back you will need a pass",
+    "source": "v2"
+   },
+   {
+    "a": "I thought they were only sending us away for an hour or so",
+    "b": "Before we were cut loose two of the men, dining-room stewards I think, took out cigarettes and lighted them.",
+    "source": "placebo"
+   },
+   {
+    "a": "one sailor besides myself, and two stewards",
+    "b": "We heard four explosions, saw the Corinth go down, and heard the yells.",
+    "source": "placebo"
+   },
+   {
+    "a": "The captain told me to row for the light, land the passengers and return to the ship.",
+    "b": "Some of the men said, \"When you come back you will need a pass.\"",
+    "source": "v1"
+   },
+   {
+    "a": "The captain told me to row for the light",
+    "b": "I saw it distinctly, a boat of some kind, about ten miles off.",
+    "source": "v1"
+   },
+   {
+    "a": "there was a man coming with two or three lamps in his hand, so I went back",
+    "b": "The lamp on the boat was worth nothing",
+    "source": "v2"
+   },
+   {
+    "a": "An officer sent me for a lamp",
+    "b": "The lamp on the boat was worth nothing.",
+    "source": "v1"
+   },
+   {
+    "a": "I could not get near the light",
+    "b": "We rowed about three-quarters of an hour and made no headway toward it",
+    "source": "v1"
+   }
+  ],
+  "X08": [
+   {
+    "a": "We saw her lights go out",
+    "b": "A lady behind me begged Jarvis to turn round, and he said there were not enough of us to manage it and we should be pulled over.",
+    "source": "placebo"
+   },
+   {
+    "a": "a young steward who had never held an oar",
+    "b": "The steward in front of us kept missing the water and wetting us",
+    "source": "v1"
+   },
+   {
+    "a": "There was one other seaman, a young steward who had never held an oar, and an elderly gentleman who had handed his wife in and was told to follow because we were short of men.",
+    "b": "we should be pulled over",
+    "source": "v1"
+   },
+   {
+    "a": "We saw her lights go out and heard the people. Some in our boat wanted to go back. I said we had too few who could row and they would swamp us.",
+    "b": "there were not enough of us to manage it and we should be pulled over",
+    "source": "v1"
+   },
+   {
+    "a": "It was cold enough that the falls were stiff",
+    "b": "One end dropped and then the other",
+    "source": "v1"
+   },
+   {
+    "a": "There was one other seaman, a young steward who had never held an oar, and an elderly gentleman who had handed his wife in and was told to follow because we were short of men.",
+    "b": "I was hoisted up her side in a sort of canvas seat, and a stewardess gave me brandy.",
+    "source": "placebo"
+   },
+   {
+    "a": "if she might go back for her spectacles",
+    "b": "I had come up without my spectacles and I see very badly without them, and I asked the sailor by the boat whether I had time to fetch them. He said no, quite sharply.",
+    "source": "v1"
+   },
+   {
+    "a": "It was cold enough that the falls were stiff and my fingers would not close properly on them.",
+    "b": "One end dropped and then the other",
+    "source": "v1"
+   },
+   {
+    "a": "We saw her lights go out",
+    "b": "To me it was a row of yellow light on a slant, and then it was not there.",
+    "source": "v1"
+   },
+   {
+    "a": "the falls were stiff and my fingers would not close properly on them",
+    "b": "One end dropped and then the other",
+    "source": "v2"
+   },
+   {
+    "a": "an elderly gentleman who had handed his wife in and was told to follow because we were short of men.",
+    "b": "he kept saying he had been ordered to come, as though somebody would ask",
+    "source": "v1"
+   },
+   {
+    "a": "We saw her lights go out and heard the people. Some in our boat wanted to go back. I said we had too few who could row and they would swamp us.",
+    "b": "I could not see the ship well at the end.",
+    "source": "placebo"
+   },
+   {
+    "a": "A child had no shoes",
+    "b": "There was a small child crying with cold until Jarvis did up its feet in his scarf.",
+    "source": "v1"
+   },
+   {
+    "a": "It was warm inside and the boat looked a long way up from the water.",
+    "b": "I did not care to go",
+    "source": "v1"
+   },
+   {
+    "a": "an elderly gentleman who had handed his wife in and was told to follow",
+    "b": "there was an old couple by me, the wife in first and her husband sent in after her, and he kept saying he had been ordered to come, as though somebody would ask.",
+    "source": "v1"
+   }
+  ],
+  "X09": [
+   {
+    "a": "Mr. Voss stood in front and said he would have order, and a few men who had got in were made to get out again.",
+    "b": "When I came to it that was over and it was being filled with women and children, foreign people mostly, from the third class.",
+    "source": "placebo"
+   },
+   {
+    "a": "A man jumped from the deck above and landed across the stern. He hurt a woman's shoulder, and hurt himself too.",
+    "b": "A man came down on top of us from above",
+    "source": "v1"
+   },
+   {
+    "a": "some pushing",
+    "b": "There had been a rush at it shortly before and Mr. Voss had cleared some men out.",
+    "source": "v1"
+   },
+   {
+    "a": "I would not take the boat in among the rest.",
+    "b": "No one ordered me to, and no one told me not to.",
+    "source": "placebo"
+   },
+   {
+    "a": "Mr. Voss told me to take charge.",
+    "b": "I am told I should have counted the people in the water or urged him to return",
+    "source": "v1"
+   },
+   {
+    "a": "There was a crowd and some pushing. Mr. Voss stood in front and said he would have order, and a few men who had got in were made to get out again.",
+    "b": "There had been a rush at it shortly before and Mr. Voss had cleared some men out",
+    "source": "v1"
+   },
+   {
+    "a": "some pushing",
+    "b": "Our boat was the forward collapsible on the starboard side.",
+    "source": "placebo"
+   },
+   {
+    "a": "a few men who had got in were made to get out again",
+    "b": "There had been a rush at it shortly before and Mr. Voss had cleared some men out.",
+    "source": "v1"
+   },
+   {
+    "a": "There was no light and no compass that I could find",
+    "b": "It was got ready in a great hurry.",
+    "source": "v1"
+   },
+   {
+    "a": "The canvas did not stand properly on one side and water slopped over",
+    "b": "It was wet the whole time",
+    "source": "v2"
+   },
+   {
+    "a": "there was very little time left",
+    "b": "It was got ready in a great hurry. There had been a rush at it shortly before and Mr. Voss had cleared some men out.",
+    "source": "v1"
+   },
+   {
+    "a": "We took in one man, a stoker I think, and he lay in the bottom shaking.",
+    "b": "A man was pulled in, very far gone",
+    "source": "v1"
+   },
+   {
+    "a": "a few men who had got in were made to get out again",
+    "b": "There had been a rush at it shortly before",
+    "source": "v1"
+   },
+   {
+    "a": "Mr. Voss stood in front and said he would have order, and a few men who had got in were made to get out again.",
+    "b": "There had been a rush at it shortly before and Mr. Voss had cleared some men out",
+    "source": "v1"
+   },
+   {
+    "a": "Mr. Voss stood in front and said he would have order",
+    "b": "There had been a rush at it shortly before and Mr. Voss had cleared some men out.",
+    "source": "v1"
+   },
+   {
+    "a": "I would not take the boat in among the rest.",
+    "b": "I have been asked about this a good deal",
+    "source": "v1"
+   }
+  ],
+  "X10": [
+   {
+    "a": "He had a full boat and gave us 10, which made 35.",
+    "b": "We waited perhaps three-quarters of an hour and saw the Corinth sink.",
+    "source": "placebo"
+   },
+   {
+    "a": "He had a full boat and gave us 10, which made 35.",
+    "b": "five people were put into our boat from another one",
+    "source": "v1"
+   },
+   {
+    "a": "He had a full boat and gave us 10, which made 35. Then he went back to the ship.",
+    "b": "five people were put into our boat from another one",
+    "source": "v1"
+   },
+   {
+    "a": "Mr. Dane told us to tie up to each other, as we would be better seen.",
+    "b": "we were separated from all the boats except one, which tied to us and stayed",
+    "source": "v1"
+   }
+  ],
+  "X11": [
+   {
+    "a": "Mr. Frame had it swung out and was asking for people, but they would not come.",
+    "b": "there was certainly room for a good many more",
+    "source": "v1"
+   },
+   {
+    "a": "In some of them people were still sitting about",
+    "b": "It did not seem possible that she would sink",
+    "source": "v1"
+   },
+   {
+    "a": "I had come off my watch and was not long turned in when we hit.",
+    "b": "There was a jar and then the engines stopped.",
+    "source": "v1"
+   },
+   {
+    "a": "a gentleman in evening shoes who did his best",
+    "b": "My husband and I had been playing cards and had only just gone down to our room",
+    "source": "v2"
+   },
+   {
+    "a": "We were under forty and there was room for a good many more",
+    "b": "My husband and I had been playing cards and had only just gone down to our room.",
+    "source": "placebo"
+   },
+   {
+    "a": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were.",
+    "b": "there was certainly room for a good many more",
+    "source": "v1"
+   },
+   {
+    "a": "some married men",
+    "b": "There were three of the crew, and one of them was Hobbs, who told us he had been in the lookout.",
+    "source": "placebo"
+   },
+   {
+    "a": "There was talk of going back and the passengers were against it.",
+    "b": "others said we would be swamped. We did not go",
+    "source": "v1"
+   },
+   {
+    "a": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were.",
+    "b": "There was a jar and then the engines stopped.",
+    "source": "placebo"
+   },
+   {
+    "a": "there was room for a good many more",
+    "b": "Hardly anyone was about. Mr. Frame was calling for ladies, and people were laughing and saying they were better off where they were.",
+    "source": "v1"
+   },
+   {
+    "a": "we burned a lady's handkerchief to be seen",
+    "b": "We had no lamp and no water that anyone could find.",
+    "source": "v1"
+   },
+   {
+    "a": "We were under forty and there was room for a good many more",
+    "b": "Mr. Frame looked round, saw no other women coming forward, and said, \"Get in, both of you.\"",
+    "source": "v1"
+   },
+   {
+    "a": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were.",
+    "b": "Hardly anyone was about.",
+    "source": "v1"
+   },
+   {
+    "a": "a gentleman in evening shoes",
+    "b": "My husband and I had been playing cards and had only just gone down to our room.",
+    "source": "v1"
+   },
+   {
+    "a": "some married men",
+    "b": "Mr. Frame looked round, saw no other women coming forward, and said, \"Get in, both of you.\"",
+    "source": "v1"
+   }
+  ],
+  "X12": [
+   {
+    "a": "A French lady held one of the little boys inside her coat",
+    "b": "they had no English, and only one lady could get a word out of them",
+    "source": "v2"
+   },
+   {
+    "a": "Mr. Lusk was there",
+    "b": "Mr. Lusk had charge of the loading. He had us make a ring round her and he let the women through one at a time.",
+    "source": "v1"
+   },
+   {
+    "a": "One oar was broken at the blade",
+    "b": "Pike came up with his boat and made us fast to some others.",
+    "source": "placebo"
+   },
+   {
+    "a": "The crew stood round with arms linked so that only women and children got through.",
+    "b": "he let the women through one at a time",
+    "source": "v1"
+   },
+   {
+    "a": "One oar was broken at the blade",
+    "b": "She was frozen down to her chocks, and we prised her loose with one of her own oars, there being nothing else to hand.",
+    "source": "v1"
+   },
+   {
+    "a": "We fitted it into the davits where another boat had gone",
+    "b": "The boat that went before us from those davits had left a loose end of wire guy hanging down the ship's side, and I sang out to mind it as we went.",
+    "source": "placebo"
+   },
+   {
+    "a": "or so I understood",
+    "b": "I told him I had water over the bottom boards and did not like the way she was sitting, and he took some of my people out.",
+    "source": "v1"
+   },
+   {
+    "a": "the canvas caught on something and we had to push off with our hands",
+    "b": "had left a loose end of wire guy hanging down the ship's side",
+    "source": "v2"
+   },
+   {
+    "a": "One oar was broken at the blade",
+    "b": "we prised her loose with one of her own oars",
+    "source": "v2"
+   },
+   {
+    "a": "the canvas caught on something",
+    "b": "I tried to ask their names, but they had no English, and only one lady could get a word out of them.",
+    "source": "placebo"
+   },
+   {
+    "a": "most of the boats were gone and the deck sloped badly toward the bow",
+    "b": "I had been at the boats on the port side since the order came to clear them, and had seen most of them away.",
+    "source": "v1"
+   },
+   {
+    "a": "A man put two little boys in and stepped back without saying anything.",
+    "b": "There were two small boys with nobody belonging to them",
+    "source": "v1"
+   },
+   {
+    "a": "One oar was broken at the blade",
+    "b": "we prised her loose with one of her own oars, there being nothing else to hand",
+    "source": "v1"
+   },
+   {
+    "a": "As we went down the side the canvas caught on something",
+    "b": "The boat that went before us from those davits had left a loose end of wire guy hanging down the ship's side",
+    "source": "v1"
+   },
+   {
+    "a": "I could not feel my feet on the ladder",
+    "b": "We were wet underfoot all night.",
+    "source": "v1"
+   },
+   {
+    "a": "A man put two little boys in and stepped back without saying anything.",
+    "b": "There were two small boys with nobody belonging to them. I tried to ask their names, but they had no English, and only one lady could get a word out of them.",
+    "source": "v1"
+   },
+   {
+    "a": "A French lady held one of the little boys inside her coat.",
+    "b": "only one lady could get a word out of them",
+    "source": "v1"
+   },
+   {
+    "a": "There was not far to lower, as the water had come up so close.",
+    "b": "It was a very short drop",
+    "source": "v1"
+   },
+   {
+    "a": "some of our people were passed across to even the load, or so I understood",
+    "b": "I told him I had water over the bottom boards and did not like the way she was sitting",
+    "source": "v2"
+   },
+   {
+    "a": "I could not feel my feet on the ladder",
+    "b": "I got her away and we pulled out perhaps two hundred yards.",
+    "source": "placebo"
+   },
+   {
+    "a": "one of the stays would not lock until a fireman hit it with the heel of his boot",
+    "b": "did not like the way she was sitting",
+    "source": "v1"
+   },
+   {
+    "a": "One oar was broken at the blade",
+    "b": "The boat that went before us from those davits had left a loose end of wire guy hanging down the ship's side, and I sang out to mind it as we went.",
+    "source": "placebo"
+   },
+   {
+    "a": "We fitted it into the davits where another boat had gone",
+    "b": "She was stowed flat on the deck and we had to drag her to the davits and get her sides up.",
+    "source": "v1"
+   },
+   {
+    "a": "the canvas caught on something",
+    "b": "The boat that went before us from those davits had left a loose end of wire guy hanging down the ship's side",
+    "source": "v1"
+   }
+  ],
+  "X13": [
+   {
+    "a": "her husband took to the water and climbed in after we were afloat",
+    "b": "We got her clear of the ship and the people were put in afterwards.",
+    "source": "v1"
+   },
+   {
+    "a": "there was nobody to lower the after fall until Mr. Orde went aboard again and did it himself.",
+    "b": "Orde was the last officer I saw there.",
+    "source": "placebo"
+   },
+   {
+    "a": "there was nobody to lower the after fall until Mr. Orde went aboard again and did it himself.",
+    "b": "the foremost fall went down and the after one seemed to hang",
+    "source": "v1"
+   },
+   {
+    "a": "as we had not enough men to pull",
+    "b": "Mr. Dane took one seaman out of ours",
+    "source": "v1"
+   },
+   {
+    "a": "we had not enough men to pull",
+    "b": "I only had two oars pulling",
+    "source": "v1"
+   },
+   {
+    "a": "He had a full boat and gave us 10, which made 35.",
+    "b": "one that was overloaded",
+    "source": "v1"
+   },
+   {
+    "a": "her husband took to the water and climbed in after we were afloat",
+    "b": "When we were lowered the foremost fall went down and the after one seemed to hang.",
+    "source": "placebo"
+   },
+   {
+    "a": "there was nobody to lower the after fall until Mr. Orde went aboard again and did it himself",
+    "b": "the after one seemed to hang",
+    "source": "v2"
+   },
+   {
+    "a": "Next day I was greatly surprised to see Mr. Orde, as I was sure he had gone down.",
+    "b": "Mr. Orde was the last officer I saw there.",
+    "source": "v1"
+   },
+   {
+    "a": "We were some of the last",
+    "b": "He towed us to a collapsible that was awash",
+    "source": "v2"
+   },
+   {
+    "a": "we had not enough men to pull",
+    "b": "Mr. Dane took one seaman out of ours",
+    "source": "v2"
+   }
+  ],
+  "X14": [
+   {
+    "a": "We had a lamp that would not burn.",
+    "b": "a sailor felt for it in the dark",
+    "source": "v1"
+   },
+   {
+    "a": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were.",
+    "b": "I went up the ladder by myself, with a rope round my waist, and my husband came just behind me.",
+    "source": "placebo"
+   },
+   {
+    "a": "We had a lamp that would not burn.",
+    "b": "The oil can had tipped over in there on the way down, and everything that came out of it smelt of paraffin",
+    "source": "v1"
+   },
+   {
+    "a": "some married men",
+    "b": "Mr. Frame looked about, saw no one else coming, and waved the men in after us.",
+    "source": "v1"
+   },
+   {
+    "a": "Mr. Frame had it swung out and was asking for people, but they would not come.",
+    "b": "Mr. Frame was beside our boat with his hand held out",
+    "source": "v1"
+   },
+   {
+    "a": "a gentleman in evening shoes",
+    "b": "had only just gone down when the ship struck. He was still dressed",
+    "source": "v1"
+   },
+   {
+    "a": "We had a lamp that would not burn",
+    "b": "It was day when we reached the Merrow.",
+    "source": "placebo"
+   },
+   {
+    "a": "I had biscuits from the locker but nobody wanted them.",
+    "b": "Some of us said we ought not to go near, and I am sorry to say I was one.",
+    "source": "placebo"
+   },
+   {
+    "a": "a gentleman in evening shoes",
+    "b": "My husband and I had been playing cards with two friends and had only just gone down when the ship struck. He was still dressed",
+    "source": "v1"
+   },
+   {
+    "a": "I had biscuits from the locker but nobody wanted them.",
+    "b": "everything that came out of it smelt of paraffin",
+    "source": "v1"
+   },
+   {
+    "a": "then some married men",
+    "b": "a young bride behind me said the same about hers",
+    "source": "v2"
+   },
+   {
+    "a": "a gentleman in evening shoes who did his best",
+    "b": "He was still dressed",
+    "source": "v2"
+   },
+   {
+    "a": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were",
+    "b": "He was still dressed, and he went out to ask and came back to say that there was ice on the deck forward and I had better put on something warm.",
+    "source": "placebo"
+   },
+   {
+    "a": "We had a lamp that would not burn.",
+    "b": "there was some trouble about a plug, and a sailor felt for it in the dark",
+    "source": "v1"
+   },
+   {
+    "a": "there was room for a good many more",
+    "b": "Mr. Frame looked about, saw no one else coming",
+    "source": "v1"
+   },
+   {
+    "a": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were",
+    "b": "A steward at the door had been telling everyone that we should all be back on board for breakfast.",
+    "source": "v1"
+   },
+   {
+    "a": "We were under forty and there was room for a good many more",
+    "b": "Mr. Frame looked about, saw no one else coming, and waved the men in after us.",
+    "source": "v1"
+   },
+   {
+    "a": "said they were safer where they were",
+    "b": "A steward at the door had been telling everyone that we should all be back on board for breakfast",
+    "source": "v2"
+   },
+   {
+    "a": "We had a lamp that would not burn",
+    "b": "The oil can had tipped over in there on the way down",
+    "source": "v2"
+   },
+   {
+    "a": "In some of them people were still sitting about.",
+    "b": "A steward at the door had been telling everyone that we should all be back on board for breakfast.",
+    "source": "v1"
+   },
+   {
+    "a": "There was talk of going back and the passengers were against it. I did not argue as much as I should have.",
+    "b": "Some of us said we ought not to go near",
+    "source": "v1"
+   },
+   {
+    "a": "They stood about in the doorway of the lounge in their night things and overcoats and said they were safer where they were.",
+    "b": "Mr. Frame looked about, saw no one else coming, and waved the men in after us",
+    "source": "v1"
+   }
+  ],
+  "X15": [
+   {
+    "a": "asked me if she might go back for her spectacles and I told her no",
+    "b": "I wrote out Mrs. Carrick's cable to her son for her, as she could not see the form",
+    "source": "v2"
+   },
+   {
+    "a": "I thought we had dropped a blade.",
+    "b": "One of the men letting out the ropes above us was a cook, still in his apron, and the other kept shouting at him to keep pace.",
+    "source": "v1"
+   },
+   {
+    "a": "We went down in jerks, the after end first, then the forward",
+    "b": "One of the men letting out the ropes above us was a cook, still in his apron, and the other kept shouting at him to keep pace.",
+    "source": "v1"
+   },
+   {
+    "a": "We saw her lights go out",
+    "b": "I saw the rows of lights go under one by one, and then they all went out together.",
+    "source": "v1"
+   },
+   {
+    "a": "asked me if she might go back for her spectacles and I told her no",
+    "b": "It was the coldest night I have ever known.",
+    "source": "placebo"
+   },
+   {
+    "a": "A stout woman from third class rowed better than the steward.",
+    "b": "I took an oar with a Mrs. Dolan, a big woman from the third class, and she showed me how to put my feet. Her father had a herring boat and she had gone out with him as a girl.",
+    "source": "v1"
+   },
+   {
+    "a": "One lady in a grey fur asked me if she might go back for her spectacles and I told her no.",
+    "b": "as she could not see the form",
+    "source": "v1"
+   },
+   {
+    "a": "It was cold enough that the falls were stiff and my fingers would not close properly on them.",
+    "b": "the other kept shouting at him to keep pace",
+    "source": "v1"
+   },
+   {
+    "a": "It was cold enough that the falls were stiff",
+    "b": "the other kept shouting at him to keep pace",
+    "source": "v1"
+   },
+   {
+    "a": "a young steward who had never held an oar",
+    "b": "The steward was only a boy and cried a little",
+    "source": "v1"
+   },
+   {
+    "a": "A child had no shoes",
+    "b": "She had lifted the child straight out of her berth, still asleep, and the mother was following with the baby.",
+    "source": "v1"
+   },
+   {
+    "a": "I said we had too few who could row and they would swamp us.",
+    "b": "Others said no, and Jarvis said no",
+    "source": "v1"
+   },
+   {
+    "a": "A stout woman from third class rowed better than the steward",
+    "b": "Her father had a herring boat and she had gone out with him as a girl",
+    "source": "v2"
+   },
+   {
+    "a": "A child had no shoes",
+    "b": "In front of us was a stewardess with a small girl on her lap. She had lifted the child straight out of her berth, still asleep",
+    "source": "v1"
+   },
+   {
+    "a": "We went down in jerks, the after end first, then the forward",
+    "b": "Dolan, a big woman from the third class, and she showed me how to put my feet.",
+    "source": "placebo"
+   },
+   {
+    "a": "a young steward who had never held an oar",
+    "b": "Carrick's cable to her son for her, as she could not see the form.",
+    "source": "placebo"
+   },
+   {
+    "a": "A child had no shoes",
+    "b": "She had lifted the child straight out of her berth, still asleep",
+    "source": "v2"
+   },
+   {
+    "a": "Mr. Orde was seeing to the loading there.",
+    "b": "Mr. Orde was at our boat",
+    "source": "v1"
+   },
+   {
+    "a": "We saw her lights go out",
+    "b": "She had lifted the child straight out of her berth, still asleep, and the mother was following with the baby.",
+    "source": "placebo"
+   }
+  ],
+  "X16": [
+   {
+    "a": "A man put two little boys in and stepped back without saying anything.",
+    "b": "I took the second one from a man's hands, and when I looked up again he had gone back among the others. I thought at the time he was the father but I did not ask.",
+    "source": "v1"
+   },
+   {
+    "a": "A man put two little boys in and stepped back without saying anything.",
+    "b": "one with a toy of some kind in his fist. I took the second one from a man's hands",
+    "source": "v1"
+   },
+   {
+    "a": "most of the boats were gone and the deck sloped badly toward the bow",
+    "b": "I was at the wheel until I was relieved, and then I was put to the boats. I worked at three or four on the port side before ours",
+    "source": "v1"
+   },
+   {
+    "a": "A French lady held one of the little boys inside her coat.",
+    "b": "I remember two small boys, one with a toy of some kind in his fist",
+    "source": "v1"
+   },
+   {
+    "a": "some of our people were passed across to even the load, or so I understood",
+    "b": "I was at the wheel until I was relieved, and then I was put to the boats.",
+    "source": "placebo"
+   },
+   {
+    "a": "some of our people were passed across to even the load",
+    "b": "He took some out of ours and I was left with fewer to pull",
+    "source": "v1"
+   },
+   {
+    "a": "or so I understood",
+    "b": "Lusk told me to go in her and take the tiller.",
+    "source": "placebo"
+   },
+   {
+    "a": "some of our people were passed across to even the load, or so I understood",
+    "b": "He took some out of ours and I was left with fewer to pull",
+    "source": "v1"
+   },
+   {
+    "a": "One oar was broken at the blade",
+    "b": "One of the oars was no good",
+    "source": "v1"
+   },
+   {
+    "a": "some of our people were passed across to even the load, or so I understood",
+    "b": "wanted to put his people into others so he could go back and look",
+    "source": "v2"
+   },
+   {
+    "a": "A man put two little boys in and stepped back without saying anything.",
+    "b": "I took the second one from a man's hands, and when I looked up again he had gone back among the others",
+    "source": "v1"
+   },
+   {
+    "a": "or so I understood",
+    "b": "Mr. Dane came up with his boat and wanted to put his people into others so he could go back and look.",
+    "source": "v1"
+   },
+   {
+    "a": "Mr. Lusk was there.",
+    "b": "The women asked me what it was, and I told them it was men in the boats calling to each other.",
+    "source": "placebo"
+   },
+   {
+    "a": "A man put two little boys in and stepped back without saying anything.",
+    "b": "By then people understood how things were, and he had some of the men make a ring round her with their arms locked.",
+    "source": "placebo"
+   },
+   {
+    "a": "The crew stood round with arms linked so that only women and children got through.",
+    "b": "he had some of the men make a ring round her with their arms locked",
+    "source": "v1"
+   },
+   {
+    "a": "The crew stood round with arms linked so that only women and children got through.",
+    "b": "She was not full, but there were no more women that we could see",
+    "source": "v1"
+   },
+   {
+    "a": "I could not feel my feet on the ladder",
+    "b": "She had taken in water, over the ankles",
+    "source": "v1"
+   },
+   {
+    "a": "Mr. Lusk was there",
+    "b": "Mr. Lusk had charge of filling it. By then people understood how things were, and he had some of the men make a ring round her with their arms locked.",
+    "source": "v1"
+   },
+   {
+    "a": "Mr. Lusk was there.",
+    "b": "Mr. Lusk had charge of filling it.",
+    "source": "v1"
+   }
+  ],
+  "X17": [
+   {
+    "a": "we found four men, Chinamen I think, or Filipinos, who came up between the seats",
+    "b": "After we got away we found four Chinamen stowed away under the thwarts.",
+    "source": "v1"
+   },
+   {
+    "a": "There was no reply, so Mr. Garrow came aboard, and another gentleman.",
+    "b": "We saw a light some distance off, which we thought was a ship, and tried to pull to it.",
+    "source": "placebo"
+   },
+   {
+    "a": "There was no reply, so Mr. Garrow came aboard, and another gentleman.",
+    "b": "One other man was a passenger I knew.",
+    "source": "v1"
+   },
+   {
+    "a": "because it was the only stationary light",
+    "b": "There was another boat with a light.",
+    "source": "v1"
+   },
+   {
+    "a": "a light a little on the port bow",
+    "b": "We saw a light some distance off, which we thought was a ship, and tried to pull to it. There was another boat with a light. We hailed her but got no answer.",
+    "source": "v1"
+   },
+   {
+    "a": "found four men, Chinamen I think, or Filipinos, who came up between the seats",
+    "b": "After we got away we found four Chinamen stowed away under the thwarts.",
+    "source": "v1"
+   },
+   {
+    "a": "because it was the only stationary light",
+    "b": "I had been helping get the boats out on the starboard side and putting the women and children in.",
+    "source": "placebo"
+   },
+   {
+    "a": "There was no reply, so Mr. Garrow came aboard, and another gentleman. They got in the after part, where I was attending the after fall. I did not hear anyone ask them.",
+    "b": "No one told me to.",
+    "source": "v1"
+   },
+   {
+    "a": "a boat carrying a green light",
+    "b": "She was very much down by the head, and her green starboard light was just about level with the water.",
+    "source": "v1"
+   },
+   {
+    "a": "We pulled for a white light, roughly 5 miles off, because it was the only stationary light, but seemed to get no nearer. I think it was a sailing ship.",
+    "b": "We saw a light some distance off, which we thought was a ship",
+    "source": "v1"
+   },
+   {
+    "a": "to draw the attention of a light a little on the port bow",
+    "b": "We saw a light some distance off, which we thought was a ship, and tried to pull to it.",
+    "source": "v1"
+   },
+   {
+    "a": "we found four men, Chinamen I think, or Filipinos, who came up between the seats",
+    "b": "They were nearly all third-class passengers as far as I could see.",
+    "source": "placebo"
+   },
+   {
+    "a": "I did not hear anyone ask them.",
+    "b": "There was room in the boat, and as she was being lowered away I got in. No one told me to.",
+    "source": "v1"
+   },
+   {
+    "a": "about 25 past 12 I saw a boat on the starboard beam",
+    "b": "We saw a light some distance off, which we thought was a ship, and tried to pull to it.",
+    "source": "v1"
+   },
+   {
+    "a": "the rubbing strake kept catching on the rivets",
+    "b": "our boat was getting hung up on the outside of the ship and rubbing right along her",
+    "source": "v1"
+   }
+  ],
+  "X18": [
+   {
+    "a": "about 25 past 12 I saw a boat on the starboard beam",
+    "b": "I saw it distinctly, a boat of some kind, about ten miles off.",
+    "source": "v1"
+   },
+   {
+    "a": "a light a little on the port bow",
+    "b": "One man filled a pipe and smoked, with woolen rugs all around us.",
+    "source": "placebo"
+   },
+   {
+    "a": "I heard a sort of rumbling, like distant thunder.",
+    "b": "We heard four explosions",
+    "source": "v1"
+   },
+   {
+    "a": "the attention of a light a little on the port bow",
+    "b": "got into the boat from the top deck, on the left side",
+    "source": "v2"
+   },
+   {
+    "a": "When daylight broke we found four men, Chinamen I think, or Filipinos, who came up between the seats.",
+    "b": "22 women and 4 men, and no male passengers",
+    "source": "v1"
+   },
+   {
+    "a": "about 25 past 12 I saw a boat on the starboard beam",
+    "b": "I had a cane with an electric light in it, and that was the only light we had.",
+    "source": "placebo"
+   },
+   {
+    "a": "We pulled for a white light, roughly 5 miles off, because it was the only stationary light, but seemed to get no nearer. I think it was a sailing ship.",
+    "b": "I saw it distinctly, a boat of some kind, about ten miles off",
+    "source": "v1"
+   },
+   {
+    "a": "to draw the attention of a light a little on the port bow",
+    "b": "I saw it distinctly, a boat of some kind, about ten miles off.",
+    "source": "v1"
+   },
+   {
+    "a": "a light a little on the port bow",
+    "b": "I saw it distinctly, a boat of some kind, about ten miles off.",
+    "source": "v1"
+   }
+  ],
+  "X19": [
+   {
+    "a": "One of the older men died before morning.",
+    "b": "I spoke to him several times, and later he did not answer",
+    "source": "v1"
+   },
+   {
+    "a": "One of the older men died before morning.",
+    "b": "The women we could find were put in, many of them from the third class, with children.",
+    "source": "placebo"
+   },
+   {
+    "a": "The canvas did not stand properly on one side",
+    "b": "He struck the iron stay that held up the side before he fell among the people in the stern",
+    "source": "v1"
+   },
+   {
+    "a": "A man jumped from the deck above and landed across the stern. He hurt a woman's shoulder, and hurt himself too.",
+    "b": "He struck the iron stay that held up the side",
+    "source": "v1"
+   },
+   {
+    "a": "A man jumped from the deck above and landed across the stern. He hurt a woman's shoulder, and hurt himself too.",
+    "b": "He struck the iron stay that held up the side before he fell among the people in the stern",
+    "source": "v1"
+   },
+   {
+    "a": "One of the older men died before morning",
+    "b": "had put his overcoat round two children when we first got in and sat all night in his jacket with his feet in the water",
+    "source": "v2"
+   },
+   {
+    "a": "A man jumped from the deck above and landed across the stern. He hurt a woman's shoulder, and hurt himself too.",
+    "b": "A good number of people had already gone away toward the stern, a report having got about that boats would be loaded there.",
+    "source": "placebo"
+   },
+   {
+    "a": "The ship had a list and we scraped on the rivet heads coming down.",
+    "b": "We had to push ourselves off from the ship's plates",
+    "source": "v1"
+   },
+   {
+    "a": "The canvas did not stand properly on one side",
+    "b": "He struck the iron stay that held up the side before he fell",
+    "source": "v2"
+   },
+   {
+    "a": "some pushing",
+    "b": "We had to push ourselves off from the ship's plates.",
+    "source": "v1"
+   },
+   {
+    "a": "when no more could be found near, men were let in",
+    "b": "A good number of people had already gone away toward the stern, a report having got about that boats would be loaded there",
+    "source": "v2"
+   },
+   {
+    "a": "baling with a tin she found, and later with her shoe",
+    "b": "baling until the tin slipped out of her fingers and went over the side",
+    "source": "v2"
+   }
+  ],
+  "X20": [
+   {
+    "a": "the ladies objected to having those men",
+    "b": "After we got away we found four Chinamen stowed away under the thwarts.",
+    "source": "v1"
+   }
+  ]
+ }
+}

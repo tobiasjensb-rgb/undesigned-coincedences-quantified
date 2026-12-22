@@ -32,3 +32,9 @@ A pair's score is its number of counted links, averaged over both judges. Contra
 The same judging instructions are given examples that New Testament authors accept and ones they or their critics set
 aside. The instructions are usable if both judges count at least 4 of the 5 accepted examples and at most 1 of the 5
 set aside. The judges will know these passages, so this tests whether the instructions match the literature's usage only.
+
+## Change made after calibration, before scoring the pilot pairs
+
+The first two judges were different models. Claude Opus counted 5 of 5 accepted examples and 0 of 5 set aside. Claude
+Sonnet counted 3 of 5 and 0 of 5, which fails the rule above. Both judges are therefore Opus, and a second Opus judge
+is calibrated before use. Sonnet's marks are kept in `data/sonnet_calibration.json`.

@@ -1,0 +1,102 @@
+{
+ "X02": {
+  "fits": [
+   {
+    "a": "a few men who had got in were made to get out again",
+    "b": "we found four men lying in the bottom of the boat between the thwarts"
+   }
+  ],
+  "contradictions": []
+ },
+ "X04": {
+  "fits": [
+   {
+    "a": "the falls were stiff and my fingers would not close properly on them",
+    "b": "Our boat went down unevenly"
+   }
+  ],
+  "contradictions": [
+   {
+    "a": "Mr. Orde told me to take charge of her",
+    "b": "Captain Hale was there himself and he told a seaman named Jarvis to get in and take charge"
+   },
+   {
+    "a": "I took the tiller and put women on the oars",
+    "b": "A lady in a grey hat had the tiller for most of the night"
+   }
+  ]
+ },
+ "X05": {
+  "fits": [
+   {
+    "a": "I had come off my watch and was not long turned in when we hit",
+    "b": "who told him he had been a lookout"
+   }
+  ],
+  "contradictions": []
+ },
+ "X07": {
+  "fits": [
+   {
+    "a": "there was a man coming with two or three lamps in his hand, so I went back",
+    "b": "The lamp on the boat was worth nothing"
+   },
+   {
+    "a": "one sailor besides myself, and two stewards",
+    "b": "I never had an oar in my hand before"
+   },
+   {
+    "a": "I thought they were only sending us away for an hour or so",
+    "b": "When you come back you will need a pass"
+   }
+  ],
+  "contradictions": [
+   {
+    "a": "I had 35 ladies",
+    "b": "There were 22 women and 4 men"
+   },
+   {
+    "a": "I pulled for about two hours",
+    "b": "We rowed about three-quarters of an hour and made no headway toward it, so we turned to go back"
+   }
+  ]
+ },
+ "X10": {
+  "fits": [],
+  "contradictions": []
+ },
+ "X12": {
+  "fits": [
+   {
+    "a": "One oar was broken at the blade",
+    "b": "we prised her loose with one of her own oars"
+   },
+   {
+    "a": "the canvas caught on something and we had to push off with our hands",
+    "b": "had left a loose end of wire guy hanging down the ship's side"
+   },
+   {
+    "a": "A French lady held one of the little boys inside her coat",
+    "b": "they had no English, and only one lady could get a word out of them"
+   },
+   {
+    "a": "some of our people were passed across to even the load, or so I understood",
+    "b": "I told him I had water over the bottom boards and did not like the way she was sitting"
+   },
+   {
+    "a": "A man put two little boys in and stepped back without saying anything",
+    "b": "There were two small boys with nobody belonging to them"
+   }
+  ],
+  "contradictions": []
+ },
+ "X17": {
+  "fits": [],
+  "contradictions": [
+   {
+    "a": "There were 39 all told",
+    "b": "There were about 40 women, I should think, and some children"
+   }
+  ]
+ }
+}

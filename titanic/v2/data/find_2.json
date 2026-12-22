@@ -1,0 +1,89 @@
+{
+ "X01": {
+  "fits": [
+   {
+    "a": "there was a man coming with two or three lamps in his hand",
+    "b": "The lamp trimmer was helping there"
+   }
+  ],
+  "contradictions": []
+ },
+ "X06": {
+  "fits": [],
+  "contradictions": []
+ },
+ "X11": {
+  "fits": [
+   {
+    "a": "a gentleman in evening shoes who did his best",
+    "b": "My husband and I had been playing cards and had only just gone down to our room"
+   }
+  ],
+  "contradictions": [
+   {
+    "a": "Lowering was smooth enough",
+    "b": "Our boat went down in jerks"
+   }
+  ]
+ },
+ "X15": {
+  "fits": [
+   {
+    "a": "asked me if she might go back for her spectacles and I told her no",
+    "b": "I wrote out Mrs. Carrick's cable to her son for her, as she could not see the form"
+   },
+   {
+    "a": "A stout woman from third class rowed better than the steward",
+    "b": "Her father had a herring boat and she had gone out with him as a girl"
+   },
+   {
+    "a": "A child had no shoes",
+    "b": "She had lifted the child straight out of her berth, still asleep"
+   },
+   {
+    "a": "We went down in jerks, the after end first, then the forward",
+    "b": "One of the men letting out the ropes above us was a cook, still in his apron, and the other kept shouting at him to keep pace"
+   }
+  ],
+  "contradictions": []
+ },
+ "X16": {
+  "fits": [
+   {
+    "a": "some of our people were passed across to even the load, or so I understood",
+    "b": "wanted to put his people into others so he could go back and look"
+   }
+  ],
+  "contradictions": []
+ },
+ "X18": {
+  "fits": [
+   {
+    "a": "the attention of a light a little on the port bow",
+    "b": "got into the boat from the top deck, on the left side"
+   }
+  ],
+  "contradictions": []
+ },
+ "X19": {
+  "fits": [
+   {
+    "a": "One of the older men died before morning",
+    "b": "had put his overcoat round two children when we first got in and sat all night in his jacket with his feet in the water"
+   },
+   {
+    "a": "The canvas did not stand properly on one side",
+    "b": "He struck the iron stay that held up the side before he fell"
+   },
+   {
+    "a": "baling with a tin she found, and later with her shoe",
+    "b": "baling until the tin slipped out of her fingers and went over the side"
+   },
+   {
+    "a": "when no more could be found near, men were let in",
+    "b": "A good number of people had already gone away toward the stern, a report having got about that boats would be loaded there"
+   }
+  ],
+  "contradictions": []
+ }
+}

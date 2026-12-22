@@ -1,0 +1,112 @@
+{
+ "N01": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "Common Jewish purity custom, known to any writer of the period; A already names the custom itself"
+  }
+ },
+ "N02": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "Author of B knew of the collection from the letters or general tradition"
+  }
+ },
+ "N03": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "Author of A dramatised B's saying about serving, prompted by the rivalry dispute"
+  }
+ },
+ "N04": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "Shared liturgical formula or direct copying"
+  }
+ },
+ "N05": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "Chance: Philip is simply a favoured named character in A"
+  }
+ },
+ "N06": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "Same story repeated from a common source or copied"
+  }
+ },
+ "N07": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "Author of A knew the boast and denial story and wrote a scene reversing it"
+  }
+ },
+ "N08": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "Later writer of A built on known tradition about Timothy's Jewish mother"
+  }
+ },
+ "N09": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "Same well-known biographical fact, repeated from the letters or tradition"
+  }
+ },
+ "N10": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "A's story modelled on the older one in B; barley bread was also common food"
+  }
+ }
+}
