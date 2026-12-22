@@ -1,0 +1,1209 @@
+{
+ "X04": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "door shut for any number of reasons; all crews were being sent to the boats anyway"
+  },
+  "2": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "officers' whistles were a stock feature of such nights"
+  }
+ },
+ "X07": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B written to answer and defend A's admission"
+  },
+  "2": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B retells A's decision"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "canvas chairs were usual for women; B expands on A's chair"
+  },
+  "4": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B repeats A's quoted words"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "6": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B retells A's own climb over the passengers"
+  },
+  "7": {
+   "same_as": 1,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B written to defend A"
+  },
+  "8": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B repeats A's man in the bow"
+  },
+  "9": {
+   "same_as": 1,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B written to defend A"
+  },
+  "10": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B elaborates A's cabin picture"
+  },
+  "11": {
+   "same_as": 4,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B repeats and inserts self into A's scene"
+  }
+ },
+ "X09": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "the light that never got nearer is common to many accounts"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "3": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "passengers objecting to going back is a common story"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "any crowded boat has people sitting in the bottom"
+  },
+  "5": {
+   "same_as": 3,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "common story of women objecting to return"
+  },
+  "6": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "checking the plug was routine at every lowering"
+  }
+ },
+ "X11": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "2": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "shared common report of the tow"
+  },
+  "3": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "officer's warning shots were widely reported"
+  },
+  "4": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "shared common report of the swamped boat"
+  },
+  "5": {
+   "same_as": 0,
+   "different": false,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "passengers were often taken to row; may be another man"
+  }
+ },
+ "X12": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "plug trouble was a stock incident in many boats"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "3": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "everyone heard the cries"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "thick boots welcome on any freezing night; wet boats common"
+  },
+  "5": {
+   "same_as": 1,
+   "different": false,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "one expands the other's lost-plug story, or a stock incident"
+  }
+ },
+ "X17": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "new falls were general knowledge on a new ship"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "boats lacking seamen were common; B merely describes own job"
+  },
+  "5": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "rough lowering reported by many boats"
+  },
+  "6": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "shock of the collision rolled the pencil; list generally known"
+  },
+  "7": {
+   "same_as": 3,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "new falls were general knowledge on a new ship"
+  },
+  "8": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "one repeats the other's rescued man"
+  },
+  "9": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "cold and shock explain silence; B supplies a backstory to A's man"
+  },
+  "10": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "wet boats were common"
+  },
+  "11": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "B invents a background for A's stout woman"
+  },
+  "12": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "biscuit tins were ordinary boat stores"
+  },
+  "13": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "14": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "coincidence of lost shoes, or a very sly borrowing"
+  },
+  "15": {
+   "same_as": 11,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "B invents a background for A's stout woman"
+  },
+  "16": {
+   "same_as": 11,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "B invents a background for A's stout woman"
+  },
+  "17": {
+   "same_as": 9,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "cold and shock explain silence; B supplies a backstory to A's man"
+  },
+  "18": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "19": {
+   "same_as": 3,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "new falls were general knowledge on a new ship"
+  }
+ },
+ "X22": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "closing the watertight doors was known to all the crew"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "quartermasters commanded many boats; may be different boats"
+  },
+  "4": {
+   "same_as": 3,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "quartermasters commanded many boats; may be different boats"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "loading from the deck below was common practice"
+  }
+ },
+ "X23": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "different boats with different experiences; the two do not fit"
+  }
+ },
+ "X24": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "shortage of rowers was general in the boats"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "3": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "a widely told incident of the falling woman"
+  },
+  "4": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "well-known transfer of seamen to the officer's boat"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "rumour of stowaway foreigners circulated among survivors"
+  },
+  "6": {
+   "same_as": 5,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "rumour of stowaway foreigners circulated among survivors"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "8": {
+   "same_as": 5,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "A heard the story aboard the rescue ship from B or others"
+  }
+ },
+ "X26": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B repeats and embroiders A"
+  },
+  "2": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B repeats A's rising water"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "B embroiders A's account of keeping people awake"
+  },
+  "4": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B restates A's order in direct speech"
+  },
+  "5": {
+   "same_as": 0,
+   "different": false,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "B picks up A's floating loaves"
+  },
+  "6": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B repeats A's standing in file"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "8": {
+   "same_as": 1,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B repeats and embroiders A"
+  },
+  "9": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "B carries A's broken side through to the end"
+  }
+ },
+ "X29": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B, having read A, supplies a reason for the stuck pin"
+  },
+  "2": {
+   "same_as": 0,
+   "different": false,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B written expressly to defend A"
+  },
+  "3": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B repeats A's hot-water bottle"
+  },
+  "4": {
+   "same_as": 1,
+   "different": false,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B, having read A, supplies a reason for the stuck pin"
+  },
+  "5": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B answers A's statement directly"
+  },
+  "6": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B repeats A's cap"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "8": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "9": {
+   "same_as": 0,
+   "different": false,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "B repeats A's closing scene"
+  },
+  "10": {
+   "same_as": 2,
+   "different": false,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B written expressly to defend A"
+  }
+ },
+ "X32": {},
+ "X33": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "trouble releasing falls was common; probably different boats"
+  },
+  "2": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "ladies rowing was a stock detail; probably different women"
+  }
+ },
+ "X38": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 0,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "boats generally held off; these seem to be different boats"
+  }
+ },
+ "X39": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "men jumping into passing boats was known; chance fit with a calling wife"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "stowaway lads were a known type; B invents the prompt"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "newspapers were common for warmth and for signal fires"
+  },
+  "4": {
+   "same_as": 2,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "stowaway lads were a known type; B invents the prompt"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "anyone might drop asleep from cold and exhaustion"
+  },
+  "6": {
+   "same_as": 1,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "men jumping into passing boats was known; chance fit with a calling wife"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "8": {
+   "same_as": 3,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "newspapers were common for warmth and for signal fires"
+  },
+  "9": {
+   "same_as": 5,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "anyone might drop asleep from cold and exhaustion"
+  },
+  "10": {
+   "same_as": 5,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "anyone might drop asleep from cold and exhaustion"
+  },
+  "11": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "12": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "emigrants with bedding bundles were a familiar sight; B expands A's bundle"
+  },
+  "13": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "14": {
+   "same_as": 12,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "one repeats the other's old woman and bundle"
+  },
+  "15": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "straw hats burned as flares was a known story"
+  },
+  "16": {
+   "same_as": 2,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "stowaway lads were a known type; B invents the prompt"
+  },
+  "17": {
+   "same_as": 12,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "emigrants with bedding bundles were a familiar sight; B expands A's bundle"
+  },
+  "18": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  }
+ },
+ "X41": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "most boats reached the rescue ship after daylight"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "a dazed woman's behaviour; B plays subtly on A's blanket"
+  },
+  "3": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "families were separated in any crowd"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "5": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "rowing off for fear of suction was general"
+  },
+  "6": {
+   "same_as": 3,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "families were separated in any crowd"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "8": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "stewards in light shoes were common; B picks up A's pumps"
+  },
+  "9": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "seamen were commonly sharp with novice rowers"
+  },
+  "10": {
+   "same_as": 0,
+   "different": false,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "distressed women held back were common; one retells the other"
+  },
+  "11": {
+   "same_as": 2,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "a dazed woman's repeated question"
+  },
+  "12": {
+   "same_as": 2,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "a dazed woman's behaviour; B plays subtly on A's story"
+  }
+ },
+ "X43": {},
+ "X44": {
+  "1": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B confirms A's statement, having read it"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "3": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B confirms A's statement, having read it"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 0,
+   "rival": "B embroiders A's sooty firemen and shawls"
+  },
+  "5": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B retells A's woman in black"
+  },
+  "6": {
+   "same_as": 5,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "B retells A's woman in black"
+  }
+ },
+ "X45": {},
+ "X51": {
+  "1": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "brides and half-dressed women were stock figures; B expands A"
+  },
+  "2": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  },
+  "3": {
+   "same_as": 1,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "brides and half-dressed women were stock figures; B expands A"
+  },
+  "4": {
+   "same_as": 0,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "men turned back from boats were common; may be another big man"
+  },
+  "5": {
+   "same_as": 0,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "the pump discharge near-swamping was a known incident"
+  },
+  "6": {
+   "same_as": 4,
+   "different": true,
+   "gap": 2,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "men turned back from boats were common; may be another big man"
+  },
+  "7": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 2,
+   "rival": "a natural childish question needing no background"
+  },
+  "8": {
+   "same_as": 0,
+   "different": true,
+   "gap": 1,
+   "specific": 2,
+   "indirect": 2,
+   "hard_to_borrow": 1,
+   "rival": "boats' lamps were widely known to be unprovided"
+  },
+  "9": {
+   "same_as": 5,
+   "different": false,
+   "gap": 0,
+   "specific": 1,
+   "indirect": 1,
+   "hard_to_borrow": 1,
+   "rival": "the pump discharge near-swamping was a known incident"
+  },
+  "10": {
+   "same_as": 0,
+   "different": true,
+   "gap": 0,
+   "specific": 0,
+   "indirect": 0,
+   "hard_to_borrow": 0,
+   "rival": "no real link; unrelated details paired"
+  }
+ }
+}

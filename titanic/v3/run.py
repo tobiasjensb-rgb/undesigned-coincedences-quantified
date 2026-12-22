@@ -246,14 +246,21 @@ def bits():
     return out
 
 
+def around(text, start, end):
+    """The whole sentences that cover text[start:end]."""
+    edges = [0] + [m.end() for m in re.finditer(r"[.!?][\"”]?\s+", text)] + [len(text)]
+    return text[max(e for e in edges if e <= start):min(e for e in edges if e >= end)].strip()
+
+
 def broken(work):
     texts, shown, both, rows = accounts(), json.loads((DATA / "candidates.json").read_text()), counted(), []
     for s, (kind, _, _, _, b) in sets().items():
         if kind == "same boat":
             for n in sorted(set(both[1][s]) | set(both[2][s])):
                 x = shown[s][n - 1]
-                around = [t for t in sentences(texts[b]) if norm(t) in norm(x["b"]) or norm(x["b"]) in norm(t)]
-                rows.append({"id": f"{s}-{n}", "p": x["a"], "q": x["b"], "context": " ".join(around) or x["b"]})
+                start = texts[b].index(x["b"])
+                rows.append({"id": f"{s}-{n}", "p": x["a"], "q": x["b"],
+                             "context": around(texts[b], start, start + len(x["b"]))})
     (DATA / "to_break.json").write_text(json.dumps(rows, indent=1))
     (work / "broken.json").write_text(json.dumps(rows, indent=1))
     print(len(rows), "links to break")
