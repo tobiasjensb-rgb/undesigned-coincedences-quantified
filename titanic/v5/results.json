@@ -1,0 +1,162 @@
+{
+ "titanic": {
+  "first": {
+   "clash share, blind": {
+    "same place": 0.451,
+    "different place": 0.917,
+    "separate": 0.868,
+    "informed": 0.023,
+    "planted": 0.0
+   },
+   "clash share, version 4": {
+    "same place": 0.387,
+    "different place": 0.883,
+    "separate": 0.789,
+    "informed": 0.008,
+    "planted": 0.0
+   },
+   "counts, blind": {
+    "clear": {
+     "same place": 0.333,
+     "different place": 2.833,
+     "separate": 1.583,
+     "informed": 0,
+     "planted": 0
+    },
+    "small": {
+     "same place": 2.5,
+     "different place": 2.167,
+     "separate": 2.167,
+     "informed": 0.25,
+     "planted": 0
+    },
+    "agreements": {
+     "same place": 3.75,
+     "different place": 0.5,
+     "separate": 0.417,
+     "informed": 10.833,
+     "planted": 7.917
+    }
+   },
+   "limits from first set": {
+    "limits": [
+     0.17,
+     0.708
+    ],
+    "balanced_accuracy": {
+     "value": 0.865,
+     "low": 0.76,
+     "high": 0.958
+    },
+    "called_real": {
+     "same place": "10/12",
+     "different place": "2/12",
+     "separate": "3/12",
+     "informed": "0/12",
+     "planted": "0/12"
+    }
+   },
+   "order": {
+    "real > copied": {
+     "value": 0.953,
+     "low": 0.859,
+     "high": 1.0
+    },
+    "unconnected > real": {
+     "value": 0.906,
+     "low": 0.76,
+     "high": 0.995
+    },
+    "different place > real": {
+     "value": 0.92,
+     "low": 0.785,
+     "high": 1.0
+    },
+    "separate > real": {
+     "value": 0.892,
+     "low": 0.729,
+     "high": 0.993
+    }
+   }
+  },
+  "new": {
+   "clash share, blind": {
+    "same place": 0.372,
+    "different place": 0.938,
+    "separate": 0.683,
+    "informed": 0.0,
+    "planted": 0.022
+   },
+   "clash share, version 4": {
+    "same place": 0.362,
+    "different place": 0.913,
+    "separate": 0.635,
+    "informed": 0.004,
+    "planted": 0.033
+   },
+   "counts, blind": {
+    "clear": {
+     "same place": 0.5,
+     "different place": 2,
+     "separate": 0.5,
+     "informed": 0,
+     "planted": 0
+    },
+    "small": {
+     "same place": 1.6,
+     "different place": 2.4,
+     "separate": 1.4,
+     "informed": 0,
+     "planted": 0.2
+    },
+    "agreements": {
+     "same place": 3.9,
+     "different place": 0.4,
+     "separate": 0.8,
+     "informed": 11.4,
+     "planted": 9
+    }
+   },
+   "limits from first set": {
+    "limits": [
+     0.17,
+     0.708
+    ],
+    "balanced_accuracy": {
+     "value": 0.8,
+     "low": 0.65,
+     "high": 0.938
+    },
+    "called_real": {
+     "same place": "7/10",
+     "different place": "0/10",
+     "separate": "4/10",
+     "informed": "0/10",
+     "planted": "0/10"
+    }
+   },
+   "order": {
+    "real > copied": {
+     "value": 0.89,
+     "low": 0.725,
+     "high": 1.0
+    },
+    "unconnected > real": {
+     "value": 0.865,
+     "low": 0.715,
+     "high": 0.973
+    },
+    "different place > real": {
+     "value": 0.985,
+     "low": 0.94,
+     "high": 1.0
+    },
+    "separate > real": {
+     "value": 0.745,
+     "low": 0.44,
+     "high": 0.95
+    }
+   }
+  }
+ }
+}
