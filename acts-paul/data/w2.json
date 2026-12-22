@@ -1,0 +1,391 @@
+{
+ "Romans": [
+  {
+   "person": "Paul",
+   "place": "Rome",
+   "how": "planned",
+   "ref": "1:15",
+   "quote": "I am eager to preach the Good News to you also who are in Rome."
+  },
+  {
+   "person": "Paul",
+   "place": "Jerusalem",
+   "how": "from",
+   "ref": "15:19",
+   "quote": "so that from Jerusalem and around as far as to Illyricum, I have fully preached the Good News of Christ"
+  },
+  {
+   "person": "Paul",
+   "place": "Illyricum",
+   "how": "to",
+   "ref": "15:19",
+   "quote": "from Jerusalem and around as far as to Illyricum, I have fully preached"
+  },
+  {
+   "person": "Paul",
+   "place": "Jerusalem",
+   "how": "planned",
+   "ref": "15:25",
+   "quote": "But now, I say, I am going to Jerusalem, serving the saints."
+  },
+  {
+   "person": "Paul",
+   "place": "Spain",
+   "how": "planned",
+   "ref": "15:28",
+   "quote": "I will go on by way of you to Spain."
+  },
+  {
+   "person": "Paul",
+   "place": "Judea",
+   "how": "planned",
+   "ref": "15:31",
+   "quote": "that I may be delivered from those who are disobedient in Judea"
+  },
+  {
+   "person": "Phoebe",
+   "place": "Cenchreae",
+   "how": "from",
+   "ref": "16:1",
+   "quote": "Phoebe, our sister, who is a servant of the assembly that is at Cenchreae"
+  },
+  {
+   "person": "Phoebe",
+   "place": "Rome",
+   "how": "planned",
+   "ref": "16:2",
+   "quote": "that you receive her in the Lord in a way worthy of the saints"
+  },
+  {
+   "person": "Prisca",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:3",
+   "quote": "Greet Prisca and Aquila, my fellow workers"
+  },
+  {
+   "person": "Aquila",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:3",
+   "quote": "Greet Prisca and Aquila, my fellow workers"
+  },
+  {
+   "person": "Epaenetus",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:5",
+   "quote": "Greet Epaenetus, my beloved"
+  },
+  {
+   "person": "Mary",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:6",
+   "quote": "Greet Mary, who labored much for us."
+  },
+  {
+   "person": "Andronicus",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:7",
+   "quote": "Greet Andronicus and Junia"
+  },
+  {
+   "person": "Junia",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:7",
+   "quote": "Greet Andronicus and Junia"
+  },
+  {
+   "person": "Amplias",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:8",
+   "quote": "Greet Amplias, my beloved"
+  },
+  {
+   "person": "Urbanus",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:9",
+   "quote": "Greet Urbanus, our fellow worker in Christ"
+  },
+  {
+   "person": "Stachys",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:9",
+   "quote": "Greet Urbanus, our fellow worker in Christ, and Stachys, my beloved."
+  },
+  {
+   "person": "Apelles",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:10",
+   "quote": "Greet Apelles, the approved in Christ."
+  },
+  {
+   "person": "Herodion",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:11",
+   "quote": "Greet Herodion, my kinsman."
+  },
+  {
+   "person": "Tryphaena",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:12",
+   "quote": "Greet Tryphaena and Tryphosa"
+  },
+  {
+   "person": "Tryphosa",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:12",
+   "quote": "Greet Tryphaena and Tryphosa"
+  },
+  {
+   "person": "Persis",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:12",
+   "quote": "Greet Persis, the beloved"
+  },
+  {
+   "person": "Rufus",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:13",
+   "quote": "Greet Rufus, the chosen in the Lord"
+  },
+  {
+   "person": "Asyncritus",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:14",
+   "quote": "Greet Asyncritus, Phlegon, Hermes, Patrobas, Hermas"
+  },
+  {
+   "person": "Phlegon",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:14",
+   "quote": "Greet Asyncritus, Phlegon, Hermes, Patrobas, Hermas"
+  },
+  {
+   "person": "Hermes",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:14",
+   "quote": "Greet Asyncritus, Phlegon, Hermes, Patrobas, Hermas"
+  },
+  {
+   "person": "Patrobas",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:14",
+   "quote": "Greet Asyncritus, Phlegon, Hermes, Patrobas, Hermas"
+  },
+  {
+   "person": "Hermas",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:14",
+   "quote": "Greet Asyncritus, Phlegon, Hermes, Patrobas, Hermas"
+  },
+  {
+   "person": "Philologus",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:15",
+   "quote": "Greet Philologus and Julia, Nereus and his sister, and Olympas"
+  },
+  {
+   "person": "Julia",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:15",
+   "quote": "Greet Philologus and Julia, Nereus and his sister, and Olympas"
+  },
+  {
+   "person": "Nereus",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:15",
+   "quote": "Greet Philologus and Julia, Nereus and his sister, and Olympas"
+  },
+  {
+   "person": "Olympas",
+   "place": "Rome",
+   "how": "at",
+   "ref": "16:15",
+   "quote": "Greet Philologus and Julia, Nereus and his sister, and Olympas"
+  },
+  {
+   "person": "Epaenetus",
+   "place": "Achaia",
+   "how": "from",
+   "ref": "16:5",
+   "quote": "Epaenetus, my beloved, who is the first fruits of Achaia to Christ."
+  }
+ ],
+ "1 Corinthians": [
+  {
+   "person": "Paul",
+   "place": "Corinth",
+   "how": "to",
+   "ref": "2:1",
+   "quote": "When I came to you, brothers, I didn’t come with excellence of speech or of wisdom"
+  },
+  {
+   "person": "Paul",
+   "place": "Ephesus",
+   "how": "at",
+   "ref": "16:8",
+   "quote": "But I will stay at Ephesus until Pentecost"
+  },
+  {
+   "person": "Paul",
+   "place": "Corinth",
+   "how": "planned",
+   "ref": "4:19",
+   "quote": "But I will come to you shortly, if the Lord is willing."
+  },
+  {
+   "person": "Paul",
+   "place": "Macedonia",
+   "how": "planned",
+   "ref": "16:5",
+   "quote": "I will come to you when I have passed through Macedonia"
+  },
+  {
+   "person": "Paul",
+   "place": "Jerusalem",
+   "how": "planned",
+   "ref": "16:4",
+   "quote": "If it is appropriate for me to go also, they will go with me."
+  },
+  {
+   "person": "Sosthenes",
+   "place": "Ephesus",
+   "how": "at",
+   "ref": "1:1",
+   "quote": "Paul, called to be an apostle of Jesus Christ through the will of God, and our brother Sosthenes"
+  },
+  {
+   "person": "Crispus",
+   "place": "Corinth",
+   "how": "at",
+   "ref": "1:14",
+   "quote": "I baptized none of you except Crispus and Gaius"
+  },
+  {
+   "person": "Gaius",
+   "place": "Corinth",
+   "how": "at",
+   "ref": "1:14",
+   "quote": "I baptized none of you except Crispus and Gaius"
+  },
+  {
+   "person": "Apollos",
+   "place": "Corinth",
+   "how": "at",
+   "ref": "3:6",
+   "quote": "I planted. Apollos watered."
+  },
+  {
+   "person": "Apollos",
+   "place": "Ephesus",
+   "how": "at",
+   "ref": "16:12",
+   "quote": "I strongly urged him to come to you with the brothers"
+  },
+  {
+   "person": "Apollos",
+   "place": "Corinth",
+   "how": "planned",
+   "ref": "16:12",
+   "quote": "he will come when he has an opportunity."
+  },
+  {
+   "person": "Timothy",
+   "place": "Corinth",
+   "how": "to",
+   "ref": "4:17",
+   "quote": "Because of this I have sent Timothy to you"
+  },
+  {
+   "person": "Timothy",
+   "place": "Ephesus",
+   "how": "planned",
+   "ref": "16:11",
+   "quote": "set him forward on his journey in peace, that he may come to me"
+  },
+  {
+   "person": "Stephanas",
+   "place": "Achaia",
+   "how": "lives",
+   "ref": "16:15",
+   "quote": "you know the house of Stephanas, that it is the first fruits of Achaia"
+  },
+  {
+   "person": "Stephanas",
+   "place": "Corinth",
+   "how": "from",
+   "ref": "16:17",
+   "quote": "for that which was lacking on your part, they supplied."
+  },
+  {
+   "person": "Stephanas",
+   "place": "Ephesus",
+   "how": "to",
+   "ref": "16:17",
+   "quote": "I rejoice at the coming of Stephanas, Fortunatus, and Achaicus"
+  },
+  {
+   "person": "Fortunatus",
+   "place": "Corinth",
+   "how": "from",
+   "ref": "16:17",
+   "quote": "for that which was lacking on your part, they supplied."
+  },
+  {
+   "person": "Fortunatus",
+   "place": "Ephesus",
+   "how": "to",
+   "ref": "16:17",
+   "quote": "I rejoice at the coming of Stephanas, Fortunatus, and Achaicus"
+  },
+  {
+   "person": "Achaicus",
+   "place": "Corinth",
+   "how": "from",
+   "ref": "16:17",
+   "quote": "for that which was lacking on your part, they supplied."
+  },
+  {
+   "person": "Achaicus",
+   "place": "Ephesus",
+   "how": "to",
+   "ref": "16:17",
+   "quote": "I rejoice at the coming of Stephanas, Fortunatus, and Achaicus"
+  },
+  {
+   "person": "Aquila",
+   "place": "Asia",
+   "how": "at",
+   "ref": "16:19",
+   "quote": "The assemblies of Asia greet you. Aquila and Priscilla greet you warmly in the Lord"
+  },
+  {
+   "person": "Priscilla",
+   "place": "Asia",
+   "how": "at",
+   "ref": "16:19",
+   "quote": "The assemblies of Asia greet you. Aquila and Priscilla greet you warmly in the Lord"
+  }
+ ]
+}

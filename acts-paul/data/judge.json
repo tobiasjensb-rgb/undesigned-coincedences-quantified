@@ -1,0 +1,686 @@
+[
+ {
+  "id": "K1",
+  "verdict": "same",
+  "ref": "17:4",
+  "why": "Thessalonians were persuaded and joined Paul and Silas there."
+ },
+ {
+  "id": "K2",
+  "verdict": "same",
+  "ref": "18:12",
+  "why": "Paul was brought before Gallio, proconsul of Achaia, while living in Corinth."
+ },
+ {
+  "id": "K3",
+  "verdict": "silent",
+  "ref": "20:9",
+  "why": "Eutychus appears only at Troas; nothing links him with Corinth."
+ },
+ {
+  "id": "K4",
+  "verdict": "fits",
+  "ref": "20:4",
+  "why": "Gaius of Derbe is among those accompanying Paul as he leaves Greece."
+ },
+ {
+  "id": "K5",
+  "verdict": "same",
+  "ref": "18:5",
+  "why": "Silas and Timothy came down from Macedonia to Paul at Corinth."
+ },
+ {
+  "id": "K6",
+  "verdict": "fits",
+  "ref": "19:22",
+  "why": "Sent ahead into Macedonia while Paul planned to go on through Achaia."
+ },
+ {
+  "id": "K7",
+  "verdict": "fits",
+  "ref": "17:14",
+  "why": "Joined Paul at Lystra and is at Beroea right after the Thessalonica stay."
+ },
+ {
+  "id": "K8",
+  "verdict": "fits",
+  "ref": "16:8",
+  "why": "Silas travelled with Paul to Troas, which the story treats as Asia's coast."
+ },
+ {
+  "id": "K9",
+  "verdict": "silent",
+  "ref": "",
+  "why": "Apollos is only at Ephesus and Corinth; Crete is never linked with him."
+ },
+ {
+  "id": "K10",
+  "verdict": "same",
+  "ref": "16:19",
+  "why": "Paul and Silas were seized and jailed at Philippi."
+ },
+ {
+  "id": "K11",
+  "verdict": "same",
+  "ref": "19:21",
+  "why": "Paul says he must also see Rome; repeated at 23:11."
+ },
+ {
+  "id": "K12",
+  "verdict": "same",
+  "ref": "21:18",
+  "why": "Paul visits James in Jerusalem; James also speaks there at 15:13."
+ },
+ {
+  "id": "K13",
+  "verdict": "same",
+  "ref": "18:2",
+  "why": "Aquila had come from Italy because Claudius expelled the Jews from Rome."
+ },
+ {
+  "id": "K14",
+  "verdict": "same",
+  "ref": "20:6",
+  "why": "Paul's party stayed seven days at Troas."
+ },
+ {
+  "id": "K15",
+  "verdict": "same",
+  "ref": "18:1",
+  "why": "Paul departed from Athens and came to Corinth."
+ },
+ {
+  "id": "K16",
+  "verdict": "silent",
+  "ref": "19:22",
+  "why": "Erastus appears only when sent from Asia into Macedonia."
+ },
+ {
+  "id": "K17",
+  "verdict": "silent",
+  "ref": "",
+  "why": "Peter is in Jerusalem, Samaria, Lydda, Joppa, Caesarea; Antioch is never mentioned for him."
+ },
+ {
+  "id": "K18",
+  "verdict": "same",
+  "ref": "18:11",
+  "why": "Paul lived in Corinth a year and six months."
+ },
+ {
+  "id": "K19",
+  "verdict": "fits",
+  "ref": "17:14",
+  "why": "Paul's companion on this route, at Beroea just after; later sent to Macedonia."
+ },
+ {
+  "id": "K20",
+  "verdict": "same",
+  "ref": "18:27",
+  "why": "Apollos determined to pass into Achaia; 19:1 has him at Corinth."
+ },
+ {
+  "id": "K21",
+  "verdict": "silent",
+  "ref": "20:9",
+  "why": "Eutychus appears only at Troas; no journey of his is told."
+ },
+ {
+  "id": "K22",
+  "verdict": "same",
+  "ref": "19:21",
+  "why": "Paul determined to go to Jerusalem, which is in Judea."
+ },
+ {
+  "id": "K23",
+  "verdict": "same",
+  "ref": "16:12",
+  "why": "Paul's party came to Philippi and stayed some days."
+ },
+ {
+  "id": "K24",
+  "verdict": "same",
+  "ref": "20:6",
+  "why": "Paul's party sailed away from Philippi after Unleavened Bread."
+ },
+ {
+  "id": "K25",
+  "verdict": "same",
+  "ref": "18:19",
+  "why": "Paul left Priscilla and Aquila at Ephesus, in Asia."
+ },
+ {
+  "id": "K26",
+  "verdict": "same",
+  "ref": "18:24",
+  "why": "Apollos came to Ephesus and spoke in the synagogue."
+ },
+ {
+  "id": "K27",
+  "verdict": "same",
+  "ref": "18:19",
+  "why": "Paul left Aquila and Priscilla at Ephesus, in Asia."
+ },
+ {
+  "id": "K28",
+  "verdict": "silent",
+  "ref": "18:17",
+  "why": "Sosthenes appears only at Corinth; no journey is told."
+ },
+ {
+  "id": "K29",
+  "verdict": "same",
+  "ref": "18:8",
+  "why": "Crispus, ruler of the Corinthian synagogue, believed with his house."
+ },
+ {
+  "id": "K30",
+  "verdict": "silent",
+  "ref": "18:17",
+  "why": "Sosthenes appears only at Corinth; nothing links him with Galatia."
+ },
+ {
+  "id": "K31",
+  "verdict": "same",
+  "ref": "19:21",
+  "why": "Paul planned to pass through Achaia; Corinth is its city."
+ },
+ {
+  "id": "K32",
+  "verdict": "same",
+  "ref": "19:21",
+  "why": "Paul planned to pass through Macedonia and Achaia; he reached Greece at 20:2."
+ },
+ {
+  "id": "K33",
+  "verdict": "same",
+  "ref": "9:8",
+  "why": "Saul, blinded, was led by the hand into Damascus."
+ },
+ {
+  "id": "K34",
+  "verdict": "same",
+  "ref": "18:1",
+  "why": "Paul departed from Athens and came to Corinth."
+ },
+ {
+  "id": "K35",
+  "verdict": "same",
+  "ref": "19:1",
+  "why": "Paul came to Ephesus and taught there over two years."
+ },
+ {
+  "id": "K36",
+  "verdict": "fits",
+  "ref": "20:4",
+  "why": "Tychicus is among Paul's companions leaving Greece, so going there earlier is natural."
+ },
+ {
+  "id": "K37",
+  "verdict": "silent",
+  "ref": "15:13",
+  "why": "James is only shown in Jerusalem; a visit to Antioch is never mentioned."
+ },
+ {
+  "id": "K38",
+  "verdict": "same",
+  "ref": "17:1",
+  "why": "Paul came to Thessalonica and reasoned there three Sabbaths."
+ },
+ {
+  "id": "K39",
+  "verdict": "silent",
+  "ref": "20:4",
+  "why": "Tychicus of Asia joins only the Greece to Asia journey."
+ },
+ {
+  "id": "K40",
+  "verdict": "same",
+  "ref": "18:23",
+  "why": "Paul went through the region of Galatia and Phrygia; also 16:6."
+ },
+ {
+  "id": "K41",
+  "verdict": "same",
+  "ref": "18:11",
+  "why": "Paul lived in Corinth a year and six months."
+ },
+ {
+  "id": "K42",
+  "verdict": "same",
+  "ref": "13:14",
+  "why": "Paul's party came to Antioch of Pisidia and he preached there."
+ },
+ {
+  "id": "K43",
+  "verdict": "same",
+  "ref": "16:6",
+  "why": "Silas, travelling with Paul, went through Phrygia and Galatia."
+ },
+ {
+  "id": "K44",
+  "verdict": "silent",
+  "ref": "",
+  "why": "Apollos is only at Ephesus and Corinth; Iconium is never linked with him."
+ },
+ {
+  "id": "K45",
+  "verdict": "same",
+  "ref": "18:8",
+  "why": "Paul taught in Corinth and many Corinthians believed."
+ },
+ {
+  "id": "K46",
+  "verdict": "silent",
+  "ref": "",
+  "why": "No Simon in the story, Peter included, is brought near Corinth."
+ },
+ {
+  "id": "K47",
+  "verdict": "fits",
+  "ref": "18:23",
+  "why": "Colossae unnamed, but Paul went through Phrygia in order, then to Ephesus."
+ },
+ {
+  "id": "K48",
+  "verdict": "same",
+  "ref": "27:8",
+  "why": "Paul's ship lay at Fair Havens in Crete; he gave advice there."
+ },
+ {
+  "id": "K49",
+  "verdict": "silent",
+  "ref": "18:8",
+  "why": "Crispus appears only at Corinth."
+ },
+ {
+  "id": "K50",
+  "verdict": "silent",
+  "ref": "",
+  "why": "Apollos is only at Ephesus and Corinth; Cilicia is never linked with him."
+ },
+ {
+  "id": "K51",
+  "verdict": "same",
+  "ref": "19:22",
+  "why": "Timothy was sent into Macedonia; he also came from there at 18:5."
+ },
+ {
+  "id": "K52",
+  "verdict": "same",
+  "ref": "18:1",
+  "why": "Paul came to Corinth and stayed with Aquila and Priscilla."
+ },
+ {
+  "id": "K53",
+  "verdict": "silent",
+  "ref": "15:39",
+  "why": "Mark is last seen sailing to Cyprus with Barnabas; no Ephesus plan told."
+ },
+ {
+  "id": "K54",
+  "verdict": "same",
+  "ref": "19:22",
+  "why": "Timothy served Paul at Ephesus and was sent from there into Macedonia."
+ },
+ {
+  "id": "K55",
+  "verdict": "fits",
+  "ref": "20:4",
+  "why": "Tychicus accompanied Paul from Greece back through Macedonia."
+ },
+ {
+  "id": "K56",
+  "verdict": "same",
+  "ref": "21:17",
+  "why": "Paul came to Jerusalem and was gladly received; also 9:26 and 15:4."
+ },
+ {
+  "id": "K57",
+  "verdict": "silent",
+  "ref": "",
+  "why": "Apollos goes from Ephesus to Achaia; Jerusalem is never mentioned for him."
+ },
+ {
+  "id": "K58",
+  "verdict": "same",
+  "ref": "19:22",
+  "why": "Paul himself stayed in Asia for a while."
+ },
+ {
+  "id": "K59",
+  "verdict": "silent",
+  "ref": "18:19",
+  "why": "She sailed with Paul toward Syria but was left at Ephesus."
+ },
+ {
+  "id": "K60",
+  "verdict": "same",
+  "ref": "16:6",
+  "why": "Timothy joined Paul at Lystra, then they went through Phrygia and Galatia."
+ },
+ {
+  "id": "K61",
+  "verdict": "same",
+  "ref": "15:41",
+  "why": "Paul went through Syria and Cilicia; sent to Tarsus at 9:30."
+ },
+ {
+  "id": "K62",
+  "verdict": "same",
+  "ref": "18:5",
+  "why": "Silas and Timothy came from Macedonia to Paul at Corinth."
+ },
+ {
+  "id": "K63",
+  "verdict": "same",
+  "ref": "3:1",
+  "why": "Peter and John were going up into the temple in Jerusalem."
+ },
+ {
+  "id": "K64",
+  "verdict": "same",
+  "ref": "20:15",
+  "why": "Paul came to Miletus and called the Ephesian elders there."
+ },
+ {
+  "id": "K65",
+  "verdict": "same",
+  "ref": "11:2",
+  "why": "Peter came up to Jerusalem; he is there often in chapters 1-15."
+ },
+ {
+  "id": "K66",
+  "verdict": "silent",
+  "ref": "18:2",
+  "why": "Aquila goes from Italy to Corinth to Ephesus; Philippi is never mentioned."
+ },
+ {
+  "id": "K67",
+  "verdict": "silent",
+  "ref": "16:6",
+  "why": "Colossae is unnamed; passing through Phrygia is too vague a ground."
+ },
+ {
+  "id": "K68",
+  "verdict": "same",
+  "ref": "20:5",
+  "why": "Timothy and the others went ahead and waited at Troas."
+ },
+ {
+  "id": "K69",
+  "verdict": "same",
+  "ref": "21:3",
+  "why": "Paul's ship sailed to Syria and landed at Tyre; also 15:41."
+ },
+ {
+  "id": "K70",
+  "verdict": "silent",
+  "ref": "15:39",
+  "why": "Barnabas travels in Cyprus, Pamphylia, Pisidia and Lycaonia; Asia is not mentioned."
+ },
+ {
+  "id": "K71",
+  "verdict": "same",
+  "ref": "11:22",
+  "why": "Barnabas was sent to Antioch and taught there a whole year."
+ },
+ {
+  "id": "K72",
+  "verdict": "fits",
+  "ref": "20:4",
+  "why": "Tychicus is of Asia and a companion of Paul, who worked long in Ephesus."
+ },
+ {
+  "id": "K73",
+  "verdict": "same",
+  "ref": "28:16",
+  "why": "Paul entered Rome and stayed there two years under guard."
+ },
+ {
+  "id": "K74",
+  "verdict": "silent",
+  "ref": "18:19",
+  "why": "Priscilla is in Italy, Corinth and Ephesus; Cilicia is never mentioned."
+ },
+ {
+  "id": "K75",
+  "verdict": "same",
+  "ref": "18:21",
+  "why": "Paul promised the Ephesians he would return if God wills."
+ },
+ {
+  "id": "K76",
+  "verdict": "silent",
+  "ref": "20:9",
+  "why": "Eutychus appears only at Troas; no journey of his is told."
+ },
+ {
+  "id": "K77",
+  "verdict": "same",
+  "ref": "18:18",
+  "why": "Paul stayed many more days in Corinth before sailing for Syria."
+ },
+ {
+  "id": "K78",
+  "verdict": "silent",
+  "ref": "20:4",
+  "why": "He is of Asia, but Colossae is never named nor such a trip."
+ },
+ {
+  "id": "K79",
+  "verdict": "same",
+  "ref": "18:9",
+  "why": "The Lord spoke to Paul by night in Corinth."
+ },
+ {
+  "id": "K80",
+  "verdict": "silent",
+  "ref": "18:19",
+  "why": "Aquila stayed at Ephesus while Paul went through Galatia; no visit told."
+ },
+ {
+  "id": "K81",
+  "verdict": "same",
+  "ref": "14:1",
+  "why": "Paul and Barnabas entered the synagogue in Iconium and stayed long."
+ },
+ {
+  "id": "K82",
+  "verdict": "fits",
+  "ref": "28:30",
+  "why": "Unstated, but his close companion Paul received all comers in Rome two years."
+ },
+ {
+  "id": "K83",
+  "verdict": "silent",
+  "ref": "",
+  "why": "John appears only around Jerusalem and Samaria, John Mark never near Corinth."
+ },
+ {
+  "id": "K84",
+  "verdict": "same",
+  "ref": "18:11",
+  "why": "Paul lived in Corinth a year and six months."
+ },
+ {
+  "id": "K85",
+  "verdict": "same",
+  "ref": "11:26",
+  "why": "Barnabas brought Saul to Antioch, where they taught a whole year."
+ },
+ {
+  "id": "K86",
+  "verdict": "fits",
+  "ref": "17:15",
+  "why": "Told to join Paul at Athens quickly; later reached him at Corinth from Macedonia."
+ },
+ {
+  "id": "K87",
+  "verdict": "same",
+  "ref": "17:1",
+  "why": "Paul came to Thessalonica and reasoned there three Sabbaths."
+ },
+ {
+  "id": "K88",
+  "verdict": "fits",
+  "ref": "20:4",
+  "why": "Gaius was in Paul's party bound for Jerusalem; fellow companion Trophimus was seen there."
+ },
+ {
+  "id": "K89",
+  "verdict": "silent",
+  "ref": "15:39",
+  "why": "Barnabas parted from Paul for Cyprus before Paul ever reached Achaia."
+ },
+ {
+  "id": "K90",
+  "verdict": "fits",
+  "ref": "19:22",
+  "why": "Sent ahead into Macedonia while Paul planned to go on through Achaia."
+ },
+ {
+  "id": "K91",
+  "verdict": "same",
+  "ref": "16:8",
+  "why": "Paul came down to Troas and saw the vision there."
+ },
+ {
+  "id": "K92",
+  "verdict": "fits",
+  "ref": "19:22",
+  "why": "Timothy served Paul in Ephesus, so an earlier going there is natural."
+ },
+ {
+  "id": "K93",
+  "verdict": "same",
+  "ref": "18:2",
+  "why": "She came with Aquila from Italy after Jews were ordered out of Rome."
+ },
+ {
+  "id": "K94",
+  "verdict": "silent",
+  "ref": "",
+  "why": "No Simon in the story, Peter included, is brought near Macedonia."
+ },
+ {
+  "id": "K95",
+  "verdict": "same",
+  "ref": "17:4",
+  "why": "Believers at Thessalonica joined Paul and Silas; both were sent away by night."
+ },
+ {
+  "id": "K96",
+  "verdict": "silent",
+  "ref": "",
+  "why": "Tychicus is only in Paul's party to Asia; Crete is never linked with him."
+ },
+ {
+  "id": "K97",
+  "verdict": "fits",
+  "ref": "20:4",
+  "why": "Tychicus is of Asia and a companion of Paul, who worked long in Ephesus."
+ },
+ {
+  "id": "K98",
+  "verdict": "same",
+  "ref": "15:4",
+  "why": "Barnabas and Paul came to Jerusalem about circumcision; also 12:25."
+ },
+ {
+  "id": "K99",
+  "verdict": "same",
+  "ref": "20:5",
+  "why": "Trophimus and the others went ahead and waited at Troas."
+ },
+ {
+  "id": "K100",
+  "verdict": "same",
+  "ref": "20:1",
+  "why": "Paul departed from Ephesus into Macedonia; also 16:12."
+ },
+ {
+  "id": "K101",
+  "verdict": "same",
+  "ref": "17:16",
+  "why": "Paul waited for Silas and Timothy at Athens."
+ },
+ {
+  "id": "K102",
+  "verdict": "fits",
+  "ref": "20:15",
+  "why": "Trophimus travelled with Paul, who stopped at Miletus, and later appears in Jerusalem."
+ },
+ {
+  "id": "K103",
+  "verdict": "same",
+  "ref": "20:6",
+  "why": "Paul's party sailed away from Philippi in Macedonia to Troas."
+ },
+ {
+  "id": "K104",
+  "verdict": "silent",
+  "ref": "",
+  "why": "Peter's journeys stay in Judea, Samaria and the coast; Philippi is never mentioned."
+ },
+ {
+  "id": "K105",
+  "verdict": "same",
+  "ref": "15:30",
+  "why": "Silas came to Antioch with the letter and strengthened the brothers."
+ },
+ {
+  "id": "K106",
+  "verdict": "silent",
+  "ref": "16:1",
+  "why": "Timothy joined Paul after Cilicia; no plan to go there is told."
+ },
+ {
+  "id": "K107",
+  "verdict": "fits",
+  "ref": "20:4",
+  "why": "Tychicus accompanied Paul from Greece back through Macedonia."
+ },
+ {
+  "id": "K108",
+  "verdict": "fits",
+  "ref": "16:12",
+  "why": "Timothy had joined Paul's party, which stayed at Philippi; he is at Beroea after."
+ },
+ {
+  "id": "K109",
+  "verdict": "silent",
+  "ref": "",
+  "why": "Peter's journeys stay in Judea, Samaria and the coast; Achaia is never mentioned."
+ },
+ {
+  "id": "K110",
+  "verdict": "fits",
+  "ref": "19:21",
+  "why": "Paul planned to see Rome, and Timothy was his helper on that journey."
+ },
+ {
+  "id": "K111",
+  "verdict": "silent",
+  "ref": "16:1",
+  "why": "Timothy first appears at Derbe and Lystra; Cilicia is never linked with him."
+ },
+ {
+  "id": "K112",
+  "verdict": "silent",
+  "ref": "16:6",
+  "why": "Colossae is unnamed; passing through Phrygia is too vague a ground."
+ },
+ {
+  "id": "K113",
+  "verdict": "same",
+  "ref": "14:8",
+  "why": "Paul healed a cripple at Lystra and was stoned there."
+ },
+ {
+  "id": "K114",
+  "verdict": "silent",
+  "ref": "15:39",
+  "why": "Mark is last seen sailing to Cyprus; Colossae is never mentioned."
+ }
+]

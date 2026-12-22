@@ -1,0 +1,732 @@
+[
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Silas was in Thessalonica.",
+  "id": "K1"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul was in Achaia.",
+  "id": "K2"
+ },
+ {
+  "group": "made up",
+  "kind": "real",
+  "text": "Eutychus left Corinth.",
+  "id": "K3"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Gaius was in Corinth.",
+  "id": "K4"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Timothy was in Corinth.",
+  "id": "K5"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Timothy was to go to Corinth.",
+  "of": "Timothy was to go to Rome.",
+  "id": "K6"
+ },
+ {
+  "group": "disputed",
+  "kind": "real",
+  "text": "Timothy was in Thessalonica.",
+  "id": "K7"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Silas was in Asia.",
+  "of": "Silas was in Philippi.",
+  "id": "K8"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Apollos left Crete.",
+  "id": "K9"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Silas was in Philippi.",
+  "id": "K10"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul was to go to Rome.",
+  "id": "K11"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "James was in Jerusalem.",
+  "id": "K12"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Aquila was in Rome.",
+  "id": "K13"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Paul was in Troas.",
+  "id": "K14"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Paul was in Corinth.",
+  "of": "Paul was in Crete.",
+  "id": "K15"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Erastus was in Antioch (Pisidia).",
+  "of": "Erastus was in Corinth.",
+  "id": "K16"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Peter came to Antioch.",
+  "id": "K17"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Paul was in Corinth.",
+  "of": "Paul was in Rome.",
+  "id": "K18"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Timothy came to Thessalonica.",
+  "id": "K19"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Apollos was to go to Corinth.",
+  "id": "K20"
+ },
+ {
+  "group": "made up",
+  "kind": "real",
+  "text": "Eutychus came to Philippi.",
+  "id": "K21"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul was to go to Judea.",
+  "id": "K22"
+ },
+ {
+  "group": "made up",
+  "kind": "real",
+  "text": "Paul was in Philippi.",
+  "id": "K23"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul was in Philippi.",
+  "id": "K24"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Priscilla was in Asia.",
+  "id": "K25"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Apollos was in Ephesus.",
+  "id": "K26"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Aquila was in Asia.",
+  "id": "K27"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Sosthenes was in Ephesus.",
+  "id": "K28"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Crispus was in Corinth.",
+  "id": "K29"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Sosthenes was in Galatia.",
+  "of": "Sosthenes was in Ephesus.",
+  "id": "K30"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Paul was to go to Corinth.",
+  "of": "Paul was to go to Ephesus.",
+  "id": "K31"
+ },
+ {
+  "group": "made up",
+  "kind": "real",
+  "text": "Paul was to go to Corinth.",
+  "id": "K32"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul came to Damascus.",
+  "id": "K33"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Paul came to Corinth.",
+  "of": "Paul came to Macedonia.",
+  "id": "K34"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul was in Ephesus.",
+  "id": "K35"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Tychicus was to go to Corinth.",
+  "of": "Tychicus was to go to Crete.",
+  "id": "K36"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "James was in Antioch.",
+  "of": "James was in Jerusalem.",
+  "id": "K37"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul was in Thessalonica.",
+  "id": "K38"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Tychicus came to Antioch (Pisidia).",
+  "of": "Tychicus came to Ephesus.",
+  "id": "K39"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul was in Galatia.",
+  "id": "K40"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Paul was in Corinth.",
+  "of": "Paul was in Antioch (Pisidia).",
+  "id": "K41"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Paul was in Antioch (Pisidia).",
+  "id": "K42"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Silas was in Galatia.",
+  "of": "Silas was in Thessalonica.",
+  "id": "K43"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Apollos left Iconium.",
+  "of": "Apollos left Crete.",
+  "id": "K44"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul was in Corinth.",
+  "id": "K45"
+ },
+ {
+  "group": "made up",
+  "kind": "real",
+  "text": "Simon came to Corinth.",
+  "id": "K46"
+ },
+ {
+  "group": "disputed",
+  "kind": "altered",
+  "text": "Paul was in Colossae.",
+  "of": "Paul was in Thessalonica.",
+  "id": "K47"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Paul was in Crete.",
+  "id": "K48"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Crispus was in Thessalonica.",
+  "of": "Crispus was in Corinth.",
+  "id": "K49"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Apollos was in Cilicia.",
+  "of": "Apollos was in Ephesus.",
+  "id": "K50"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Timothy was in Macedonia.",
+  "of": "Timothy was in Ephesus.",
+  "id": "K51"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Paul was in Corinth.",
+  "of": "Paul was in Iconium.",
+  "id": "K52"
+ },
+ {
+  "group": "disputed",
+  "kind": "altered",
+  "text": "Mark was to go to Ephesus.",
+  "of": "Mark was to go to Colossae.",
+  "id": "K53"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Timothy was in Ephesus.",
+  "id": "K54"
+ },
+ {
+  "group": "disputed",
+  "kind": "altered",
+  "text": "Tychicus came to Thessalonica.",
+  "of": "Tychicus came to Colossae.",
+  "id": "K55"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul came to Jerusalem.",
+  "id": "K56"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Apollos was to go to Jerusalem.",
+  "of": "Apollos was to go to Corinth.",
+  "id": "K57"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul was in Asia.",
+  "id": "K58"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Priscilla was in Judea.",
+  "of": "Priscilla was in Asia.",
+  "id": "K59"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Timothy was in Galatia.",
+  "of": "Timothy was in Corinth.",
+  "id": "K60"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul came to Cilicia.",
+  "id": "K61"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Silas was in Corinth.",
+  "id": "K62"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "John was in Jerusalem.",
+  "id": "K63"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Paul was in Miletus.",
+  "id": "K64"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Peter was in Jerusalem.",
+  "id": "K65"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Aquila was in Philippi.",
+  "of": "Aquila was in Rome.",
+  "id": "K66"
+ },
+ {
+  "group": "disputed",
+  "kind": "altered",
+  "text": "Timothy was in Colossae.",
+  "of": "Timothy was in Thessalonica.",
+  "id": "K67"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Timothy was in Troas.",
+  "of": "Timothy was in Philippi.",
+  "id": "K68"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul came to Syria.",
+  "id": "K69"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Barnabas came to Asia.",
+  "of": "Barnabas came to Jerusalem.",
+  "id": "K70"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Barnabas was in Antioch.",
+  "id": "K71"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Tychicus came to Ephesus.",
+  "id": "K72"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Paul was in Rome.",
+  "id": "K73"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Priscilla was in Cilicia.",
+  "of": "Priscilla was in Rome.",
+  "id": "K74"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Paul was to go to Ephesus.",
+  "id": "K75"
+ },
+ {
+  "group": "made up",
+  "kind": "real",
+  "text": "Eutychus came to Macedonia.",
+  "id": "K76"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Paul was in Corinth.",
+  "of": "Paul was in Troas.",
+  "id": "K77"
+ },
+ {
+  "group": "disputed",
+  "kind": "real",
+  "text": "Tychicus came to Colossae.",
+  "id": "K78"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Paul was in Corinth.",
+  "of": "Paul was in Lystra.",
+  "id": "K79"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Aquila was in Galatia.",
+  "of": "Aquila was in Asia.",
+  "id": "K80"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Paul was in Iconium.",
+  "id": "K81"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Timothy came to Rome.",
+  "of": "Timothy came to Thessalonica.",
+  "id": "K82"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "John was in Corinth.",
+  "of": "John was in Jerusalem.",
+  "id": "K83"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Paul was in Corinth.",
+  "of": "Paul was in Miletus.",
+  "id": "K84"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul was in Antioch.",
+  "id": "K85"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Timothy left Athens.",
+  "id": "K86"
+ },
+ {
+  "group": "disputed",
+  "kind": "real",
+  "text": "Paul was in Thessalonica.",
+  "id": "K87"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Gaius was in Judea.",
+  "of": "Gaius was in Corinth.",
+  "id": "K88"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Barnabas was in Achaia.",
+  "of": "Barnabas was in Antioch.",
+  "id": "K89"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Erastus was in Corinth.",
+  "id": "K90"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul was in Troas.",
+  "id": "K91"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Timothy was to go to Ephesus.",
+  "id": "K92"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Priscilla was in Rome.",
+  "id": "K93"
+ },
+ {
+  "group": "made up",
+  "kind": "altered",
+  "text": "Simon came to Macedonia.",
+  "of": "Simon came to Corinth.",
+  "id": "K94"
+ },
+ {
+  "group": "disputed",
+  "kind": "real",
+  "text": "Silas was in Thessalonica.",
+  "id": "K95"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Tychicus was to go to Crete.",
+  "id": "K96"
+ },
+ {
+  "group": "disputed",
+  "kind": "real",
+  "text": "Tychicus came to Ephesus.",
+  "id": "K97"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Barnabas came to Jerusalem.",
+  "id": "K98"
+ },
+ {
+  "group": "pastoral",
+  "kind": "altered",
+  "text": "Trophimus was in Troas.",
+  "of": "Trophimus was in Miletus.",
+  "id": "K99"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Paul came to Macedonia.",
+  "id": "K100"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul was in Athens.",
+  "id": "K101"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Trophimus was in Miletus.",
+  "id": "K102"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Paul left Macedonia.",
+  "id": "K103"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Peter came to Philippi.",
+  "of": "Peter came to Antioch.",
+  "id": "K104"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Silas was in Antioch.",
+  "of": "Silas was in Corinth.",
+  "id": "K105"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Timothy was to go to Cilicia.",
+  "of": "Timothy was to go to Ephesus.",
+  "id": "K106"
+ },
+ {
+  "group": "disputed",
+  "kind": "altered",
+  "text": "Tychicus came to Thessalonica.",
+  "of": "Tychicus came to Ephesus.",
+  "id": "K107"
+ },
+ {
+  "group": "undisputed",
+  "kind": "real",
+  "text": "Timothy was in Philippi.",
+  "id": "K108"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Peter was in Achaia.",
+  "of": "Peter was in Jerusalem.",
+  "id": "K109"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Timothy was to go to Rome.",
+  "id": "K110"
+ },
+ {
+  "group": "undisputed",
+  "kind": "altered",
+  "text": "Timothy left Cilicia.",
+  "of": "Timothy left Athens.",
+  "id": "K111"
+ },
+ {
+  "group": "disputed",
+  "kind": "altered",
+  "text": "Silas was in Colossae.",
+  "of": "Silas was in Thessalonica.",
+  "id": "K112"
+ },
+ {
+  "group": "pastoral",
+  "kind": "real",
+  "text": "Paul was in Lystra.",
+  "id": "K113"
+ },
+ {
+  "group": "disputed",
+  "kind": "real",
+  "text": "Mark was to go to Colossae.",
+  "id": "K114"
+ }
+]

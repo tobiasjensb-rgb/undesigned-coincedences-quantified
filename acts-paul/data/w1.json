@@ -1,0 +1,2216 @@
+{
+"Acts": [
+{
+"person": "Jesus",
+"place": "Jerusalem",
+"how": "at",
+"ref": "1:4",
+"quote": "Being assembled together with them, he commanded them, “Don’t depart from Jerusalem"
+},
+{
+"person": "Peter",
+"place": "Jerusalem",
+"how": "to",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "John",
+"place": "Jerusalem",
+"how": "to",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "James",
+"place": "Jerusalem",
+"how": "to",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Andrew",
+"place": "Jerusalem",
+"how": "to",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Philip",
+"place": "Jerusalem",
+"how": "to",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Thomas",
+"place": "Jerusalem",
+"how": "to",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Bartholomew",
+"place": "Jerusalem",
+"how": "to",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Matthew",
+"place": "Jerusalem",
+"how": "to",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "James the son of Alphaeus",
+"place": "Jerusalem",
+"how": "to",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Simon the Zealot",
+"place": "Jerusalem",
+"how": "to",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Judas the son of James",
+"place": "Jerusalem",
+"how": "to",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Peter",
+"place": "Olivet",
+"how": "from",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "John",
+"place": "Olivet",
+"how": "from",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "James",
+"place": "Olivet",
+"how": "from",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Andrew",
+"place": "Olivet",
+"how": "from",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Philip",
+"place": "Olivet",
+"how": "from",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Thomas",
+"place": "Olivet",
+"how": "from",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Bartholomew",
+"place": "Olivet",
+"how": "from",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Matthew",
+"place": "Olivet",
+"how": "from",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "James the son of Alphaeus",
+"place": "Olivet",
+"how": "from",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Simon the Zealot",
+"place": "Olivet",
+"how": "from",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Judas the son of James",
+"place": "Olivet",
+"how": "from",
+"ref": "1:12-13",
+"quote": "Then they returned to Jerusalem from the mountain called Olivet"
+},
+{
+"person": "Jesus",
+"place": "Galilee",
+"how": "from",
+"ref": "13:31",
+"quote": "he was seen for many days by those who came up with him from Galilee to Jerusalem"
+},
+{
+"person": "Jesus",
+"place": "Jerusalem",
+"how": "to",
+"ref": "13:31",
+"quote": "he was seen for many days by those who came up with him from Galilee to Jerusalem"
+},
+{
+"person": "Jesus",
+"place": "Jerusalem",
+"how": "at",
+"ref": "10:39",
+"quote": "We are witnesses of everything he did both in the country of the Jews and in Jerusalem"
+},
+{
+"person": "Jesus",
+"place": "Galilee",
+"how": "from",
+"ref": "10:37",
+"quote": "proclaimed throughout all Judea, beginning from Galilee, after the baptism which John preached"
+},
+{
+"person": "Barnabas",
+"place": "Cyprus",
+"how": "from",
+"ref": "4:36",
+"quote": "a Levite, a man of Cyprus by race"
+},
+{
+"person": "Judas of Galilee",
+"place": "Galilee",
+"how": "from",
+"ref": "5:37",
+"quote": "After this man, Judas of Galilee rose up in the days of the enrollment"
+},
+{
+"person": "Nicolaus",
+"place": "Antioch",
+"how": "from",
+"ref": "6:5",
+"quote": "and Nicolaus, a proselyte of Antioch"
+},
+{
+"person": "Saul",
+"place": "Jerusalem",
+"how": "at",
+"ref": "8:1",
+"quote": "A great persecution arose against the assembly which was in Jerusalem in that day."
+},
+{
+"person": "Philip",
+"place": "Samaria",
+"how": "to",
+"ref": "8:5",
+"quote": "Philip went down to the city of Samaria and proclaimed to them the Christ."
+},
+{
+"person": "Simon",
+"place": "Samaria",
+"how": "at",
+"ref": "8:9",
+"quote": "who used to practice sorcery in the city and amazed the people of Samaria"
+},
+{
+"person": "Peter",
+"place": "Samaria",
+"how": "to",
+"ref": "8:14",
+"quote": "heard that Samaria had received the word of God, they sent Peter and John to them"
+},
+{
+"person": "John",
+"place": "Samaria",
+"how": "to",
+"ref": "8:14",
+"quote": "heard that Samaria had received the word of God, they sent Peter and John to them"
+},
+{
+"person": "Peter",
+"place": "Jerusalem",
+"how": "from",
+"ref": "8:14",
+"quote": "the apostles who were at Jerusalem heard that Samaria had received the word of God, they sent Peter and John"
+},
+{
+"person": "John",
+"place": "Jerusalem",
+"how": "from",
+"ref": "8:14",
+"quote": "the apostles who were at Jerusalem heard that Samaria had received the word of God, they sent Peter and John"
+},
+{
+"person": "Peter",
+"place": "Jerusalem",
+"how": "to",
+"ref": "8:25",
+"quote": "returned to Jerusalem, and preached the Good News to many villages of the Samaritans"
+},
+{
+"person": "John",
+"place": "Jerusalem",
+"how": "to",
+"ref": "8:25",
+"quote": "returned to Jerusalem, and preached the Good News to many villages of the Samaritans"
+},
+{
+"person": "Philip",
+"place": "Gaza",
+"how": "to",
+"ref": "8:26-27",
+"quote": "go toward the south to the way that goes down from Jerusalem to Gaza"
+},
+{
+"person": "Philip",
+"place": "Azotus",
+"how": "at",
+"ref": "8:40",
+"quote": "But Philip was found at Azotus."
+},
+{
+"person": "Philip",
+"place": "Caesarea",
+"how": "to",
+"ref": "8:40",
+"quote": "he preached the Good News to all the cities until he came to Caesarea"
+},
+{
+"person": "Saul",
+"place": "Damascus",
+"how": "planned",
+"ref": "9:2",
+"quote": "asked for letters from him to the synagogues of Damascus"
+},
+{
+"person": "Saul",
+"place": "Damascus",
+"how": "to",
+"ref": "9:8",
+"quote": "They led him by the hand and brought him into Damascus."
+},
+{
+"person": "Saul",
+"place": "Tarsus",
+"how": "from",
+"ref": "9:11",
+"quote": "inquire in the house of Judah for one named Saul, a man of Tarsus"
+},
+{
+"person": "Ananias",
+"place": "Damascus",
+"how": "lives",
+"ref": "9:10",
+"quote": "Now there was a certain disciple at Damascus named Ananias."
+},
+{
+"person": "Saul",
+"place": "Damascus",
+"how": "at",
+"ref": "9:19",
+"quote": "Saul stayed several days with the disciples who were at Damascus."
+},
+{
+"person": "Saul",
+"place": "Jerusalem",
+"how": "to",
+"ref": "9:26",
+"quote": "When Saul had come to Jerusalem, he tried to join himself to the disciples"
+},
+{
+"person": "Saul",
+"place": "Caesarea",
+"how": "to",
+"ref": "9:30",
+"quote": "they brought him down to Caesarea and sent him off to Tarsus"
+},
+{
+"person": "Saul",
+"place": "Tarsus",
+"how": "to",
+"ref": "9:30",
+"quote": "they brought him down to Caesarea and sent him off to Tarsus"
+},
+{
+"person": "Peter",
+"place": "Lydda",
+"how": "to",
+"ref": "9:32",
+"quote": "he came down also to the saints who lived at Lydda"
+},
+{
+"person": "Aeneas",
+"place": "Lydda",
+"how": "at",
+"ref": "9:32-33",
+"quote": "There he found a certain man named Aeneas, who had been bedridden for eight years"
+},
+{
+"person": "Tabitha",
+"place": "Joppa",
+"how": "lives",
+"ref": "9:36",
+"quote": "Now there was at Joppa a certain disciple named Tabitha"
+},
+{
+"person": "Peter",
+"place": "Lydda",
+"how": "at",
+"ref": "9:38",
+"quote": "the disciples, hearing that Peter was there, sent two men to him"
+},
+{
+"person": "Peter",
+"place": "Joppa",
+"how": "at",
+"ref": "9:43",
+"quote": "He stayed many days in Joppa with a tanner named Simon."
+},
+{
+"person": "Simon",
+"place": "Joppa",
+"how": "lives",
+"ref": "9:43",
+"quote": "He stayed many days in Joppa with a tanner named Simon."
+},
+{
+"person": "Cornelius",
+"place": "Caesarea",
+"how": "at",
+"ref": "10:1",
+"quote": "Now there was a certain man in Caesarea, Cornelius by name"
+},
+{
+"person": "Peter",
+"place": "Joppa",
+"how": "at",
+"ref": "10:5",
+"quote": "Now send men to Joppa, and get Simon, who is also called Peter."
+},
+{
+"person": "Peter",
+"place": "Caesarea",
+"how": "to",
+"ref": "10:24",
+"quote": "On the next day they entered into Caesarea. Cornelius was waiting for them"
+},
+{
+"person": "Peter",
+"place": "Jerusalem",
+"how": "to",
+"ref": "11:2",
+"quote": "When Peter had come up to Jerusalem"
+},
+{
+"person": "Peter",
+"place": "Joppa",
+"how": "at",
+"ref": "11:5",
+"quote": "I was in the city of Joppa praying"
+},
+{
+"person": "Barnabas",
+"place": "Jerusalem",
+"how": "from",
+"ref": "11:22",
+"quote": "They sent out Barnabas to go as far as Antioch"
+},
+{
+"person": "Barnabas",
+"place": "Antioch",
+"how": "to",
+"ref": "11:22",
+"quote": "They sent out Barnabas to go as far as Antioch"
+},
+{
+"person": "Barnabas",
+"place": "Tarsus",
+"how": "to",
+"ref": "11:25",
+"quote": "Barnabas went out to Tarsus to look for Saul."
+},
+{
+"person": "Saul",
+"place": "Antioch",
+"how": "to",
+"ref": "11:26",
+"quote": "When he had found him, he brought him to Antioch."
+},
+{
+"person": "Barnabas",
+"place": "Antioch",
+"how": "to",
+"ref": "11:26",
+"quote": "When he had found him, he brought him to Antioch."
+},
+{
+"person": "Agabus",
+"place": "Jerusalem",
+"how": "from",
+"ref": "11:27-28",
+"quote": "prophets came down from Jerusalem to Antioch"
+},
+{
+"person": "Agabus",
+"place": "Antioch",
+"how": "to",
+"ref": "11:27-28",
+"quote": "prophets came down from Jerusalem to Antioch"
+},
+{
+"person": "Barnabas",
+"place": "Judea",
+"how": "planned",
+"ref": "11:29-30",
+"quote": "determined to send relief to the brothers who lived in Judea"
+},
+{
+"person": "Saul",
+"place": "Judea",
+"how": "planned",
+"ref": "11:29-30",
+"quote": "determined to send relief to the brothers who lived in Judea"
+},
+{
+"person": "Herod",
+"place": "Judea",
+"how": "from",
+"ref": "12:19",
+"quote": "He went down from Judea to Caesarea, and stayed there."
+},
+{
+"person": "Herod",
+"place": "Caesarea",
+"how": "to",
+"ref": "12:19",
+"quote": "He went down from Judea to Caesarea, and stayed there."
+},
+{
+"person": "Barnabas",
+"place": "Jerusalem",
+"how": "to",
+"ref": "12:25",
+"quote": "Barnabas and Saul returned to Jerusalem when they had fulfilled their service"
+},
+{
+"person": "Saul",
+"place": "Jerusalem",
+"how": "to",
+"ref": "12:25",
+"quote": "Barnabas and Saul returned to Jerusalem when they had fulfilled their service"
+},
+{
+"person": "John who was called Mark",
+"place": "Jerusalem",
+"how": "from",
+"ref": "12:25",
+"quote": "returned to Jerusalem when they had fulfilled their service, also taking with them John who was called Mark"
+},
+{
+"person": "Barnabas",
+"place": "Antioch",
+"how": "at",
+"ref": "13:1",
+"quote": "Now in the assembly that was at Antioch there were some prophets and teachers"
+},
+{
+"person": "Simeon who was called Niger",
+"place": "Antioch",
+"how": "at",
+"ref": "13:1",
+"quote": "Now in the assembly that was at Antioch there were some prophets and teachers"
+},
+{
+"person": "Lucius of Cyrene",
+"place": "Antioch",
+"how": "at",
+"ref": "13:1",
+"quote": "Now in the assembly that was at Antioch there were some prophets and teachers"
+},
+{
+"person": "Manaen",
+"place": "Antioch",
+"how": "at",
+"ref": "13:1",
+"quote": "Now in the assembly that was at Antioch there were some prophets and teachers"
+},
+{
+"person": "Saul",
+"place": "Antioch",
+"how": "at",
+"ref": "13:1",
+"quote": "Now in the assembly that was at Antioch there were some prophets and teachers"
+},
+{
+"person": "Lucius of Cyrene",
+"place": "Cyrene",
+"how": "from",
+"ref": "13:1",
+"quote": "Simeon who was called Niger, Lucius of Cyrene"
+},
+{
+"person": "Barnabas",
+"place": "Seleucia",
+"how": "to",
+"ref": "13:4",
+"quote": "being sent out by the Holy Spirit, they went down to Seleucia"
+},
+{
+"person": "Saul",
+"place": "Seleucia",
+"how": "to",
+"ref": "13:4",
+"quote": "being sent out by the Holy Spirit, they went down to Seleucia"
+},
+{
+"person": "Barnabas",
+"place": "Cyprus",
+"how": "to",
+"ref": "13:4",
+"quote": "From there they sailed to Cyprus."
+},
+{
+"person": "Saul",
+"place": "Cyprus",
+"how": "to",
+"ref": "13:4",
+"quote": "From there they sailed to Cyprus."
+},
+{
+"person": "Barnabas",
+"place": "Salamis",
+"how": "at",
+"ref": "13:5",
+"quote": "When they were at Salamis, they proclaimed God’s word in the Jewish synagogues. They also had John as their attendant."
+},
+{
+"person": "Saul",
+"place": "Salamis",
+"how": "at",
+"ref": "13:5",
+"quote": "When they were at Salamis, they proclaimed God’s word in the Jewish synagogues. They also had John as their attendant."
+},
+{
+"person": "John",
+"place": "Salamis",
+"how": "at",
+"ref": "13:5",
+"quote": "When they were at Salamis, they proclaimed God’s word in the Jewish synagogues. They also had John as their attendant."
+},
+{
+"person": "Barnabas",
+"place": "Paphos",
+"how": "to",
+"ref": "13:6",
+"quote": "When they had gone through the island to Paphos"
+},
+{
+"person": "Saul",
+"place": "Paphos",
+"how": "to",
+"ref": "13:6",
+"quote": "When they had gone through the island to Paphos"
+},
+{
+"person": "Paul",
+"place": "Paphos",
+"how": "from",
+"ref": "13:13",
+"quote": "Now Paul and his company set sail from Paphos and came to Perga in Pamphylia."
+},
+{
+"person": "Paul",
+"place": "Perga",
+"how": "to",
+"ref": "13:13",
+"quote": "Now Paul and his company set sail from Paphos and came to Perga in Pamphylia."
+},
+{
+"person": "Paul",
+"place": "Pamphylia",
+"how": "to",
+"ref": "13:13",
+"quote": "Now Paul and his company set sail from Paphos and came to Perga in Pamphylia."
+},
+{
+"person": "John",
+"place": "Pamphylia",
+"how": "from",
+"ref": "13:13",
+"quote": "came to Perga in Pamphylia. John departed from them and returned to Jerusalem."
+},
+{
+"person": "John",
+"place": "Jerusalem",
+"how": "to",
+"ref": "13:13",
+"quote": "John departed from them and returned to Jerusalem."
+},
+{
+"person": "Paul",
+"place": "Perga",
+"how": "from",
+"ref": "13:14",
+"quote": "But they, passing on from Perga, came to Antioch of Pisidia."
+},
+{
+"person": "Paul",
+"place": "Antioch of Pisidia",
+"how": "to",
+"ref": "13:14",
+"quote": "But they, passing on from Perga, came to Antioch of Pisidia."
+},
+{
+"person": "Paul",
+"place": "Iconium",
+"how": "to",
+"ref": "13:51",
+"quote": "they shook off the dust of their feet against them, and came to Iconium"
+},
+{
+"person": "Barnabas",
+"place": "Iconium",
+"how": "to",
+"ref": "13:51",
+"quote": "they shook off the dust of their feet against them, and came to Iconium"
+},
+{
+"person": "Paul",
+"place": "Lystra",
+"how": "to",
+"ref": "14:6",
+"quote": "they became aware of it and fled to the cities of Lycaonia, Lystra, Derbe"
+},
+{
+"person": "Barnabas",
+"place": "Lystra",
+"how": "to",
+"ref": "14:6",
+"quote": "they became aware of it and fled to the cities of Lycaonia, Lystra, Derbe"
+},
+{
+"person": "Paul",
+"place": "Derbe",
+"how": "to",
+"ref": "14:6",
+"quote": "they became aware of it and fled to the cities of Lycaonia, Lystra, Derbe"
+},
+{
+"person": "Barnabas",
+"place": "Derbe",
+"how": "to",
+"ref": "14:6",
+"quote": "they became aware of it and fled to the cities of Lycaonia, Lystra, Derbe"
+},
+{
+"person": "Paul",
+"place": "Lycaonia",
+"how": "to",
+"ref": "14:6",
+"quote": "they became aware of it and fled to the cities of Lycaonia, Lystra, Derbe"
+},
+{
+"person": "Barnabas",
+"place": "Lycaonia",
+"how": "to",
+"ref": "14:6",
+"quote": "they became aware of it and fled to the cities of Lycaonia, Lystra, Derbe"
+},
+{
+"person": "Paul",
+"place": "Lystra",
+"how": "at",
+"ref": "14:8-9",
+"quote": "At Lystra a certain man sat, impotent in his feet"
+},
+{
+"person": "Paul",
+"place": "Derbe",
+"how": "to",
+"ref": "14:20",
+"quote": "On the next day he went out with Barnabas to Derbe."
+},
+{
+"person": "Barnabas",
+"place": "Derbe",
+"how": "to",
+"ref": "14:20",
+"quote": "On the next day he went out with Barnabas to Derbe."
+},
+{
+"person": "Paul",
+"place": "Lystra",
+"how": "to",
+"ref": "14:21",
+"quote": "they returned to Lystra, Iconium, and Antioch"
+},
+{
+"person": "Barnabas",
+"place": "Lystra",
+"how": "to",
+"ref": "14:21",
+"quote": "they returned to Lystra, Iconium, and Antioch"
+},
+{
+"person": "Paul",
+"place": "Iconium",
+"how": "to",
+"ref": "14:21",
+"quote": "they returned to Lystra, Iconium, and Antioch"
+},
+{
+"person": "Barnabas",
+"place": "Iconium",
+"how": "to",
+"ref": "14:21",
+"quote": "they returned to Lystra, Iconium, and Antioch"
+},
+{
+"person": "Paul",
+"place": "Antioch",
+"how": "to",
+"ref": "14:21",
+"quote": "they returned to Lystra, Iconium, and Antioch"
+},
+{
+"person": "Barnabas",
+"place": "Antioch",
+"how": "to",
+"ref": "14:21",
+"quote": "they returned to Lystra, Iconium, and Antioch"
+},
+{
+"person": "Paul",
+"place": "Pisidia",
+"how": "at",
+"ref": "14:24",
+"quote": "They passed through Pisidia and came to Pamphylia."
+},
+{
+"person": "Barnabas",
+"place": "Pisidia",
+"how": "at",
+"ref": "14:24",
+"quote": "They passed through Pisidia and came to Pamphylia."
+},
+{
+"person": "Paul",
+"place": "Pamphylia",
+"how": "to",
+"ref": "14:24",
+"quote": "They passed through Pisidia and came to Pamphylia."
+},
+{
+"person": "Barnabas",
+"place": "Pamphylia",
+"how": "to",
+"ref": "14:24",
+"quote": "They passed through Pisidia and came to Pamphylia."
+},
+{
+"person": "Paul",
+"place": "Perga",
+"how": "at",
+"ref": "14:25",
+"quote": "When they had spoken the word in Perga, they went down to Attalia."
+},
+{
+"person": "Barnabas",
+"place": "Perga",
+"how": "at",
+"ref": "14:25",
+"quote": "When they had spoken the word in Perga, they went down to Attalia."
+},
+{
+"person": "Paul",
+"place": "Attalia",
+"how": "to",
+"ref": "14:25",
+"quote": "When they had spoken the word in Perga, they went down to Attalia."
+},
+{
+"person": "Barnabas",
+"place": "Attalia",
+"how": "to",
+"ref": "14:25",
+"quote": "When they had spoken the word in Perga, they went down to Attalia."
+},
+{
+"person": "Paul",
+"place": "Antioch",
+"how": "to",
+"ref": "14:26",
+"quote": "From there they sailed to Antioch"
+},
+{
+"person": "Barnabas",
+"place": "Antioch",
+"how": "to",
+"ref": "14:26",
+"quote": "From there they sailed to Antioch"
+},
+{
+"person": "Paul",
+"place": "Jerusalem",
+"how": "planned",
+"ref": "15:2",
+"quote": "they appointed Paul, Barnabas, and some others of them to go up to Jerusalem"
+},
+{
+"person": "Barnabas",
+"place": "Jerusalem",
+"how": "planned",
+"ref": "15:2",
+"quote": "they appointed Paul, Barnabas, and some others of them to go up to Jerusalem"
+},
+{
+"person": "Paul",
+"place": "Phoenicia",
+"how": "at",
+"ref": "15:3",
+"quote": "passed through both Phoenicia and Samaria, declaring the conversion of the Gentiles"
+},
+{
+"person": "Barnabas",
+"place": "Phoenicia",
+"how": "at",
+"ref": "15:3",
+"quote": "passed through both Phoenicia and Samaria, declaring the conversion of the Gentiles"
+},
+{
+"person": "Paul",
+"place": "Samaria",
+"how": "at",
+"ref": "15:3",
+"quote": "passed through both Phoenicia and Samaria, declaring the conversion of the Gentiles"
+},
+{
+"person": "Barnabas",
+"place": "Samaria",
+"how": "at",
+"ref": "15:3",
+"quote": "passed through both Phoenicia and Samaria, declaring the conversion of the Gentiles"
+},
+{
+"person": "Paul",
+"place": "Jerusalem",
+"how": "to",
+"ref": "15:4",
+"quote": "When they had come to Jerusalem, they were received by the assembly"
+},
+{
+"person": "Barnabas",
+"place": "Jerusalem",
+"how": "to",
+"ref": "15:4",
+"quote": "When they had come to Jerusalem, they were received by the assembly"
+},
+{
+"person": "Paul",
+"place": "Antioch",
+"how": "planned",
+"ref": "15:22",
+"quote": "send them to Antioch with Paul and Barnabas: Judas called Barsabbas, and Silas"
+},
+{
+"person": "Barnabas",
+"place": "Antioch",
+"how": "planned",
+"ref": "15:22",
+"quote": "send them to Antioch with Paul and Barnabas: Judas called Barsabbas, and Silas"
+},
+{
+"person": "Judas called Barsabbas",
+"place": "Antioch",
+"how": "planned",
+"ref": "15:22",
+"quote": "send them to Antioch with Paul and Barnabas: Judas called Barsabbas, and Silas"
+},
+{
+"person": "Silas",
+"place": "Antioch",
+"how": "planned",
+"ref": "15:22",
+"quote": "send them to Antioch with Paul and Barnabas: Judas called Barsabbas, and Silas"
+},
+{
+"person": "Paul",
+"place": "Antioch",
+"how": "to",
+"ref": "15:30",
+"quote": "So, when they were sent off, they came to Antioch."
+},
+{
+"person": "Barnabas",
+"place": "Antioch",
+"how": "to",
+"ref": "15:30",
+"quote": "So, when they were sent off, they came to Antioch."
+},
+{
+"person": "Judas",
+"place": "Antioch",
+"how": "to",
+"ref": "15:30",
+"quote": "So, when they were sent off, they came to Antioch."
+},
+{
+"person": "Silas",
+"place": "Antioch",
+"how": "to",
+"ref": "15:30",
+"quote": "So, when they were sent off, they came to Antioch."
+},
+{
+"person": "Paul",
+"place": "Antioch",
+"how": "at",
+"ref": "15:35",
+"quote": "But Paul and Barnabas stayed in Antioch"
+},
+{
+"person": "Barnabas",
+"place": "Antioch",
+"how": "at",
+"ref": "15:35",
+"quote": "But Paul and Barnabas stayed in Antioch"
+},
+{
+"person": "Mark",
+"place": "Pamphylia",
+"how": "from",
+"ref": "15:38",
+"quote": "take with them someone who had withdrawn from them in Pamphylia"
+},
+{
+"person": "Barnabas",
+"place": "Cyprus",
+"how": "to",
+"ref": "15:39",
+"quote": "Barnabas took Mark with him and sailed away to Cyprus"
+},
+{
+"person": "Mark",
+"place": "Cyprus",
+"how": "to",
+"ref": "15:39",
+"quote": "Barnabas took Mark with him and sailed away to Cyprus"
+},
+{
+"person": "Paul",
+"place": "Syria",
+"how": "at",
+"ref": "15:41",
+"quote": "He went through Syria and Cilicia, strengthening the assemblies."
+},
+{
+"person": "Paul",
+"place": "Cilicia",
+"how": "at",
+"ref": "15:41",
+"quote": "He went through Syria and Cilicia, strengthening the assemblies."
+},
+{
+"person": "Paul",
+"place": "Derbe",
+"how": "to",
+"ref": "16:1",
+"quote": "He came to Derbe and Lystra"
+},
+{
+"person": "Paul",
+"place": "Lystra",
+"how": "to",
+"ref": "16:1",
+"quote": "He came to Derbe and Lystra"
+},
+{
+"person": "Timothy",
+"place": "Lystra",
+"how": "at",
+"ref": "16:1",
+"quote": "He came to Derbe and Lystra; and behold, a certain disciple was there, named Timothy"
+},
+{
+"person": "Paul",
+"place": "Phrygia",
+"how": "at",
+"ref": "16:6",
+"quote": "When they had gone through the region of Phrygia and Galatia"
+},
+{
+"person": "Paul",
+"place": "Galatia",
+"how": "at",
+"ref": "16:6",
+"quote": "When they had gone through the region of Phrygia and Galatia"
+},
+{
+"person": "Paul",
+"place": "Mysia",
+"how": "at",
+"ref": "16:7",
+"quote": "When they had come opposite Mysia, they tried to go into Bithynia"
+},
+{
+"person": "Paul",
+"place": "Troas",
+"how": "to",
+"ref": "16:8",
+"quote": "Passing by Mysia, they came down to Troas."
+},
+{
+"person": "Paul",
+"place": "Macedonia",
+"how": "planned",
+"ref": "16:10",
+"quote": "When he had seen the vision, immediately we sought to go out to Macedonia"
+},
+{
+"person": "Paul",
+"place": "Philippi",
+"how": "at",
+"ref": "16:12-14",
+"quote": "and from there to Philippi, which is a city of Macedonia"
+},
+{
+"person": "Lydia",
+"place": "Thyatira",
+"how": "from",
+"ref": "16:14",
+"quote": "A certain woman named Lydia, a seller of purple, of the city of Thyatira"
+},
+{
+"person": "Lydia",
+"place": "Philippi",
+"how": "at",
+"ref": "16:12-14",
+"quote": "A certain woman named Lydia, a seller of purple, of the city of Thyatira"
+},
+{
+"person": "Silas",
+"place": "Philippi",
+"how": "at",
+"ref": "16:12-19",
+"quote": "they seized Paul and Silas and dragged them into the marketplace before the rulers"
+},
+{
+"person": "Paul",
+"place": "Amphipolis",
+"how": "at",
+"ref": "17:1",
+"quote": "Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica"
+},
+{
+"person": "Silas",
+"place": "Amphipolis",
+"how": "at",
+"ref": "17:1",
+"quote": "Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica"
+},
+{
+"person": "Paul",
+"place": "Apollonia",
+"how": "at",
+"ref": "17:1",
+"quote": "Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica"
+},
+{
+"person": "Silas",
+"place": "Apollonia",
+"how": "at",
+"ref": "17:1",
+"quote": "Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica"
+},
+{
+"person": "Paul",
+"place": "Thessalonica",
+"how": "to",
+"ref": "17:1",
+"quote": "Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica"
+},
+{
+"person": "Silas",
+"place": "Thessalonica",
+"how": "to",
+"ref": "17:1",
+"quote": "Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica"
+},
+{
+"person": "Jason",
+"place": "Thessalonica",
+"how": "lives",
+"ref": "17:5",
+"quote": "Assaulting the house of Jason, they sought to bring them out to the people."
+},
+{
+"person": "Paul",
+"place": "Beroea",
+"how": "to",
+"ref": "17:10",
+"quote": "The brothers immediately sent Paul and Silas away by night to Beroea."
+},
+{
+"person": "Silas",
+"place": "Beroea",
+"how": "to",
+"ref": "17:10",
+"quote": "The brothers immediately sent Paul and Silas away by night to Beroea."
+},
+{
+"person": "Silas",
+"place": "Beroea",
+"how": "at",
+"ref": "17:14",
+"quote": "Paul to go as far as to the sea, and Silas and Timothy still stayed there"
+},
+{
+"person": "Timothy",
+"place": "Beroea",
+"how": "at",
+"ref": "17:14",
+"quote": "Paul to go as far as to the sea, and Silas and Timothy still stayed there"
+},
+{
+"person": "Paul",
+"place": "Athens",
+"how": "to",
+"ref": "17:15",
+"quote": "But those who escorted Paul brought him as far as Athens."
+},
+{
+"person": "Silas",
+"place": "Athens",
+"how": "planned",
+"ref": "17:15",
+"quote": "Receiving a commandment to Silas and Timothy that they should come to him very quickly"
+},
+{
+"person": "Timothy",
+"place": "Athens",
+"how": "planned",
+"ref": "17:15",
+"quote": "Receiving a commandment to Silas and Timothy that they should come to him very quickly"
+},
+{
+"person": "Paul",
+"place": "Athens",
+"how": "at",
+"ref": "17:16",
+"quote": "Now while Paul waited for them at Athens"
+},
+{
+"person": "Dionysius the Areopagite",
+"place": "Athens",
+"how": "at",
+"ref": "17:34",
+"quote": "including Dionysius the Areopagite, and a woman named Damaris"
+},
+{
+"person": "Damaris",
+"place": "Athens",
+"how": "at",
+"ref": "17:34",
+"quote": "including Dionysius the Areopagite, and a woman named Damaris"
+},
+{
+"person": "Paul",
+"place": "Athens",
+"how": "from",
+"ref": "18:1",
+"quote": "After these things Paul departed from Athens and came to Corinth."
+},
+{
+"person": "Paul",
+"place": "Corinth",
+"how": "to",
+"ref": "18:1",
+"quote": "After these things Paul departed from Athens and came to Corinth."
+},
+{
+"person": "Aquila",
+"place": "Pontus",
+"how": "from",
+"ref": "18:2",
+"quote": "a certain Jew named Aquila, a man of Pontus by race"
+},
+{
+"person": "Aquila",
+"place": "Italy",
+"how": "from",
+"ref": "18:2",
+"quote": "who had recently come from Italy with his wife Priscilla"
+},
+{
+"person": "Priscilla",
+"place": "Italy",
+"how": "from",
+"ref": "18:2",
+"quote": "who had recently come from Italy with his wife Priscilla"
+},
+{
+"person": "Aquila",
+"place": "Corinth",
+"how": "at",
+"ref": "18:1-2",
+"quote": "He found a certain Jew named Aquila, a man of Pontus by race"
+},
+{
+"person": "Priscilla",
+"place": "Corinth",
+"how": "at",
+"ref": "18:1-2",
+"quote": "He found a certain Jew named Aquila, a man of Pontus by race"
+},
+{
+"person": "Silas",
+"place": "Macedonia",
+"how": "from",
+"ref": "18:5",
+"quote": "When Silas and Timothy came down from Macedonia"
+},
+{
+"person": "Timothy",
+"place": "Macedonia",
+"how": "from",
+"ref": "18:5",
+"quote": "When Silas and Timothy came down from Macedonia"
+},
+{
+"person": "Silas",
+"place": "Corinth",
+"how": "to",
+"ref": "18:5",
+"quote": "When Silas and Timothy came down from Macedonia"
+},
+{
+"person": "Timothy",
+"place": "Corinth",
+"how": "to",
+"ref": "18:5",
+"quote": "When Silas and Timothy came down from Macedonia"
+},
+{
+"person": "Justus",
+"place": "Corinth",
+"how": "at",
+"ref": "18:7-8",
+"quote": "Crispus, the ruler of the synagogue, believed in the Lord with all his house. Many of the Corinthians"
+},
+{
+"person": "Crispus",
+"place": "Corinth",
+"how": "at",
+"ref": "18:7-8",
+"quote": "Crispus, the ruler of the synagogue, believed in the Lord with all his house. Many of the Corinthians"
+},
+{
+"person": "Gallio",
+"place": "Achaia",
+"how": "at",
+"ref": "18:12",
+"quote": "But when Gallio was proconsul of Achaia"
+},
+{
+"person": "Paul",
+"place": "Syria",
+"how": "planned",
+"ref": "18:18",
+"quote": "sailed from there for Syria, together with Priscilla and Aquila"
+},
+{
+"person": "Priscilla",
+"place": "Syria",
+"how": "planned",
+"ref": "18:18",
+"quote": "sailed from there for Syria, together with Priscilla and Aquila"
+},
+{
+"person": "Aquila",
+"place": "Syria",
+"how": "planned",
+"ref": "18:18",
+"quote": "sailed from there for Syria, together with Priscilla and Aquila"
+},
+{
+"person": "Paul",
+"place": "Cenchreae",
+"how": "at",
+"ref": "18:18",
+"quote": "He shaved his head in Cenchreae, for he had a vow."
+},
+{
+"person": "Paul",
+"place": "Ephesus",
+"how": "to",
+"ref": "18:19",
+"quote": "He came to Ephesus, and he left them there"
+},
+{
+"person": "Priscilla",
+"place": "Ephesus",
+"how": "to",
+"ref": "18:19",
+"quote": "He came to Ephesus, and he left them there"
+},
+{
+"person": "Aquila",
+"place": "Ephesus",
+"how": "to",
+"ref": "18:19",
+"quote": "He came to Ephesus, and he left them there"
+},
+{
+"person": "Paul",
+"place": "Jerusalem",
+"how": "planned",
+"ref": "18:21",
+"quote": "I must by all means keep this coming feast in Jerusalem"
+},
+{
+"person": "Paul",
+"place": "Ephesus",
+"how": "from",
+"ref": "18:21",
+"quote": "Then he set sail from Ephesus."
+},
+{
+"person": "Paul",
+"place": "Caesarea",
+"how": "to",
+"ref": "18:22",
+"quote": "When he had landed at Caesarea, he went up and greeted the assembly"
+},
+{
+"person": "Paul",
+"place": "Antioch",
+"how": "to",
+"ref": "18:22",
+"quote": "greeted the assembly, and went down to Antioch"
+},
+{
+"person": "Paul",
+"place": "Galatia",
+"how": "at",
+"ref": "18:23",
+"quote": "went through the region of Galatia and Phrygia, in order, establishing all the disciples"
+},
+{
+"person": "Paul",
+"place": "Phrygia",
+"how": "at",
+"ref": "18:23",
+"quote": "went through the region of Galatia and Phrygia, in order, establishing all the disciples"
+},
+{
+"person": "Apollos",
+"place": "Alexandria",
+"how": "from",
+"ref": "18:24",
+"quote": "a certain Jew named Apollos, an Alexandrian by race"
+},
+{
+"person": "Apollos",
+"place": "Ephesus",
+"how": "to",
+"ref": "18:24",
+"quote": "Apollos, an Alexandrian by race, an eloquent man, came to Ephesus"
+},
+{
+"person": "Priscilla",
+"place": "Ephesus",
+"how": "at",
+"ref": "18:24-26",
+"quote": "But when Priscilla and Aquila heard him, they took him aside"
+},
+{
+"person": "Aquila",
+"place": "Ephesus",
+"how": "at",
+"ref": "18:24-26",
+"quote": "But when Priscilla and Aquila heard him, they took him aside"
+},
+{
+"person": "Apollos",
+"place": "Achaia",
+"how": "to",
+"ref": "18:27",
+"quote": "When he had determined to pass over into Achaia"
+},
+{
+"person": "Apollos",
+"place": "Corinth",
+"how": "at",
+"ref": "19:1",
+"quote": "While Apollos was at Corinth"
+},
+{
+"person": "Paul",
+"place": "Ephesus",
+"how": "to",
+"ref": "19:1",
+"quote": "Paul, having passed through the upper country, came to Ephesus"
+},
+{
+"person": "Paul",
+"place": "Macedonia",
+"how": "planned",
+"ref": "19:21",
+"quote": "when he had passed through Macedonia and Achaia, to go to Jerusalem"
+},
+{
+"person": "Paul",
+"place": "Achaia",
+"how": "planned",
+"ref": "19:21",
+"quote": "when he had passed through Macedonia and Achaia, to go to Jerusalem"
+},
+{
+"person": "Paul",
+"place": "Jerusalem",
+"how": "planned",
+"ref": "19:21",
+"quote": "when he had passed through Macedonia and Achaia, to go to Jerusalem"
+},
+{
+"person": "Paul",
+"place": "Rome",
+"how": "planned",
+"ref": "19:21",
+"quote": "After I have been there, I must also see Rome."
+},
+{
+"person": "Timothy",
+"place": "Macedonia",
+"how": "to",
+"ref": "19:22",
+"quote": "Having sent into Macedonia two of those who served him, Timothy and Erastus"
+},
+{
+"person": "Erastus",
+"place": "Macedonia",
+"how": "to",
+"ref": "19:22",
+"quote": "Having sent into Macedonia two of those who served him, Timothy and Erastus"
+},
+{
+"person": "Paul",
+"place": "Asia",
+"how": "at",
+"ref": "19:22",
+"quote": "he himself stayed in Asia for a while"
+},
+{
+"person": "Demetrius",
+"place": "Ephesus",
+"how": "at",
+"ref": "19:24-26",
+"quote": "For a certain man named Demetrius, a silversmith who made silver shrines of Artemis"
+},
+{
+"person": "Gaius",
+"place": "Macedonia",
+"how": "from",
+"ref": "19:29",
+"quote": "having seized Gaius and Aristarchus, men of Macedonia"
+},
+{
+"person": "Aristarchus",
+"place": "Macedonia",
+"how": "from",
+"ref": "19:29",
+"quote": "having seized Gaius and Aristarchus, men of Macedonia"
+},
+{
+"person": "Gaius",
+"place": "Ephesus",
+"how": "at",
+"ref": "19:26-29",
+"quote": "they rushed with one accord into the theater, having seized Gaius and Aristarchus"
+},
+{
+"person": "Aristarchus",
+"place": "Ephesus",
+"how": "at",
+"ref": "19:26-29",
+"quote": "they rushed with one accord into the theater, having seized Gaius and Aristarchus"
+},
+{
+"person": "Alexander",
+"place": "Ephesus",
+"how": "at",
+"ref": "19:33",
+"quote": "Alexander beckoned with his hand, and would have made a defense to the people."
+},
+{
+"person": "Paul",
+"place": "Macedonia",
+"how": "to",
+"ref": "20:1",
+"quote": "took leave of them, and departed to go into Macedonia"
+},
+{
+"person": "Paul",
+"place": "Greece",
+"how": "to",
+"ref": "20:2",
+"quote": "he came into Greece"
+},
+{
+"person": "Paul",
+"place": "Syria",
+"how": "planned",
+"ref": "20:3",
+"quote": "as he was about to set sail for Syria"
+},
+{
+"person": "Paul",
+"place": "Macedonia",
+"how": "planned",
+"ref": "20:3",
+"quote": "he determined to return through Macedonia"
+},
+{
+"person": "Sopater of Beroea",
+"place": "Beroea",
+"how": "from",
+"ref": "20:4",
+"quote": "These accompanied him as far as Asia: Sopater of Beroea"
+},
+{
+"person": "Aristarchus",
+"place": "Thessalonica",
+"how": "from",
+"ref": "20:4",
+"quote": "Aristarchus and Secundus of the Thessalonians"
+},
+{
+"person": "Secundus",
+"place": "Thessalonica",
+"how": "from",
+"ref": "20:4",
+"quote": "Aristarchus and Secundus of the Thessalonians"
+},
+{
+"person": "Gaius of Derbe",
+"place": "Derbe",
+"how": "from",
+"ref": "20:4",
+"quote": "Gaius of Derbe"
+},
+{
+"person": "Tychicus",
+"place": "Asia",
+"how": "from",
+"ref": "20:4",
+"quote": "and Tychicus and Trophimus of Asia"
+},
+{
+"person": "Trophimus",
+"place": "Asia",
+"how": "from",
+"ref": "20:4",
+"quote": "and Tychicus and Trophimus of Asia"
+},
+{
+"person": "Sopater of Beroea",
+"place": "Asia",
+"how": "to",
+"ref": "20:4",
+"quote": "These accompanied him as far as Asia"
+},
+{
+"person": "Aristarchus",
+"place": "Asia",
+"how": "to",
+"ref": "20:4",
+"quote": "These accompanied him as far as Asia"
+},
+{
+"person": "Secundus",
+"place": "Asia",
+"how": "to",
+"ref": "20:4",
+"quote": "These accompanied him as far as Asia"
+},
+{
+"person": "Gaius of Derbe",
+"place": "Asia",
+"how": "to",
+"ref": "20:4",
+"quote": "These accompanied him as far as Asia"
+},
+{
+"person": "Timothy",
+"place": "Asia",
+"how": "to",
+"ref": "20:4",
+"quote": "These accompanied him as far as Asia"
+},
+{
+"person": "Tychicus",
+"place": "Asia",
+"how": "to",
+"ref": "20:4",
+"quote": "These accompanied him as far as Asia"
+},
+{
+"person": "Trophimus",
+"place": "Asia",
+"how": "to",
+"ref": "20:4",
+"quote": "These accompanied him as far as Asia"
+},
+{
+"person": "Sopater of Beroea",
+"place": "Troas",
+"how": "at",
+"ref": "20:5",
+"quote": "But these had gone ahead, and were waiting for us at Troas."
+},
+{
+"person": "Aristarchus",
+"place": "Troas",
+"how": "at",
+"ref": "20:5",
+"quote": "But these had gone ahead, and were waiting for us at Troas."
+},
+{
+"person": "Secundus",
+"place": "Troas",
+"how": "at",
+"ref": "20:5",
+"quote": "But these had gone ahead, and were waiting for us at Troas."
+},
+{
+"person": "Gaius of Derbe",
+"place": "Troas",
+"how": "at",
+"ref": "20:5",
+"quote": "But these had gone ahead, and were waiting for us at Troas."
+},
+{
+"person": "Timothy",
+"place": "Troas",
+"how": "at",
+"ref": "20:5",
+"quote": "But these had gone ahead, and were waiting for us at Troas."
+},
+{
+"person": "Tychicus",
+"place": "Troas",
+"how": "at",
+"ref": "20:5",
+"quote": "But these had gone ahead, and were waiting for us at Troas."
+},
+{
+"person": "Trophimus",
+"place": "Troas",
+"how": "at",
+"ref": "20:5",
+"quote": "But these had gone ahead, and were waiting for us at Troas."
+},
+{
+"person": "Paul",
+"place": "Troas",
+"how": "at",
+"ref": "20:6-7",
+"quote": "came to them at Troas in five days, where we stayed seven days"
+},
+{
+"person": "Eutychus",
+"place": "Troas",
+"how": "at",
+"ref": "20:6-9",
+"quote": "A certain young man named Eutychus sat in the window"
+},
+{
+"person": "Paul",
+"place": "Assos",
+"how": "at",
+"ref": "20:14",
+"quote": "When he met us at Assos, we took him aboard and came to Mitylene."
+},
+{
+"person": "Paul",
+"place": "Mitylene",
+"how": "to",
+"ref": "20:14",
+"quote": "When he met us at Assos, we took him aboard and came to Mitylene."
+},
+{
+"person": "Paul",
+"place": "Miletus",
+"how": "to",
+"ref": "20:15",
+"quote": "the day after we came to Miletus"
+},
+{
+"person": "Paul",
+"place": "Ephesus",
+"how": "planned",
+"ref": "20:16",
+"quote": "For Paul had determined to sail past Ephesus"
+},
+{
+"person": "Paul",
+"place": "Jerusalem",
+"how": "planned",
+"ref": "20:16",
+"quote": "to be in Jerusalem on the day of Pentecost"
+},
+{
+"person": "Paul",
+"place": "Miletus",
+"how": "at",
+"ref": "20:17",
+"quote": "From Miletus he sent to Ephesus and called to himself the elders of the assembly."
+},
+{
+"person": "Paul",
+"place": "Asia",
+"how": "at",
+"ref": "20:18",
+"quote": "from the first day that I set foot in Asia, how I was with you all the time"
+},
+{
+"person": "Paul",
+"place": "Jerusalem",
+"how": "planned",
+"ref": "20:22",
+"quote": "Now, behold, I go bound by the Spirit to Jerusalem"
+},
+{
+"person": "Paul",
+"place": "Cos",
+"how": "to",
+"ref": "21:1",
+"quote": "we came with a straight course to Cos, and the next day to Rhodes"
+},
+{
+"person": "Paul",
+"place": "Rhodes",
+"how": "to",
+"ref": "21:1",
+"quote": "we came with a straight course to Cos, and the next day to Rhodes"
+},
+{
+"person": "Paul",
+"place": "Patara",
+"how": "to",
+"ref": "21:1",
+"quote": "and the next day to Rhodes, and from there to Patara"
+},
+{
+"person": "Paul",
+"place": "Tyre",
+"how": "to",
+"ref": "21:3",
+"quote": "we sailed to Syria and landed at Tyre"
+},
+{
+"person": "Paul",
+"place": "Ptolemais",
+"how": "to",
+"ref": "21:7",
+"quote": "When we had finished the voyage from Tyre, we arrived at Ptolemais."
+},
+{
+"person": "Paul",
+"place": "Caesarea",
+"how": "to",
+"ref": "21:8",
+"quote": "we who were Paul’s companions departed and came to Caesarea"
+},
+{
+"person": "Philip the evangelist",
+"place": "Caesarea",
+"how": "lives",
+"ref": "21:8",
+"quote": "came to Caesarea. We entered into the house of Philip the evangelist"
+},
+{
+"person": "Agabus",
+"place": "Judea",
+"how": "from",
+"ref": "21:10",
+"quote": "a certain prophet named Agabus came down from Judea"
+},
+{
+"person": "Agabus",
+"place": "Caesarea",
+"how": "to",
+"ref": "21:8-10",
+"quote": "As we stayed there some days, a certain prophet named Agabus came down from Judea."
+},
+{
+"person": "Mnason of Cyprus",
+"place": "Cyprus",
+"how": "from",
+"ref": "21:16",
+"quote": "bringing one Mnason of Cyprus, an early disciple"
+},
+{
+"person": "Paul",
+"place": "Jerusalem",
+"how": "to",
+"ref": "21:17",
+"quote": "When we had come to Jerusalem, the brothers received us gladly."
+},
+{
+"person": "James",
+"place": "Jerusalem",
+"how": "at",
+"ref": "21:17-18",
+"quote": "The day following, Paul went in with us to James; and all the elders were present."
+},
+{
+"person": "Trophimus the Ephesian",
+"place": "Ephesus",
+"how": "from",
+"ref": "21:29",
+"quote": "For they had seen Trophimus the Ephesian with him in the city"
+},
+{
+"person": "Trophimus the Ephesian",
+"place": "Jerusalem",
+"how": "at",
+"ref": "21:29",
+"quote": "For they had seen Trophimus the Ephesian with him in the city"
+},
+{
+"person": "Paul",
+"place": "Tarsus",
+"how": "from",
+"ref": "21:39",
+"quote": "I am a Jew from Tarsus in Cilicia"
+},
+{
+"person": "Paul",
+"place": "Cilicia",
+"how": "from",
+"ref": "21:39",
+"quote": "I am a Jew from Tarsus in Cilicia"
+},
+{
+"person": "Paul",
+"place": "Tarsus",
+"how": "from",
+"ref": "22:3",
+"quote": "born in Tarsus of Cilicia"
+},
+{
+"person": "Paul",
+"place": "Jerusalem",
+"how": "lives",
+"ref": "22:3",
+"quote": "but brought up in this city at the feet of Gamaliel"
+},
+{
+"person": "Paul",
+"place": "Damascus",
+"how": "to",
+"ref": "22:11",
+"quote": "being led by the hand of those who were with me, I came into Damascus"
+},
+{
+"person": "Paul",
+"place": "Jerusalem",
+"how": "to",
+"ref": "22:17",
+"quote": "When I had returned to Jerusalem and while I prayed in the temple"
+},
+{
+"person": "Paul",
+"place": "Jerusalem",
+"how": "at",
+"ref": "23:11",
+"quote": "as you have testified about me at Jerusalem, so you must testify also at Rome"
+},
+{
+"person": "Paul",
+"place": "Rome",
+"how": "planned",
+"ref": "23:11",
+"quote": "as you have testified about me at Jerusalem, so you must testify also at Rome"
+},
+{
+"person": "Paul",
+"place": "Caesarea",
+"how": "planned",
+"ref": "23:23-24",
+"quote": "Prepare two hundred soldiers to go as far as Caesarea"
+},
+{
+"person": "Paul",
+"place": "Antipatris",
+"how": "to",
+"ref": "23:31",
+"quote": "took Paul and brought him by night to Antipatris"
+},
+{
+"person": "Paul",
+"place": "Caesarea",
+"how": "to",
+"ref": "23:33",
+"quote": "When they came to Caesarea and delivered the letter to the governor, they also presented Paul"
+},
+{
+"person": "Felix",
+"place": "Caesarea",
+"how": "at",
+"ref": "23:33",
+"quote": "When they came to Caesarea and delivered the letter to the governor"
+},
+{
+"person": "Paul",
+"place": "Cilicia",
+"how": "from",
+"ref": "23:34",
+"quote": "When he understood that he was from Cilicia"
+},
+{
+"person": "Ananias",
+"place": "Caesarea",
+"how": "to",
+"ref": "24:1",
+"quote": "the high priest, Ananias, came down with certain elders and an orator, one Tertullus"
+},
+{
+"person": "Tertullus",
+"place": "Caesarea",
+"how": "to",
+"ref": "24:1",
+"quote": "the high priest, Ananias, came down with certain elders and an orator, one Tertullus"
+},
+{
+"person": "Paul",
+"place": "Jerusalem",
+"how": "to",
+"ref": "24:11",
+"quote": "it is not more than twelve days since I went up to worship at Jerusalem"
+},
+{
+"person": "Festus",
+"place": "Caesarea",
+"how": "from",
+"ref": "25:1",
+"quote": "after three days went up to Jerusalem from Caesarea"
+},
+{
+"person": "Festus",
+"place": "Jerusalem",
+"how": "to",
+"ref": "25:1",
+"quote": "after three days went up to Jerusalem from Caesarea"
+},
+{
+"person": "Paul",
+"place": "Caesarea",
+"how": "at",
+"ref": "25:4",
+"quote": "Festus answered that Paul should be kept in custody at Caesarea"
+},
+{
+"person": "Festus",
+"place": "Caesarea",
+"how": "to",
+"ref": "25:6",
+"quote": "he went down to Caesarea, and on the next day he sat on the judgment seat"
+},
+{
+"person": "King Agrippa",
+"place": "Caesarea",
+"how": "to",
+"ref": "25:13",
+"quote": "King Agrippa and Bernice arrived at Caesarea and greeted Festus"
+},
+{
+"person": "Bernice",
+"place": "Caesarea",
+"how": "to",
+"ref": "25:13",
+"quote": "King Agrippa and Bernice arrived at Caesarea and greeted Festus"
+},
+{
+"person": "Festus",
+"place": "Jerusalem",
+"how": "at",
+"ref": "25:15",
+"quote": "when I was at Jerusalem, the chief priests and the elders of the Jews informed me"
+},
+{
+"person": "Paul",
+"place": "Jerusalem",
+"how": "at",
+"ref": "26:10",
+"quote": "I also did this in Jerusalem."
+},
+{
+"person": "Paul",
+"place": "Damascus",
+"how": "to",
+"ref": "26:12",
+"quote": "as I traveled to Damascus with the authority and commission from the chief priests"
+},
+{
+"person": "Paul",
+"place": "Italy",
+"how": "planned",
+"ref": "27:1",
+"quote": "When it was determined that we should sail for Italy, they delivered Paul"
+},
+{
+"person": "Aristarchus",
+"place": "Thessalonica",
+"how": "from",
+"ref": "27:2",
+"quote": "Aristarchus, a Macedonian of Thessalonica being with us"
+},
+{
+"person": "Paul",
+"place": "Sidon",
+"how": "at",
+"ref": "27:3",
+"quote": "The next day, we touched at Sidon. Julius treated Paul kindly"
+},
+{
+"person": "Julius",
+"place": "Sidon",
+"how": "at",
+"ref": "27:3",
+"quote": "The next day, we touched at Sidon. Julius treated Paul kindly"
+},
+{
+"person": "Paul",
+"place": "Myra",
+"how": "to",
+"ref": "27:5-6",
+"quote": "we came to Myra, a city of Lycia"
+},
+{
+"person": "Julius",
+"place": "Myra",
+"how": "to",
+"ref": "27:5-6",
+"quote": "we came to Myra, a city of Lycia"
+},
+{
+"person": "Paul",
+"place": "Fair Havens",
+"how": "to",
+"ref": "27:8-9",
+"quote": "we came to a certain place called Fair Havens, near the city of Lasea"
+},
+{
+"person": "Julius",
+"place": "Fair Havens",
+"how": "to",
+"ref": "27:8-9",
+"quote": "we came to a certain place called Fair Havens, near the city of Lasea"
+},
+{
+"person": "Paul",
+"place": "Crete",
+"how": "at",
+"ref": "27:13",
+"quote": "they weighed anchor and sailed along Crete, close to shore"
+},
+{
+"person": "Julius",
+"place": "Crete",
+"how": "at",
+"ref": "27:13",
+"quote": "they weighed anchor and sailed along Crete, close to shore"
+},
+{
+"person": "Paul",
+"place": "Malta",
+"how": "at",
+"ref": "28:1",
+"quote": "When we had escaped, then they learned that the island was called Malta."
+},
+{
+"person": "Publius",
+"place": "Malta",
+"how": "lives",
+"ref": "28:7",
+"quote": "lands belonging to the chief man of the island, named Publius"
+},
+{
+"person": "Paul",
+"place": "Syracuse",
+"how": "at",
+"ref": "28:12",
+"quote": "Touching at Syracuse, we stayed there three days."
+},
+{
+"person": "Paul",
+"place": "Rhegium",
+"how": "to",
+"ref": "28:13",
+"quote": "From there we circled around and arrived at Rhegium."
+},
+{
+"person": "Paul",
+"place": "Puteoli",
+"how": "to",
+"ref": "28:13",
+"quote": "on the second day we came to Puteoli"
+},
+{
+"person": "Paul",
+"place": "The Market of Appius",
+"how": "at",
+"ref": "28:15",
+"quote": "came to meet us as far as The Market of Appius and The Three Taverns"
+},
+{
+"person": "Paul",
+"place": "The Three Taverns",
+"how": "at",
+"ref": "28:15",
+"quote": "came to meet us as far as The Market of Appius and The Three Taverns"
+},
+{
+"person": "Paul",
+"place": "Rome",
+"how": "to",
+"ref": "28:16",
+"quote": "When we entered into Rome, the centurion delivered the prisoners"
+},
+{
+"person": "Paul",
+"place": "Jerusalem",
+"how": "from",
+"ref": "28:17",
+"quote": "still was delivered prisoner from Jerusalem into the hands of the Romans"
+},
+{
+"person": "Paul",
+"place": "Rome",
+"how": "lives",
+"ref": "28:30",
+"quote": "Paul stayed two whole years in his own rented house"
+}
+]
+}

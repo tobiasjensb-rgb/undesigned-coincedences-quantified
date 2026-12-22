@@ -1,0 +1,105 @@
+{
+ "undisputed, all": {
+  "real": {
+   "same": 33,
+   "fits": 5,
+   "silent": 2
+  },
+  "altered": {
+   "fits": 3,
+   "silent": 16,
+   "same": 4
+  },
+  "real is same or fits, altered not": "14 of 14",
+  "altered conflicts, real not": "0 of 0"
+ },
+ "disputed, all": {
+  "real": {
+   "fits": 2,
+   "silent": 2,
+   "same": 2
+  },
+  "altered": {
+   "fits": 3,
+   "silent": 3
+  },
+  "real is same or fits, altered not": "2 of 3",
+  "altered conflicts, real not": "0 of 0"
+ },
+ "pastoral, all": {
+  "real": {
+   "silent": 2,
+   "same": 10,
+   "fits": 4
+  },
+  "altered": {
+   "fits": 2,
+   "same": 11,
+   "silent": 3
+  },
+  "real is same or fits, altered not": "2 of 3",
+  "altered conflicts, real not": "0 of 0"
+ },
+ "made up, all": {
+  "real": {
+   "silent": 4,
+   "same": 2
+  },
+  "altered": {
+   "silent": 1
+  },
+  "real is same or fits, altered not": "0 of 0",
+  "altered conflicts, real not": "0 of 0"
+ },
+ "undisputed, without Paul": {
+  "real": {
+   "same": 16,
+   "fits": 5,
+   "silent": 2
+  },
+  "altered": {
+   "fits": 3,
+   "silent": 16,
+   "same": 4
+  },
+  "real is same or fits, altered not": "14 of 14",
+  "altered conflicts, real not": "0 of 0"
+ },
+ "disputed, without Paul": {
+  "real": {
+   "fits": 2,
+   "silent": 2,
+   "same": 1
+  },
+  "altered": {
+   "silent": 3,
+   "fits": 2
+  },
+  "real is same or fits, altered not": "2 of 3",
+  "altered conflicts, real not": "0 of 0"
+ },
+ "pastoral, without Paul": {
+  "real": {
+   "silent": 2,
+   "same": 1,
+   "fits": 4
+  },
+  "altered": {
+   "fits": 2,
+   "silent": 3,
+   "same": 2
+  },
+  "real is same or fits, altered not": "2 of 3",
+  "altered conflicts, real not": "0 of 0"
+ },
+ "made up, without Paul": {
+  "real": {
+   "silent": 4
+  },
+  "altered": {
+   "silent": 1
+  },
+  "real is same or fits, altered not": "0 of 0",
+  "altered conflicts, real not": "0 of 0"
+ }
+}

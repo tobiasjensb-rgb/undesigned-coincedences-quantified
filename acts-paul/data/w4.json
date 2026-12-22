@@ -1,0 +1,427 @@
+{
+ "Ephesians": [
+  {
+   "person": "Tychicus",
+   "place": "Ephesus",
+   "how": "to",
+   "ref": "6:22",
+   "quote": "I have sent him to you for this very purpose, that you may know our state"
+  }
+ ],
+ "Colossians": [
+  {
+   "person": "Epaphras",
+   "place": "Colossae",
+   "how": "from",
+   "ref": "4:12",
+   "quote": "Epaphras, who is one of you, a servant of Christ, salutes you"
+  },
+  {
+   "person": "Tychicus",
+   "place": "Colossae",
+   "how": "to",
+   "ref": "4:8",
+   "quote": "I am sending him to you for this very purpose, that he may know your circumstances"
+  },
+  {
+   "person": "Onesimus",
+   "place": "Colossae",
+   "how": "to",
+   "ref": "4:9",
+   "quote": "together with Onesimus, the faithful and beloved brother, who is one of you."
+  },
+  {
+   "person": "Onesimus",
+   "place": "Colossae",
+   "how": "from",
+   "ref": "4:9",
+   "quote": "Onesimus, the faithful and beloved brother, who is one of you"
+  },
+  {
+   "person": "Mark",
+   "place": "Colossae",
+   "how": "planned",
+   "ref": "4:10",
+   "quote": "if he comes to you, receive him"
+  },
+  {
+   "person": "Nymphas",
+   "place": "Laodicea",
+   "how": "at",
+   "ref": "4:15",
+   "quote": "Greet the brothers who are in Laodicea, with Nymphas and the assembly that is in his house."
+  },
+  {
+   "person": "Archippus",
+   "place": "Colossae",
+   "how": "at",
+   "ref": "4:17",
+   "quote": "Tell Archippus, “Take heed to the ministry which you have received in the Lord"
+  }
+ ],
+ "2 Thessalonians": [
+  {
+   "person": "Paul",
+   "place": "Thessalonians",
+   "how": "at",
+   "ref": "2:5",
+   "quote": "Don’t you remember that when I was still with you, I told you these things?"
+  },
+  {
+   "person": "Silvanus",
+   "place": "Thessalonians",
+   "how": "at",
+   "ref": "3:10",
+   "quote": "For even when we were with you, we commanded you this"
+  },
+  {
+   "person": "Timothy",
+   "place": "Thessalonians",
+   "how": "at",
+   "ref": "3:10",
+   "quote": "For even when we were with you, we commanded you this"
+  }
+ ],
+ "1 Timothy": [
+  {
+   "person": "Paul",
+   "place": "Macedonia",
+   "how": "to",
+   "ref": "1:3",
+   "quote": "As I urged you when I was going into Macedonia"
+  },
+  {
+   "person": "Timothy",
+   "place": "Ephesus",
+   "how": "at",
+   "ref": "1:3",
+   "quote": "stay at Ephesus that you might command certain men not to teach a different doctrine"
+  },
+  {
+   "person": "Paul",
+   "place": "Ephesus",
+   "how": "planned",
+   "ref": "3:14",
+   "quote": "These things I write to you, hoping to come to you shortly"
+  }
+ ],
+ "2 Timothy": [
+  {
+   "person": "Phygelus",
+   "place": "Asia",
+   "how": "at",
+   "ref": "1:15",
+   "quote": "all who are in Asia turned away from me, of whom are Phygelus and Hermogenes"
+  },
+  {
+   "person": "Hermogenes",
+   "place": "Asia",
+   "how": "at",
+   "ref": "1:15",
+   "quote": "all who are in Asia turned away from me, of whom are Phygelus and Hermogenes"
+  },
+  {
+   "person": "Onesiphorus",
+   "place": "Rome",
+   "how": "at",
+   "ref": "1:17",
+   "quote": "when he was in Rome, he sought me diligently and found me"
+  },
+  {
+   "person": "Onesiphorus",
+   "place": "Ephesus",
+   "how": "at",
+   "ref": "1:18",
+   "quote": "in how many things he served at Ephesus, you know very well"
+  },
+  {
+   "person": "Paul",
+   "place": "Rome",
+   "how": "at",
+   "ref": "1:17",
+   "quote": "when he was in Rome, he sought me diligently and found me"
+  },
+  {
+   "person": "Timothy",
+   "place": "Rome",
+   "how": "planned",
+   "ref": "4:9",
+   "quote": "Be diligent to come to me soon"
+  },
+  {
+   "person": "Paul",
+   "place": "Antioch",
+   "how": "at",
+   "ref": "3:11",
+   "quote": "those things that happened to me at Antioch, Iconium, and Lystra"
+  },
+  {
+   "person": "Paul",
+   "place": "Iconium",
+   "how": "at",
+   "ref": "3:11",
+   "quote": "those things that happened to me at Antioch, Iconium, and Lystra"
+  },
+  {
+   "person": "Paul",
+   "place": "Lystra",
+   "how": "at",
+   "ref": "3:11",
+   "quote": "those things that happened to me at Antioch, Iconium, and Lystra"
+  },
+  {
+   "person": "Demas",
+   "place": "Thessalonica",
+   "how": "to",
+   "ref": "4:10",
+   "quote": "Demas left me, having loved this present world, and went to Thessalonica"
+  },
+  {
+   "person": "Crescens",
+   "place": "Galatia",
+   "how": "to",
+   "ref": "4:10",
+   "quote": "Crescens to Galatia"
+  },
+  {
+   "person": "Titus",
+   "place": "Dalmatia",
+   "how": "to",
+   "ref": "4:10",
+   "quote": "and Titus to Dalmatia"
+  },
+  {
+   "person": "Tychicus",
+   "place": "Ephesus",
+   "how": "to",
+   "ref": "4:12",
+   "quote": "But I sent Tychicus to Ephesus."
+  },
+  {
+   "person": "Paul",
+   "place": "Troas",
+   "how": "at",
+   "ref": "4:13",
+   "quote": "Bring the cloak that I left at Troas with Carpus"
+  },
+  {
+   "person": "Carpus",
+   "place": "Troas",
+   "how": "at",
+   "ref": "4:13",
+   "quote": "the cloak that I left at Troas with Carpus"
+  },
+  {
+   "person": "Erastus",
+   "place": "Corinth",
+   "how": "at",
+   "ref": "4:20",
+   "quote": "Erastus remained at Corinth"
+  },
+  {
+   "person": "Trophimus",
+   "place": "Miletus",
+   "how": "at",
+   "ref": "4:20",
+   "quote": "I left Trophimus at Miletus sick"
+  },
+  {
+   "person": "Paul",
+   "place": "Miletus",
+   "how": "at",
+   "ref": "4:20",
+   "quote": "I left Trophimus at Miletus sick"
+  }
+ ],
+ "Titus": [
+  {
+   "person": "Paul",
+   "place": "Crete",
+   "how": "at",
+   "ref": "1:5",
+   "quote": "I left you in Crete for this reason"
+  },
+  {
+   "person": "Titus",
+   "place": "Crete",
+   "how": "at",
+   "ref": "1:5",
+   "quote": "I left you in Crete for this reason"
+  },
+  {
+   "person": "Artemas",
+   "place": "Crete",
+   "how": "planned",
+   "ref": "3:12",
+   "quote": "When I send Artemas to you, or Tychicus"
+  },
+  {
+   "person": "Tychicus",
+   "place": "Crete",
+   "how": "planned",
+   "ref": "3:12",
+   "quote": "When I send Artemas to you, or Tychicus"
+  },
+  {
+   "person": "Titus",
+   "place": "Nicopolis",
+   "how": "planned",
+   "ref": "3:12",
+   "quote": "be diligent to come to me to Nicopolis"
+  },
+  {
+   "person": "Paul",
+   "place": "Nicopolis",
+   "how": "planned",
+   "ref": "3:12",
+   "quote": "for I have determined to winter there"
+  },
+  {
+   "person": "Zenas",
+   "place": "Crete",
+   "how": "from",
+   "ref": "3:13",
+   "quote": "Send Zenas the lawyer and Apollos on their journey speedily"
+  },
+  {
+   "person": "Apollos",
+   "place": "Crete",
+   "how": "from",
+   "ref": "3:13",
+   "quote": "Send Zenas the lawyer and Apollos on their journey speedily"
+  }
+ ],
+ "Laodiceans": [],
+ "Paul and Seneca": [
+  {
+   "person": "Vatienus",
+   "place": "Reate",
+   "how": "at",
+   "ref": "VII:6",
+   "quote": "a mean countryman named Vatienus, who, when he was in the country of Reate"
+  }
+ ],
+ "Third letter to the Corinthians, with its story": [
+  {
+   "person": "Paul",
+   "place": "Philippi",
+   "how": "at",
+   "quote": "When therefore the Corinthians heard that Paul was at Philippi"
+  },
+  {
+   "person": "Simon",
+   "place": "Corinth",
+   "how": "to",
+   "ref": "I:2",
+   "quote": "There have come unto Corinth two men, Simon and Cleobius"
+  },
+  {
+   "person": "Cleobius",
+   "place": "Corinth",
+   "how": "to",
+   "ref": "I:2",
+   "quote": "There have come unto Corinth two men, Simon and Cleobius"
+  },
+  {
+   "person": "Threptus",
+   "place": "Macedonia",
+   "how": "to",
+   "quote": "they sent a letter unio Paul to Macedonia by Threptus and Eutychus the deacons"
+  },
+  {
+   "person": "Threptus",
+   "place": "Corinth",
+   "how": "from",
+   "quote": "they sent a letter unio Paul to Macedonia by Threptus and Eutychus the deacons"
+  },
+  {
+   "person": "Threptus",
+   "place": "Philippi",
+   "how": "to",
+   "ref": "II:1",
+   "quote": "The deacons Threptus and Eutyches brought the letter unto Philippi"
+  },
+  {
+   "person": "Eutychus",
+   "place": "Macedonia",
+   "how": "to",
+   "quote": "they sent a letter unio Paul to Macedonia by Threptus and Eutychus the deacons"
+  },
+  {
+   "person": "Eutychus",
+   "place": "Corinth",
+   "how": "from",
+   "quote": "they sent a letter unio Paul to Macedonia by Threptus and Eutychus the deacons"
+  },
+  {
+   "person": "Eutychus",
+   "place": "Philippi",
+   "how": "to",
+   "ref": "II:1",
+   "quote": "The deacons Threptus and Eutyches brought the letter unto Philippi"
+  },
+  {
+   "person": "Stephanus",
+   "place": "Corinth",
+   "how": "at",
+   "ref": "I:1",
+   "quote": "Stephanus and the elders (presbyters) that are with him, even Daphnus and Eubulus and Theophilus and Zenon"
+  },
+  {
+   "person": "Daphnus",
+   "place": "Corinth",
+   "how": "at",
+   "ref": "I:1",
+   "quote": "Stephanus and the elders (presbyters) that are with him, even Daphnus and Eubulus and Theophilus and Zenon"
+  },
+  {
+   "person": "Eubulus",
+   "place": "Corinth",
+   "how": "at",
+   "ref": "I:1",
+   "quote": "Stephanus and the elders (presbyters) that are with him, even Daphnus and Eubulus and Theophilus and Zenon"
+  },
+  {
+   "person": "Theophilus",
+   "place": "Corinth",
+   "how": "at",
+   "ref": "I:1",
+   "quote": "Stephanus and the elders (presbyters) that are with him, even Daphnus and Eubulus and Theophilus and Zenon"
+  },
+  {
+   "person": "Zenon",
+   "place": "Corinth",
+   "how": "at",
+   "ref": "I:1",
+   "quote": "Stephanus and the elders (presbyters) that are with him, even Daphnus and Eubulus and Theophilus and Zenon"
+  },
+  {
+   "person": "Paul",
+   "place": "Corinth",
+   "how": "planned",
+   "ref": "I:7",
+   "quote": "if it be possible, either come unto us or write unto us"
+  },
+  {
+   "person": "Stratonice",
+   "place": "Philippi",
+   "how": "at",
+   "ref": "II:2",
+   "quote": "being in bonds because of Stratonice the wife of Apollophanes"
+  },
+  {
+   "person": "Apollophanes",
+   "place": "Philippi",
+   "how": "at",
+   "ref": "II:2",
+   "quote": "being in bonds because of Stratonice the wife of Apollophanes"
+  },
+  {
+   "person": "Mary",
+   "place": "GALILEE",
+   "how": "at",
+   "ref": "III:13",
+   "quote": "and sent his spirit into Mary In GALILEE"
+  }
+ ]
+}

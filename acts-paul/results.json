@@ -1,0 +1,142 @@
+{
+ "undisputed / Acts": {
+  "without Paul": {
+   "claims": 23,
+   "shared": 20,
+   "chance": 10.3,
+   "deals reaching it": 0.0,
+   "not shared": [
+    "Gaius - Corinth",
+    "Peter - Antioch",
+    "Sosthenes - Ephesus"
+   ]
+  },
+  "Paul": {
+   "claims": 20,
+   "shared": 17
+  },
+  "people": {
+   "named with a place": 43,
+   "also in the story": 12
+  }
+ },
+ "disputed / Acts": {
+  "without Paul": {
+   "claims": 5,
+   "shared": 4,
+   "chance": 2.6,
+   "deals reaching it": 0.1987,
+   "not shared": [
+    "Mark - Colossae"
+   ]
+  },
+  "Paul": {
+   "claims": 1,
+   "shared": 1
+  },
+  "people": {
+   "named with a place": 8,
+   "also in the story": 4
+  }
+ },
+ "pastoral / Acts": {
+  "without Paul": {
+   "claims": 7,
+   "shared": 3,
+   "chance": 2.9,
+   "deals reaching it": 0.7045,
+   "not shared": [
+    "Apollos - Crete",
+    "Erastus - Corinth",
+    "Timothy - Rome",
+    "Tychicus - Crete"
+   ]
+  },
+  "Paul": {
+   "claims": 10,
+   "shared": 9
+  },
+  "people": {
+   "named with a place": 14,
+   "also in the story": 5
+  }
+ },
+ "made up / Acts": {
+  "without Paul": {
+   "claims": 4,
+   "shared": 0,
+   "chance": 0.0,
+   "deals reaching it": 1.0,
+   "not shared": [
+    "Eutychus - Corinth",
+    "Eutychus - Macedonia",
+    "Eutychus - Philippi",
+    "Simon - Corinth"
+   ]
+  },
+  "Paul": {
+   "claims": 2,
+   "shared": 2
+  },
+  "people": {
+   "named with a place": 13,
+   "also in the story": 2
+  }
+ },
+ "undisputed / Paul and Thecla": {
+  "without Paul": {
+   "claims": 0,
+   "shared": 0
+  },
+  "Paul": {
+   "claims": 20,
+   "shared": 0
+  },
+  "people": {
+   "named with a place": 43,
+   "also in the story": 0
+  }
+ },
+ "disputed / Paul and Thecla": {
+  "without Paul": {
+   "claims": 0,
+   "shared": 0
+  },
+  "Paul": {
+   "claims": 1,
+   "shared": 0
+  },
+  "people": {
+   "named with a place": 8,
+   "also in the story": 0
+  }
+ },
+ "pastoral / Paul and Thecla": {
+  "without Paul": {
+   "claims": 0,
+   "shared": 0
+  },
+  "Paul": {
+   "claims": 10,
+   "shared": 2
+  },
+  "people": {
+   "named with a place": 14,
+   "also in the story": 3
+  }
+ },
+ "made up / Paul and Thecla": {
+  "without Paul": {
+   "claims": 0,
+   "shared": 0
+  },
+  "Paul": {
+   "claims": 2,
+   "shared": 0
+  },
+  "people": {
+   "named with a place": 13,
+   "also in the story": 0
+  }
+ }
+}

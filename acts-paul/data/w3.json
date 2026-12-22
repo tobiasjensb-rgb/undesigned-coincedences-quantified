@@ -1,0 +1,312 @@
+{
+ "2 Corinthians": [
+  {
+   "person": "Paul",
+   "place": "Asia",
+   "how": "at",
+   "ref": "1:8",
+   "quote": "concerning our affliction which happened to us in Asia"
+  },
+  {
+   "person": "Paul",
+   "place": "Corinth",
+   "how": "at",
+   "ref": "10:14",
+   "quote": "For we came even as far as to you with the Good News of Christ"
+  },
+  {
+   "person": "Silvanus",
+   "place": "Corinth",
+   "how": "at",
+   "ref": "1:19",
+   "quote": "who was preached among you by us—by me, Silvanus, and Timothy"
+  },
+  {
+   "person": "Timothy",
+   "place": "Corinth",
+   "how": "at",
+   "ref": "1:19",
+   "quote": "who was preached among you by us—by me, Silvanus, and Timothy"
+  },
+  {
+   "person": "Paul",
+   "place": "Achaia",
+   "how": "at",
+   "ref": "11:10",
+   "quote": "no one will stop me from this boasting in the regions of Achaia"
+  },
+  {
+   "person": "Paul",
+   "place": "Macedonia",
+   "how": "to",
+   "ref": "2:13",
+   "quote": "taking my leave of them, I went out into Macedonia"
+  },
+  {
+   "person": "Paul",
+   "place": "Judea",
+   "how": "planned",
+   "ref": "1:16",
+   "quote": "to be sent forward by you on my journey to Judea"
+  },
+  {
+   "person": "Paul",
+   "place": "Troas",
+   "how": "at",
+   "ref": "2:12",
+   "quote": "Now when I came to Troas for the Good News of Christ"
+  },
+  {
+   "person": "Titus",
+   "place": "Troas",
+   "how": "planned",
+   "ref": "2:13",
+   "quote": "because I didn’t find Titus my brother"
+  },
+  {
+   "person": "Titus",
+   "place": "Macedonia",
+   "how": "at",
+   "ref": "7:6",
+   "quote": "comforted us by the coming of Titus"
+  },
+  {
+   "person": "Titus",
+   "place": "Corinth",
+   "how": "to",
+   "ref": "8:17",
+   "quote": "he went out to you of his own accord"
+  },
+  {
+   "person": "Paul",
+   "place": "Damascus",
+   "how": "from",
+   "ref": "11:33",
+   "quote": "I was let down in a basket through a window by the wall, and escaped his hands"
+  }
+ ],
+ "Galatians": [
+  {
+   "person": "Paul",
+   "place": "Galatia",
+   "how": "at",
+   "ref": "4:13",
+   "quote": "because of weakness in the flesh I preached the Good News to you the first time"
+  },
+  {
+   "person": "Paul",
+   "place": "Jerusalem",
+   "how": "to",
+   "ref": "1:18",
+   "quote": "Then after three years I went up to Jerusalem to visit Peter"
+  },
+  {
+   "person": "Paul",
+   "place": "Arabia",
+   "how": "to",
+   "ref": "1:17",
+   "quote": "but I went away into Arabia"
+  },
+  {
+   "person": "Paul",
+   "place": "Damascus",
+   "how": "to",
+   "ref": "1:17",
+   "quote": "Then I returned to Damascus"
+  },
+  {
+   "person": "Paul",
+   "place": "Syria",
+   "how": "to",
+   "ref": "1:21",
+   "quote": "Then I came to the regions of Syria and Cilicia"
+  },
+  {
+   "person": "Paul",
+   "place": "Cilicia",
+   "how": "to",
+   "ref": "1:21",
+   "quote": "Then I came to the regions of Syria and Cilicia"
+  },
+  {
+   "person": "Paul",
+   "place": "Antioch",
+   "how": "at",
+   "ref": "2:11",
+   "quote": "But when Peter came to Antioch, I resisted him to his face"
+  },
+  {
+   "person": "Peter",
+   "place": "Jerusalem",
+   "how": "at",
+   "ref": "1:18",
+   "quote": "I went up to Jerusalem to visit Peter, and stayed with him fifteen days"
+  },
+  {
+   "person": "Peter",
+   "place": "Antioch",
+   "how": "to",
+   "ref": "2:11",
+   "quote": "But when Peter came to Antioch"
+  },
+  {
+   "person": "James",
+   "place": "Jerusalem",
+   "how": "at",
+   "ref": "1:19",
+   "quote": "But of the other apostles I saw no one except James, the Lord’s brother"
+  },
+  {
+   "person": "Cephas",
+   "place": "Jerusalem",
+   "how": "at",
+   "ref": "2:9",
+   "quote": "James and Cephas and John, those who were reputed to be pillars"
+  },
+  {
+   "person": "John",
+   "place": "Jerusalem",
+   "how": "at",
+   "ref": "2:9",
+   "quote": "James and Cephas and John, those who were reputed to be pillars"
+  },
+  {
+   "person": "Barnabas",
+   "place": "Jerusalem",
+   "how": "to",
+   "ref": "2:1",
+   "quote": "I went up again to Jerusalem with Barnabas"
+  },
+  {
+   "person": "Titus",
+   "place": "Jerusalem",
+   "how": "to",
+   "ref": "2:1",
+   "quote": "I went up again to Jerusalem with Barnabas, taking Titus also with me"
+  },
+  {
+   "person": "Barnabas",
+   "place": "Antioch",
+   "how": "at",
+   "ref": "2:13",
+   "quote": "so that even Barnabas was carried away with their hypocrisy"
+  }
+ ],
+ "Philippians": [
+  {
+   "person": "Paul",
+   "place": "Philippi",
+   "how": "at",
+   "ref": "1:30",
+   "quote": "having the same conflict which you saw in me and now hear is in me"
+  },
+  {
+   "person": "Timothy",
+   "place": "Philippi",
+   "how": "planned",
+   "ref": "2:19",
+   "quote": "But I hope in the Lord Jesus to send Timothy to you soon"
+  },
+  {
+   "person": "Epaphroditus",
+   "place": "Philippi",
+   "how": "to",
+   "ref": "2:28",
+   "quote": "I have sent him therefore the more diligently"
+  },
+  {
+   "person": "Euodia",
+   "place": "Philippi",
+   "how": "lives",
+   "ref": "4:2",
+   "quote": "I exhort Euodia, and I exhort Syntyche, to think the same way in the Lord"
+  },
+  {
+   "person": "Syntyche",
+   "place": "Philippi",
+   "how": "lives",
+   "ref": "4:2",
+   "quote": "I exhort Euodia, and I exhort Syntyche, to think the same way in the Lord"
+  },
+  {
+   "person": "Clement",
+   "place": "Philippi",
+   "how": "at",
+   "ref": "4:3",
+   "quote": "they labored with me in the Good News with Clement also"
+  },
+  {
+   "person": "Paul",
+   "place": "Macedonia",
+   "how": "from",
+   "ref": "4:15",
+   "quote": "when I departed from Macedonia"
+  },
+  {
+   "person": "Paul",
+   "place": "Thessalonica",
+   "how": "at",
+   "ref": "4:16",
+   "quote": "For even in Thessalonica you sent once and again to my need"
+  }
+ ],
+ "1 Thessalonians": [
+  {
+   "person": "Paul",
+   "place": "Philippi",
+   "how": "at",
+   "ref": "2:2",
+   "quote": "having suffered before and been shamefully treated, as you know, at Philippi"
+  },
+  {
+   "person": "Silvanus",
+   "place": "Philippi",
+   "how": "at",
+   "ref": "2:2",
+   "quote": "having suffered before and been shamefully treated, as you know, at Philippi"
+  },
+  {
+   "person": "Timothy",
+   "place": "Philippi",
+   "how": "at",
+   "ref": "2:2",
+   "quote": "having suffered before and been shamefully treated, as you know, at Philippi"
+  },
+  {
+   "person": "Paul",
+   "place": "Thessalonians",
+   "how": "at",
+   "ref": "2:1",
+   "quote": "our visit to you wasn’t in vain"
+  },
+  {
+   "person": "Silvanus",
+   "place": "Thessalonians",
+   "how": "at",
+   "ref": "2:1",
+   "quote": "our visit to you wasn’t in vain"
+  },
+  {
+   "person": "Timothy",
+   "place": "Thessalonians",
+   "how": "to",
+   "ref": "3:2",
+   "quote": "sent Timothy, our brother and God’s servant in the Good News of Christ, to establish you"
+  },
+  {
+   "person": "Paul",
+   "place": "Athens",
+   "how": "at",
+   "ref": "3:1",
+   "quote": "we thought it good to be left behind at Athens alone"
+  },
+  {
+   "person": "Timothy",
+   "place": "Athens",
+   "how": "from",
+   "ref": "3:2",
+   "quote": "and sent Timothy, our brother and God’s servant"
+  }
+ ],
+ "Philemon": []
+}

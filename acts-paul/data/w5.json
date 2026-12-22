@@ -1,0 +1,235 @@
+{
+ "Paul and Thecla": [
+  {
+   "person": "Paul",
+   "place": "Iconium",
+   "how": "to",
+   "ref": "1:1",
+   "quote": "WHEN Paul went up to Iconium, after his flight from Antioch"
+  },
+  {
+   "person": "Paul",
+   "place": "Antioch",
+   "how": "from",
+   "ref": "1:1",
+   "quote": "WHEN Paul went up to Iconium, after his flight from Antioch"
+  },
+  {
+   "person": "Demas",
+   "place": "Iconium",
+   "how": "at",
+   "ref": "1:1",
+   "quote": "WHEN Paul went up to Iconium, after his flight from Antioch, Demas and Hermogenes became his companions"
+  },
+  {
+   "person": "Hermogenes",
+   "place": "Iconium",
+   "how": "at",
+   "ref": "1:1",
+   "quote": "WHEN Paul went up to Iconium, after his flight from Antioch, Demas and Hermogenes became his companions"
+  },
+  {
+   "person": "Onesiphorus",
+   "place": "Iconium",
+   "how": "lives",
+   "ref": "1:4",
+   "quote": "Onesiphorus, hearing that Paul was come to Iconium, went out speedily to meet him"
+  },
+  {
+   "person": "Lectra",
+   "place": "Iconium",
+   "how": "lives",
+   "ref": "1:4",
+   "quote": "went out speedily to meet him, together with his wife Lectra, and his sons Simmia and Zeno"
+  },
+  {
+   "person": "Simmia",
+   "place": "Iconium",
+   "how": "lives",
+   "ref": "1:4",
+   "quote": "went out speedily to meet him, together with his wife Lectra, and his sons Simmia and Zeno"
+  },
+  {
+   "person": "Zeno",
+   "place": "Iconium",
+   "how": "lives",
+   "ref": "1:4",
+   "quote": "went out speedily to meet him, together with his wife Lectra, and his sons Simmia and Zeno"
+  },
+  {
+   "person": "Onesiphorus",
+   "place": "Lystra",
+   "how": "to",
+   "ref": "1:6",
+   "quote": "They went in the king's highway to Lystra, and stood there waiting for him"
+  },
+  {
+   "person": "Lectra",
+   "place": "Lystra",
+   "how": "to",
+   "ref": "1:6",
+   "quote": "They went in the king's highway to Lystra, and stood there waiting for him"
+  },
+  {
+   "person": "Simmia",
+   "place": "Lystra",
+   "how": "to",
+   "ref": "1:6",
+   "quote": "They went in the king's highway to Lystra, and stood there waiting for him"
+  },
+  {
+   "person": "Zeno",
+   "place": "Lystra",
+   "how": "to",
+   "ref": "1:6",
+   "quote": "They went in the king's highway to Lystra, and stood there waiting for him"
+  },
+  {
+   "person": "Thecla",
+   "place": "Iconium",
+   "how": "lives",
+   "ref": "7:4",
+   "quote": "I am one of the principal persons of Iconium, and was obliged to leave that city"
+  },
+  {
+   "person": "Thamyris",
+   "place": "Iconium",
+   "how": "lives",
+   "ref": "3:8",
+   "quote": "Thou hast perverted the city of Iconium, and among the rest, Thecla, who is betrothed to me"
+  },
+  {
+   "person": "Paul",
+   "place": "Iconium",
+   "how": "at",
+   "ref": "3:8",
+   "quote": "Thou hast perverted the city of Iconium, and among the rest, Thecla"
+  },
+  {
+   "person": "Paul",
+   "place": "Daphne",
+   "how": "at",
+   "ref": "6:1",
+   "quote": "keeping a fast in a certain cave, which was in the road from Iconium to Daphne"
+  },
+  {
+   "person": "Onesiphorus",
+   "place": "Daphne",
+   "how": "at",
+   "ref": "6:1",
+   "quote": "keeping a fast in a certain cave, which was in the road from Iconium to Daphne"
+  },
+  {
+   "person": "Paul",
+   "place": "Antioch",
+   "how": "to",
+   "ref": "7:1",
+   "quote": "THEN Paul sent back Onesiphorus and his family to their own home, and taking Thecla along with him, went for Antioch"
+  },
+  {
+   "person": "Thecla",
+   "place": "Antioch",
+   "how": "to",
+   "ref": "7:1",
+   "quote": "taking Thecla along with him, went for Antioch"
+  },
+  {
+   "person": "Onesiphorus",
+   "place": "Iconium",
+   "how": "to",
+   "ref": "7:1",
+   "quote": "THEN Paul sent back Onesiphorus and his family to their own home"
+  },
+  {
+   "person": "Alexander",
+   "place": "Antioch",
+   "how": "lives",
+   "ref": "7:2",
+   "quote": "a certain Syrian, named Alexander, a magistrate in the city"
+  },
+  {
+   "person": "Thecla",
+   "place": "Iconium",
+   "how": "from",
+   "ref": "7:4",
+   "quote": "I am one of the principal persons of Iconium, and was obliged to leave that city"
+  },
+  {
+   "person": "Trifina",
+   "place": "Antioch",
+   "how": "lives",
+   "ref": "8:2",
+   "quote": "a certain very rich widow, named Trifina, whose daughter was lately dead"
+  },
+  {
+   "person": "Thecla",
+   "place": "Myra",
+   "how": "to",
+   "ref": "9:25",
+   "quote": "she went to him to Myra in Lycia, and there found Paul preaching the word of God"
+  },
+  {
+   "person": "Paul",
+   "place": "Myra",
+   "how": "at",
+   "ref": "9:25",
+   "quote": "when at length she was informed that he was at Myra, in Lycia"
+  },
+  {
+   "person": "Thecla",
+   "place": "Lycia",
+   "how": "to",
+   "ref": "9:25",
+   "quote": "she went to him to Myra in Lycia"
+  },
+  {
+   "person": "Paul",
+   "place": "Lycia",
+   "how": "at",
+   "ref": "9:25",
+   "quote": "when at length she was informed that he was at Myra, in Lycia"
+  },
+  {
+   "person": "Thecla",
+   "place": "Antioch",
+   "how": "at",
+   "ref": "10:3",
+   "quote": "Thecla related to Paul all that had befallen her in Antioch"
+  },
+  {
+   "person": "Thecla",
+   "place": "Iconium",
+   "how": "planned",
+   "ref": "10:4",
+   "quote": "Then Thecla arose, and said to Paul, I am going to Iconium."
+  },
+  {
+   "person": "Thecla",
+   "place": "Iconium",
+   "how": "to",
+   "ref": "10:6",
+   "quote": "So Thecla went to Iconium."
+  },
+  {
+   "person": "Theoclia",
+   "place": "Iconium",
+   "how": "lives",
+   "ref": "10:8",
+   "quote": "Thecla now (on her return) found Thamyris dead, but her mother living."
+  },
+  {
+   "person": "Thecla",
+   "place": "Daphne",
+   "how": "to",
+   "ref": "10:10",
+   "quote": "left the house and went to Daphne"
+  },
+  {
+   "person": "Thecla",
+   "place": "Seleucia",
+   "how": "to",
+   "ref": "10:11",
+   "quote": "When she departed thence, she went to Seleucia"
+  }
+ ]
+}

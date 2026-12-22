@@ -1,0 +1,66 @@
+{
+ "M1a": [
+  "T03",
+  "dreitzer"
+ ],
+ "M1b": [
+  "T04",
+  "mrachkovsky"
+ ],
+ "M2a": [
+  "T05",
+  "berman-yurin"
+ ],
+ "M2b": [
+  "T14",
+  "kruglyansky"
+ ],
+ "M3a": [
+  "T10",
+  "nlurye"
+ ],
+ "M3b": [
+  "T02",
+  "mlurye"
+ ],
+ "M4a": [
+  "T07",
+  "zinoviev"
+ ],
+ "M4b": [
+  "T08",
+  "kamenev"
+ ],
+ "M5a": [
+  "T01",
+  "evdokimov"
+ ],
+ "M5b": [
+  "T16",
+  "bakayev"
+ ],
+ "M6a": [
+  "T11",
+  "reingold"
+ ],
+ "M6b": [
+  "T15",
+  "pickel"
+ ],
+ "M7a": [
+  "T13",
+  "smirnov"
+ ],
+ "M7b": [
+  "T06",
+  "safonova"
+ ],
+ "M8a": [
+  "T12",
+  "olberg"
+ ],
+ "M8b": [
+  "T09",
+  "holtzman"
+ ]
+}
