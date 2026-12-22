@@ -37,7 +37,7 @@ other groups three or fewer comparisons differed.
 
 ## What it means
 
-This is the first time tonight that the old argument gives a clear signal: two independent-looking texts agree on small
+Here, on its home ground, the old argument gives a clear signal: two texts that do not seem to use each other agree on small
 facts in passing, and a chance version of the same facts does not. The later and made-up letters show no such signal, but
 those groups are far too small to say that they differ.
 

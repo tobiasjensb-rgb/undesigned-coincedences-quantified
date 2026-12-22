@@ -8,7 +8,7 @@ more of them than made-up ones.
 
 | Question | Answer |
 |---|---|
-| Does the method see whether two accounts are about the same event? | Yes, on every event tested |
+| Does the method see whether two accounts are about the same event? | Yes, most clearly on Bloody Sunday (93%); weakest in the Moscow trial (75%) |
 | Does it see that a story was written with knowledge of the other? | Yes for AI stories (Titanic, Lusitania) and for Matthew and Mark; no for the accused of the Moscow trial |
 | Does it tell true from false? | Not shown. False soldiers' accounts, legends and show-trial confessions did not stand out as predicted |
 | Do Paul's letters and Acts agree on who was where? | Yes, 20 of 23 claims against 10 by chance |
